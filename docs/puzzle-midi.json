@@ -1,329 +1,385 @@
 {
   "size": [
-    9,
-    9
+    10,
+    10
   ],
   "grid": [
     [
-      "A",
-      "B",
-      "B",
-      "Y",
-      null,
-      "J",
+      "O",
+      "N",
       "E",
-      "T",
-      "S"
+      null,
+      null,
+      "A",
+      "S",
+      "F",
+      "O",
+      "R"
     ],
     [
-      "L",
-      "O",
-      "C",
-      "O",
-      null,
+      "D",
       "A",
-      "L",
-      "O",
+      "Y",
+      "S",
+      null,
+      "C",
+      "A",
+      "I",
+      "R",
       "O"
     ],
     [
-      "B",
+      "D",
       "A",
-      "C",
+      "R",
       "K",
       "S",
-      "W",
-      "I",
-      "N",
-      "G"
-    ],
-    [
-      "A",
-      "S",
-      "S",
       "E",
-      "T",
-      null,
-      "Z",
-      "I",
-      "G"
-    ],
-    [
-      null,
-      null,
-      null,
-      "L",
-      "E",
-      "G",
-      "A",
       "C",
-      "Y"
+      "R",
+      "E",
+      "T"
     ],
     [
-      "B",
-      "R",
-      "A",
-      null,
+      "S",
       "N",
-      "I",
-      "B",
+      "E",
+      "A",
+      "K",
+      null,
+      null,
+      "S",
+      "O",
+      "S"
+    ],
+    [
+      null,
+      null,
+      null,
+      "T",
+      "A",
+      "U",
+      "N",
+      "T",
       null,
       null
     ],
     [
-      "L",
+      "G",
+      "I",
+      "B",
       "E",
-      "F",
-      "T",
-      "O",
-      "V",
-      "E",
-      "R",
-      "S"
+      null,
+      "S",
+      "A",
+      "W",
+      "N",
+      null
     ],
     [
+      "A",
+      "S",
+      "U",
+      null,
+      "S",
       "O",
+      "S",
+      "O",
+      "O",
+      "N"
+    ],
+    [
+      "M",
       "A",
       "R",
-      "S",
-      null,
-      "E",
+      "I",
+      "O",
+      "P",
+      "A",
+      "R",
       "T",
-      "T",
-      "A"
+      "Y"
     ],
     [
-      "G",
-      "R",
+      "M",
+      "A",
+      "N",
+      "T",
+      "L",
+      "E",
+      null,
+      "D",
       "O",
-      "K",
+      "N"
+    ],
+    [
+      "A",
+      "C",
+      "T",
+      "S",
+      "O",
+      "N",
       null,
       "S",
-      "H",
-      "E",
-      "D"
+      "K",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "\"Sesame Street\" character ___ Cadabby",
-        "answer": "ABBY",
+        "clue": "This clue's number",
+        "answer": "ONE",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Ones taxiing on a tarmac",
-        "answer": "JETS",
+        "num": 4,
+        "clue": "Regarding",
+        "answer": "ASFOR",
         "row": 0,
         "col": 5
       },
       {
         "num": 9,
-        "clue": "Cray cray",
-        "answer": "LOCO",
+        "clue": "\"___ of Our Lives\" (soap opera with over 15,000 episodes!)",
+        "answer": "DAYS",
         "row": 1,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "___ tikki (Indian snack made with potatoes)",
-        "answer": "ALOO",
+        "num": 11,
+        "clue": "Egypt's capital",
+        "answer": "CAIRO",
         "row": 1,
         "col": 5
       },
       {
-        "num": 11,
-        "clue": "Golf coach's concern",
-        "answer": "BACKSWING",
+        "num": 12,
+        "clue": "What someone with a mysterious past might keep hidden",
+        "answer": "DARKSECRET",
         "row": 2,
         "col": 0
       },
       {
-        "num": 13,
-        "clue": "Plus",
-        "answer": "ASSET",
+        "num": 14,
+        "clue": "Move with stealth",
+        "answer": "SNEAK",
         "row": 3,
         "col": 0
       },
       {
-        "num": 14,
-        "clue": "Counterpart of zag",
-        "answer": "ZIG",
+        "num": 15,
+        "clue": "... --- ..., in Morse code",
+        "answer": "SOS",
         "row": 3,
-        "col": 6
+        "col": 7
       },
       {
-        "num": 15,
-        "clue": "Long-lasting impact of one's life",
-        "answer": "LEGACY",
+        "num": 16,
+        "clue": "Bit of trash talk",
+        "answer": "TAUNT",
         "row": 4,
         "col": 3
       },
       {
-        "num": 17,
-        "clue": "Undergarment with cups",
-        "answer": "BRA",
+        "num": 19,
+        "clue": "Bit of trash talk",
+        "answer": "GIBE",
         "row": 5,
         "col": 0
       },
       {
-        "num": 20,
-        "clue": "Pen point",
-        "answer": "NIB",
+        "num": 22,
+        "clue": "Like cut logs",
+        "answer": "SAWN",
         "row": 5,
-        "col": 4
+        "col": 5
       },
       {
-        "num": 21,
-        "clue": "Thanksgiving trimmings served the next day, e.g. ... like from yesterday's Midi?",
-        "answer": "LEFTOVERS",
+        "num": 24,
+        "clue": "Sch. in Tempe",
+        "answer": "ASU",
         "row": 6,
         "col": 0
       },
       {
         "num": 25,
-        "clue": "Propellers on a rowboat",
-        "answer": "OARS",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 26,
-        "clue": "James of jazz",
-        "answer": "ETTA",
-        "row": 7,
-        "col": 5
+        "clue": "\"You're leaving already?\"",
+        "answer": "SOSOON",
+        "row": 6,
+        "col": 4
       },
       {
         "num": 27,
-        "clue": "A.I. chatbot on X",
-        "answer": "GROK",
+        "clue": "Video game series with the minigames Mushroom Mix-Up and Koopa Krunch",
+        "answer": "MARIOPARTY",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 29,
+        "clue": "Layer of earth between the core and the crust",
+        "answer": "MANTLE",
         "row": 8,
         "col": 0
       },
       {
-        "num": 28,
-        "clue": "Where a lawn mower and leaf blower may be stored",
-        "answer": "SHED",
+        "num": 30,
+        "clue": "\"Proof\" actor Cheadle",
+        "answer": "DON",
         "row": 8,
-        "col": 5
+        "col": 7
+      },
+      {
+        "num": 31,
+        "clue": "Follows, as a hunch",
+        "answer": "ACTSON",
+        "row": 9,
+        "col": 0
+      },
+      {
+        "num": 32,
+        "clue": "\"Why is the ___ blue?\" (classic question from a child)",
+        "answer": "SKY",
+        "row": 9,
+        "col": 7
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Actress/business mogul Jessica",
-        "answer": "ALBA",
+        "clue": "\"What are the ___?\" (expression of disbelief)",
+        "answer": "ODDS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Animals that can take your breath away?",
-        "answer": "BOAS",
+        "clue": "Bread that sops up butter chicken sauce",
+        "answer": "NAAN",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Secretly loops into an email thread",
-        "answer": "BCCS",
+        "clue": "Jane of literature",
+        "answer": "EYRE",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Country bumpkin",
-        "answer": "YOKEL",
-        "row": 0,
-        "col": 3
-      },
-      {
-        "num": 5,
-        "clue": "Moose ___, Saskatchewan",
-        "answer": "JAW",
+        "clue": "Card that can be high or low",
+        "answer": "ACE",
         "row": 0,
         "col": 5
       },
       {
-        "num": 6,
-        "clue": "Queen in \"The Crown\"",
-        "answer": "ELIZABETH",
+        "num": 5,
+        "clue": "Squid's ink holder",
+        "answer": "SAC",
         "row": 0,
         "col": 6
       },
       {
-        "num": 7,
-        "clue": "The \"T\" in a mixologist's GT",
-        "answer": "TONIC",
+        "num": 6,
+        "clue": "Developmental milestone ... and a hint to this puzzle's circled letters",
+        "answer": "FIRSTWORDS",
         "row": 0,
         "col": 7
       },
       {
-        "num": 8,
-        "clue": "Like breakfast cereal that's been sitting in milk",
-        "answer": "SOGGY",
+        "num": 7,
+        "clue": "___ Way, ceremonial street name in Manhattan near the former Nabisco headquarters",
+        "answer": "OREO",
         "row": 0,
         "col": 8
       },
       {
-        "num": 12,
-        "clue": "Transcriber in a courtroom",
-        "answer": "STENO",
+        "num": 8,
+        "clue": "Decays",
+        "answer": "ROTS",
+        "row": 0,
+        "col": 9
+      },
+      {
+        "num": 10,
+        "clue": "Boot with a metal blade",
+        "answer": "SKATE",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "num": 13,
+        "clue": "Genre that preceded rocksteady and reggae",
+        "answer": "SKA",
         "row": 2,
         "col": 4
       },
       {
-        "num": 16,
-        "clue": "\"What ___?\" (\"Can you explain this?\")",
-        "answer": "GIVES",
+        "num": 17,
+        "clue": "Annual tennis event held in Queens",
+        "answer": "USOPEN",
         "row": 4,
         "col": 5
       },
       {
-        "num": 17,
-        "clue": "Online journal",
-        "answer": "BLOG",
+        "num": 18,
+        "clue": "Org. that sent the first humans to the moon",
+        "answer": "NASA",
+        "row": 4,
+        "col": 6
+      },
+      {
+        "num": 19,
+        "clue": "Letter after beta",
+        "answer": "GAMMA",
         "row": 5,
         "col": 0
       },
       {
-        "num": 18,
-        "clue": "Raise, as children",
-        "answer": "REAR",
+        "num": 20,
+        "clue": "Polymath Newton",
+        "answer": "ISAAC",
         "row": 5,
         "col": 1
       },
       {
-        "num": 19,
-        "clue": "Hairstyle once sported by Pam Grier",
-        "answer": "AFRO",
+        "num": 21,
+        "clue": "Like overtoasted toast",
+        "answer": "BURNT",
         "row": 5,
         "col": 2
       },
       {
-        "num": 22,
-        "clue": "Reprimanding cluck",
-        "answer": "TSK",
-        "row": 6,
-        "col": 3
-      },
-      {
         "num": 23,
-        "clue": "GPS suggestion: Abbr.",
-        "answer": "RTE",
-        "row": 6,
-        "col": 7
+        "clue": "In need of a hug, maybe",
+        "answer": "NOTOK",
+        "row": 5,
+        "col": 8
       },
       {
-        "num": 24,
-        "clue": "Feeling like this: :crying_face:",
-        "answer": "SAD",
+        "num": 25,
+        "clue": "By one's lonesome",
+        "answer": "SOLO",
         "row": 6,
-        "col": 8
+        "col": 4
+      },
+      {
+        "num": 26,
+        "clue": "Inits. on Big Apple postage",
+        "answer": "NYNY",
+        "row": 6,
+        "col": 9
+      },
+      {
+        "num": 28,
+        "clue": "\"___ kind of a long story ...\"",
+        "answer": "ITS",
+        "row": 7,
+        "col": 3
       }
     ]
   }

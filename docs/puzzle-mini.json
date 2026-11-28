@@ -1,42 +1,70 @@
 {
   "size": [
-    5,
-    5
+    7,
+    7
   ],
   "grid": [
     [
-      null,
-      "T",
-      "U",
-      "T",
-      null
-    ],
-    [
-      "N",
+      "B",
+      "A",
+      "L",
+      "L",
+      "P",
       "I",
-      "G",
-      "H",
       "T"
     ],
     [
-      "O",
-      "T",
-      "H",
       "E",
-      "R"
+      "M",
+      "A",
+      "I",
+      "L",
+      "M",
+      "E"
     ],
     [
-      "G",
-      "L",
+      "D",
       "O",
-      "R",
-      "Y"
+      "G",
+      "T",
+      "A",
+      "G",
+      "S"
+    ],
+    [
+      "L",
+      "E",
+      "G",
+      null,
+      "N",
+      "O",
+      "T"
+    ],
+    [
+      "A",
+      "B",
+      "I",
+      "L",
+      "E",
+      "N",
+      "E"
+    ],
+    [
+      "M",
+      "A",
+      "N",
+      "A",
+      "T",
+      "E",
+      "E"
     ],
     [
       null,
-      "E",
-      "K",
-      "E",
+      null,
+      "G",
+      "P",
+      "S",
+      null,
       null
     ]
   ],
@@ -44,75 +72,117 @@
     "across": [
       {
         "num": 1,
-        "clue": "When doubled, the sort of reprimand you might give an Egyptian king?",
-        "answer": "TUT",
+        "clue": "Colorful play area at a fast-food restaurant",
+        "answer": "BALLPIT",
         "row": 0,
-        "col": 1
-      },
-      {
-        "num": 4,
-        "clue": "When doubled, \"Sleep well!\"",
-        "answer": "NIGHT",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 6,
-        "clue": "Not this or that, with \"the\"",
-        "answer": "OTHER",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 7,
-        "clue": "Hero's everlasting acclaim",
-        "answer": "GLORY",
-        "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Barely ___ out",
-        "answer": "EKE",
+        "clue": "\"Send over the details\"",
+        "answer": "EMAILME",
+        "row": 1,
+        "col": 0
+      },
+      {
+        "num": 9,
+        "clue": "Holders of private information?",
+        "answer": "DOGTAGS",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": 10,
+        "clue": "One of ten for a crab",
+        "answer": "LEG",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 11,
+        "clue": "\"Just kidding!\"",
+        "answer": "NOT",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "num": 12,
+        "clue": "Texas city of 100,000+ whose name alternates vowels and consonants",
+        "answer": "ABILENE",
         "row": 4,
-        "col": 1
+        "col": 0
+      },
+      {
+        "num": 14,
+        "clue": "Sea creature whose closest living land relative is the elephant",
+        "answer": "MANATEE",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 15,
+        "clue": "Tech that suggests turns",
+        "answer": "GPS",
+        "row": 6,
+        "col": 2
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "It might change with a promotion",
-        "answer": "TITLE",
+        "clue": "Total chaos",
+        "answer": "BEDLAM",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Single-celled organism",
+        "answer": "AMOEBA",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "\"Fine, if you must\"",
-        "answer": "UGHOK",
+        "num": 3,
+        "clue": "Falling behind",
+        "answer": "LAGGING",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "When doubled, consoling words",
-        "answer": "THERE",
+        "num": 4,
+        "clue": "Struck, as a match",
+        "answer": "LIT",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "Christmas drink",
-        "answer": "NOG",
-        "row": 1,
-        "col": 0
+        "num": 5,
+        "clue": "Many are named for Roman and Greek gods",
+        "answer": "PLANETS",
+        "row": 0,
+        "col": 4
       },
       {
-        "num": 5,
-        "clue": "Word that's doubled before \"again,\" in a phrase",
-        "answer": "TRY",
-        "row": 1,
-        "col": 4
+        "num": 6,
+        "clue": "\"Sorry, not in town then\"",
+        "answer": "IMGONE",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 7,
+        "clue": "Quiz taker",
+        "answer": "TESTEE",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 13,
+        "clue": "Once around the track",
+        "answer": "LAP",
+        "row": 4,
+        "col": 3
       }
     ]
   }
