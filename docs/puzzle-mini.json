@@ -1,188 +1,118 @@
 {
   "size": [
-    7,
-    7
+    5,
+    5
   ],
   "grid": [
     [
-      "B",
+      null,
+      "Y",
       "A",
-      "L",
-      "L",
-      "P",
-      "I",
-      "T"
+      "M",
+      null
     ],
     [
-      "E",
-      "M",
+      null,
       "A",
-      "I",
-      "L",
-      "M",
-      "E"
-    ],
-    [
       "D",
       "O",
-      "G",
-      "T",
-      "A",
-      "G",
-      "S"
-    ],
-    [
-      "L",
-      "E",
-      "G",
-      null,
-      "N",
-      "O",
-      "T"
-    ],
-    [
-      "A",
-      "B",
-      "I",
-      "L",
-      "E",
-      "N",
-      "E"
-    ],
-    [
-      "M",
-      "A",
-      "N",
-      "A",
-      "T",
-      "E",
-      "E"
-    ],
-    [
-      null,
-      null,
-      "G",
-      "P",
-      "S",
-      null,
       null
+    ],
+    [
+      "S",
+      "H",
+      "A",
+      "R",
+      "P"
+    ],
+    [
+      "O",
+      "O",
+      "M",
+      "P",
+      "H"
+    ],
+    [
+      "Y",
+      "O",
+      "S",
+      "H",
+      "I"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Colorful play area at a fast-food restaurant",
-        "answer": "BALLPIT",
+        "clue": "Thanksgiving vegetable",
+        "answer": "YAM",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "\"Send over the details\"",
-        "answer": "EMAILME",
+        "num": 4,
+        "clue": "\"Much ___ About Nothing\"",
+        "answer": "ADO",
         "row": 1,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 9,
-        "clue": "Holders of private information?",
-        "answer": "DOGTAGS",
+        "num": 5,
+        "clue": "Negative adjective for a pain ... but a positive adjective for a brain?",
+        "answer": "SHARP",
         "row": 2,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "One of ten for a crab",
-        "answer": "LEG",
+        "num": 7,
+        "clue": "Extra bit of energy, informally",
+        "answer": "OOMPH",
         "row": 3,
         "col": 0
       },
       {
-        "num": 11,
-        "clue": "\"Just kidding!\"",
-        "answer": "NOT",
-        "row": 3,
-        "col": 4
-      },
-      {
-        "num": 12,
-        "clue": "Texas city of 100,000+ whose name alternates vowels and consonants",
-        "answer": "ABILENE",
+        "num": 8,
+        "clue": "Green dinosaur of the Mario games",
+        "answer": "YOSHI",
         "row": 4,
         "col": 0
-      },
-      {
-        "num": 14,
-        "clue": "Sea creature whose closest living land relative is the elephant",
-        "answer": "MANATEE",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 15,
-        "clue": "Tech that suggests turns",
-        "answer": "GPS",
-        "row": 6,
-        "col": 2
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Total chaos",
-        "answer": "BEDLAM",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Single-celled organism",
-        "answer": "AMOEBA",
+        "clue": "\"Whoopee!\"",
+        "answer": "YAHOO",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Falling behind",
-        "answer": "LAGGING",
+        "num": 2,
+        "clue": "Mamdani's predecessor as New York City mayor",
+        "answer": "ADAMS",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Struck, as a match",
-        "answer": "LIT",
+        "num": 3,
+        "clue": "Slowly change form",
+        "answer": "MORPH",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Many are named for Roman and Greek gods",
-        "answer": "PLANETS",
-        "row": 0,
-        "col": 4
+        "clue": "___ milk",
+        "answer": "SOY",
+        "row": 2,
+        "col": 0
       },
       {
         "num": 6,
-        "clue": "\"Sorry, not in town then\"",
-        "answer": "IMGONE",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 7,
-        "clue": "Quiz taker",
-        "answer": "TESTEE",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 13,
-        "clue": "Once around the track",
-        "answer": "LAP",
-        "row": 4,
-        "col": 3
+        "clue": "The 76ers, on scoreboards",
+        "answer": "PHI",
+        "row": 2,
+        "col": 4
       }
     ]
   }
