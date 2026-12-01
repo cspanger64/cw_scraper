@@ -5,113 +5,113 @@
   ],
   "grid": [
     [
-      null,
-      "Y",
-      "A",
       "M",
-      null
-    ],
-    [
-      null,
       "A",
-      "D",
-      "O",
-      null
+      "S",
+      "S",
+      "E"
     ],
     [
-      "S",
-      "H",
       "A",
-      "R",
-      "P"
+      "L",
+      "T",
+      "A",
+      "R"
     ],
     [
-      "O",
-      "O",
-      "M",
-      "P",
-      "H"
-    ],
-    [
-      "Y",
-      "O",
-      "S",
-      "H",
+      "G",
+      "T",
+      "A",
+      "V",
       "I"
+    ],
+    [
+      "S",
+      "O",
+      "L",
+      "V",
+      "E"
+    ],
+    [
+      null,
+      "S",
+      "K",
+      "Y",
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Thanksgiving vegetable",
-        "answer": "YAM",
+        "clue": "En ___ (all together)",
+        "answer": "MASSE",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 4,
-        "clue": "\"Much ___ About Nothing\"",
-        "answer": "ADO",
+        "num": 6,
+        "clue": "Place to exchange vows",
+        "answer": "ALTAR",
         "row": 1,
-        "col": 1
-      },
-      {
-        "num": 5,
-        "clue": "Negative adjective for a pain ... but a positive adjective for a brain?",
-        "answer": "SHARP",
-        "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Extra bit of energy, informally",
-        "answer": "OOMPH",
-        "row": 3,
+        "clue": "Hit 2026 video game set in the fictional Vice City, for short",
+        "answer": "GTAVI",
+        "row": 2,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Green dinosaur of the Mario games",
-        "answer": "YOSHI",
-        "row": 4,
+        "clue": "Tackle, as a puzzle",
+        "answer": "SOLVE",
+        "row": 3,
         "col": 0
+      },
+      {
+        "num": 9,
+        "clue": "Coldplay's \"A ___ Full of Stars\"",
+        "answer": "SKY",
+        "row": 4,
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "\"Whoopee!\"",
-        "answer": "YAHOO",
+        "clue": "Holders of some half-completed crosswords on airplanes, informally",
+        "answer": "MAGS",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Some choir voices",
+        "answer": "ALTOS",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Mamdani's predecessor as New York City mayor",
-        "answer": "ADAMS",
+        "num": 3,
+        "clue": "Piece of celery",
+        "answer": "STALK",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Slowly change form",
-        "answer": "MORPH",
+        "num": 4,
+        "clue": "Shrewd",
+        "answer": "SAVVY",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "___ milk",
-        "answer": "SOY",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 6,
-        "clue": "The 76ers, on scoreboards",
-        "answer": "PHI",
-        "row": 2,
+        "clue": "Great Lake that drains into Niagara Falls",
+        "answer": "ERIE",
+        "row": 0,
         "col": 4
       }
     ]

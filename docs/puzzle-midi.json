@@ -1,57 +1,60 @@
 {
   "size": [
-    11,
-    11
+    9,
+    9
   ],
   "grid": [
     [
       "T",
-      "H",
-      "E",
-      "B",
-      "F",
-      "G",
-      null,
-      "G",
-      "O",
-      "O",
-      "D"
-    ],
-    [
-      "H",
-      "E",
-      "T",
-      "E",
-      "R",
-      "O",
-      null,
-      "S",
-      "U",
-      "R",
-      "E"
-    ],
-    [
-      "C",
       "A",
-      "T",
-      "S",
-      "A",
-      "T",
-      null,
-      "N",
-      "I",
-      "C",
-      "E"
-    ],
-    [
-      null,
       "P",
-      "E",
+      null,
       "T",
+      "W",
+      "A",
+      "S",
+      null
+    ],
+    [
+      "E",
+      "R",
+      "R",
+      null,
+      "W",
+      "I",
+      "S",
+      "E",
+      "R"
+    ],
+    [
+      "C",
+      "R",
+      "O",
       "C",
       "O",
+      "D",
+      "I",
+      "L",
+      "E"
+    ],
+    [
+      "H",
+      "O",
+      "M",
+      "E",
       null,
-      null,
+      "T",
+      "A",
+      "L",
+      "C"
+    ],
+    [
+      "S",
+      "W",
+      "O",
+      "O",
+      "S",
+      "H",
       null,
       null,
       null
@@ -59,399 +62,275 @@
     [
       null,
       null,
-      null,
-      "O",
+      "T",
+      "S",
       "K",
-      "C",
-      "O",
-      "R",
-      "R",
-      "A",
-      "L"
-    ],
-    [
-      "M",
-      "E",
-      "O",
-      "W",
       null,
-      "O",
-      "N",
-      "E",
-      "E",
-      "Y",
-      "E"
-    ],
-    [
-      "E",
-      "L",
-      "L",
-      null,
-      "P",
-      "L",
-      "A",
-      "Y",
-      "P",
+      "K",
       "E",
       "N"
     ],
     [
+      "E",
+      "Y",
+      "E",
+      null,
       "A",
-      "N",
-      "I",
+      "P",
+      "P",
+      "L",
+      "E"
+    ],
+    [
       "M",
       "A",
-      "L",
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    [
-      "D",
-      "I",
-      "V",
-      "I",
-      "N",
-      "E",
-      null,
-      "C",
-      "A",
-      "S",
-      "T"
-    ],
-    [
-      "O",
-      "N",
-      "E",
-      "L",
-      "E",
-      "G",
-      null,
-      "P",
       "R",
-      "O",
-      "P"
-    ],
-    [
-      "W",
-      "O",
-      "R",
-      "D",
-      "L",
-      "E",
       null,
-      "A",
-      "C",
       "T",
+      "O",
+      "O",
+      "L",
       "S"
+    ],
+    [
+      "O",
+      "K",
+      "S",
+      null,
+      "E",
+      "X",
+      "P",
+      "A",
+      "T"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Roald Dahl book whose main character's initials stand for \"Big Friendly Giant\"",
-        "answer": "THEBFG",
+        "clue": "Alternative to insert, for a credit card purchase",
+        "answer": "TAP",
         "row": 0,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "\"Very well then!\"",
-        "answer": "GOOD",
+        "num": 4,
+        "clue": "\"___ the night before Christmas ...\"",
+        "answer": "TWAS",
         "row": 0,
-        "col": 7
+        "col": 4
+      },
+      {
+        "num": 8,
+        "clue": "Make a mistake",
+        "answer": "ERR",
+        "row": 1,
+        "col": 0
+      },
+      {
+        "num": 9,
+        "clue": "More discerning",
+        "answer": "WISER",
+        "row": 1,
+        "col": 4
       },
       {
         "num": 11,
-        "clue": "Like a straight relationship, informally",
-        "answer": "HETERO",
-        "row": 1,
+        "clue": "Iconic logo for Lacoste",
+        "answer": "CROCODILE",
+        "row": 2,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Verbal thumbs-up",
-        "answer": "SURE",
-        "row": 1,
-        "col": 7
-      },
-      {
         "num": 13,
-        "clue": "Watched some tabbies over the weekend, say",
-        "answer": "CATSAT",
-        "row": 2,
+        "clue": "Workplace for many a remote worker",
+        "answer": "HOME",
+        "row": 3,
         "col": 0
       },
       {
         "num": 14,
-        "clue": "Pretty solid",
-        "answer": "NICE",
-        "row": 2,
-        "col": 7
-      },
-      {
-        "num": 15,
-        "clue": "Retail chain that sells chew toys",
-        "answer": "PETCO",
+        "clue": "Soft rock?",
+        "answer": "TALC",
         "row": 3,
-        "col": 1
-      },
-      {
-        "num": 16,
-        "clue": "Historic gunfight site in Tombstone, Ariz. ... or a hint to the Across answers in the top right of this grid?",
-        "answer": "OKCORRAL",
-        "row": 4,
-        "col": 3
-      },
-      {
-        "num": 22,
-        "clue": "Calico's call",
-        "answer": "MEOW",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "What a pirate wearing a patch sees with",
-        "answer": "ONEEYE",
-        "row": 5,
         "col": 5
       },
       {
-        "num": 26,
-        "clue": "90-degree angle shape",
-        "answer": "ELL",
+        "num": 15,
+        "clue": "Iconic logo for Nike",
+        "answer": "SWOOSH",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 17,
+        "clue": "\"Shame on you!\"",
+        "answer": "TSK",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 18,
+        "clue": "Filmmaker Burns",
+        "answer": "KEN",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 21,
+        "clue": "Iconic logo for CBS",
+        "answer": "EYE",
         "row": 6,
         "col": 0
       },
       {
-        "num": 27,
-        "clue": "Fenced-in structure for a toddler ... or a hint to the Across answers in the bottom right of this grid?",
-        "answer": "PLAYPEN",
+        "num": 23,
+        "clue": "Iconic logo for ... um ... er ... Apple",
+        "answer": "APPLE",
         "row": 6,
         "col": 4
       },
       {
-        "num": 28,
-        "clue": "Word before \"Farm\" or \"magnetism\"",
-        "answer": "ANIMAL",
+        "num": 25,
+        "clue": "Month in which the vernal equinox occurs in the Northern Hemisphere: Abbr.",
+        "answer": "MAR",
         "row": 7,
         "col": 0
       },
       {
-        "num": 30,
-        "clue": "Heavenly",
-        "answer": "DIVINE",
+        "num": 26,
+        "clue": "Hammers and hacksaws",
+        "answer": "TOOLS",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "num": 27,
+        "clue": "Gives one's approval to",
+        "answer": "OKS",
         "row": 8,
         "col": 0
       },
       {
-        "num": 31,
-        "clue": "List of performers",
-        "answer": "CAST",
+        "num": 28,
+        "clue": "American living in Australia, e.g.",
+        "answer": "EXPAT",
         "row": 8,
-        "col": 7
-      },
-      {
-        "num": 35,
-        "clue": "What a pirate walking with a \"peg\" has",
-        "answer": "ONELEG",
-        "row": 9,
-        "col": 0
-      },
-      {
-        "num": 36,
-        "clue": "Object held on stage",
-        "answer": "PROP",
-        "row": 9,
-        "col": 7
-      },
-      {
-        "num": 37,
-        "clue": "Puzzle game whose opening guess may be AUDIO or TRACE",
-        "answer": "WORDLE",
-        "row": 10,
-        "col": 0
-      },
-      {
-        "num": 38,
-        "clue": "I, II and III, but not the intermission",
-        "answer": "ACTS",
-        "row": 10,
-        "col": 7
+        "col": 4
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Active component in cannabis: Abbr.",
-        "answer": "THC",
+        "clue": "Help desk workers, for short",
+        "answer": "TECHS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Big pile",
-        "answer": "HEAP",
+        "clue": ":right_arrow: or :left_arrow:",
+        "answer": "ARROW",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Diminutive suffix with kitchen or towel",
-        "answer": "ETTE",
+        "clue": "Concert boosters",
+        "answer": "PROMOTERS",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Confer (upon), as an award",
-        "answer": "BESTOW",
-        "row": 0,
-        "col": 3
-      },
-      {
-        "num": 5,
-        "clue": "Controversially extract, as natural gas",
-        "answer": "FRACK",
+        "clue": "___ left feet",
+        "answer": "TWO",
         "row": 0,
         "col": 4
       },
       {
-        "num": 6,
-        "clue": "Make a major life decision after high school?",
-        "answer": "GOTOCOLLEGE",
+        "num": 5,
+        "clue": "The \"W\" of L x W x H",
+        "answer": "WIDTH",
         "row": 0,
         "col": 5
       },
       {
-        "num": 7,
-        "clue": "Longtime channel with reruns of \"Family Feud\" and \"Deal or No Deal\"",
-        "answer": "GSN",
+        "num": 6,
+        "clue": "Continent in part of the Ring of Fire",
+        "answer": "ASIA",
         "row": 0,
-        "col": 7
-      },
-      {
-        "num": 8,
-        "clue": "Yes, in French",
-        "answer": "OUI",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 9,
-        "clue": "Enemy creature in \"The Lord of the Rings\"",
-        "answer": "ORC",
-        "row": 0,
-        "col": 9
-      },
-      {
-        "num": 10,
-        "clue": "Near-failing grade",
-        "answer": "DEE",
-        "row": 0,
-        "col": 10
-      },
-      {
-        "num": 17,
-        "clue": "\"Based ___ true story\"",
-        "answer": "ONA",
-        "row": 4,
         "col": 6
       },
       {
-        "num": 18,
-        "clue": "California's Playa del ___",
-        "answer": "REY",
-        "row": 4,
+        "num": 7,
+        "clue": "Place on Facebook Marketplace, say",
+        "answer": "SELL",
+        "row": 0,
         "col": 7
       },
       {
-        "num": 19,
-        "clue": "Be an agent for, informally",
-        "answer": "REP",
-        "row": 4,
+        "num": 10,
+        "clue": "Restaurant endorsement, in brief",
+        "answer": "REC",
+        "row": 1,
         "col": 8
       },
       {
-        "num": 20,
-        "clue": "\"Roger that,\" to a pirate",
-        "answer": "AYE",
+        "num": 12,
+        "clue": "Corp. honchos",
+        "answer": "CEOS",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "num": 16,
+        "clue": "Rink rental",
+        "answer": "SKATE",
         "row": 4,
-        "col": 9
+        "col": 4
+      },
+      {
+        "num": 18,
+        "clue": "Netflix's \"___ Demon Hunters\"",
+        "answer": "KPOP",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 19,
+        "clue": "Jazz singer Fitzgerald",
+        "answer": "ELLA",
+        "row": 5,
+        "col": 7
+      },
+      {
+        "num": 20,
+        "clue": "House made of sticks",
+        "answer": "NEST",
+        "row": 5,
+        "col": 8
       },
       {
         "num": 21,
-        "clue": "Name found in \"millennium\"",
-        "answer": "LEN",
-        "row": 4,
-        "col": 10
-      },
-      {
-        "num": 22,
-        "clue": "Pasture",
-        "answer": "MEADOW",
-        "row": 5,
+        "clue": "Music genre aptly hidden in \"pensive mood\"",
+        "answer": "EMO",
+        "row": 6,
         "col": 0
       },
       {
-        "num": 23,
-        "clue": "Pacific weather phenomenon occurring in 2026",
-        "answer": "ELNINO",
-        "row": 5,
+        "num": 22,
+        "clue": "Pack animal that can survive temperatures of -40Â°C",
+        "answer": "YAK",
+        "row": 6,
         "col": 1
       },
       {
         "num": 24,
-        "clue": "A well-known Twist in literature?",
-        "answer": "OLIVER",
-        "row": 5,
-        "col": 2
-      },
-      {
-        "num": 27,
-        "clue": "Group of interviewees",
-        "answer": "PANEL",
+        "clue": "Chicken ___ (once-common childhood ailment)",
+        "answer": "POX",
         "row": 6,
-        "col": 4
-      },
-      {
-        "num": 29,
-        "clue": "Not-so-spicy salsa type",
-        "answer": "MILD",
-        "row": 7,
-        "col": 3
-      },
-      {
-        "num": 31,
-        "clue": "Expert on 1040s, for short",
-        "answer": "CPA",
-        "row": 8,
-        "col": 7
-      },
-      {
-        "num": 32,
-        "clue": "Curved path",
-        "answer": "ARC",
-        "row": 8,
-        "col": 8
-      },
-      {
-        "num": 33,
-        "clue": "Drunkard, quaintly",
-        "answer": "SOT",
-        "row": 8,
-        "col": 9
-      },
-      {
-        "num": 34,
-        "clue": "Prankishly covers with Charmin, for short",
-        "answer": "TPS",
-        "row": 8,
-        "col": 10
+        "col": 5
       }
     ]
   }
