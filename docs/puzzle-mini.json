@@ -1,42 +1,47 @@
 {
   "size": [
     5,
-    5
+    6
   ],
   "grid": [
     [
-      "M",
-      "A",
-      "S",
-      "S",
-      "E"
-    ],
-    [
-      "A",
-      "L",
-      "T",
-      "A",
-      "R"
-    ],
-    [
+      null,
       "G",
-      "T",
-      "A",
-      "V",
-      "I"
+      "E",
+      "M",
+      null,
+      null
     ],
     [
+      "C",
+      "U",
+      "B",
+      "I",
       "S",
-      "O",
-      "L",
-      "V",
-      "E"
+      "M"
+    ],
+    [
+      "A",
+      "M",
+      "I",
+      "N",
+      "U",
+      "S"
+    ],
+    [
+      "B",
+      "B",
+      "K",
+      "I",
+      "N",
+      "G"
     ],
     [
       null,
-      "S",
-      "K",
       "Y",
+      "E",
+      "S",
+      null,
       null
     ]
   ],
@@ -44,36 +49,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "En ___ (all together)",
-        "answer": "MASSE",
+        "clue": "Item in the game Bejeweled",
+        "answer": "GEM",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 6,
-        "clue": "Place to exchange vows",
-        "answer": "ALTAR",
+        "num": 4,
+        "clue": "Style of Picasso's \"Girl With a Mandolin\" (1910)",
+        "answer": "CUBISM",
         "row": 1,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Hit 2026 video game set in the fictional Vice City, for short",
-        "answer": "GTAVI",
+        "clue": "Low 90s grade",
+        "answer": "AMINUS",
         "row": 2,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Tackle, as a puzzle",
-        "answer": "SOLVE",
+        "clue": "Musician who said \"The blues aren't a science; the blues can't be broken down like mathematics. The blues are a mystery\"",
+        "answer": "BBKING",
         "row": 3,
         "col": 0
       },
       {
         "num": 9,
-        "clue": "Coldplay's \"A ___ Full of Stars\"",
-        "answer": "SKY",
+        "clue": "\"Completely agree!\"",
+        "answer": "YES",
         "row": 4,
         "col": 1
       }
@@ -81,38 +86,45 @@
     "down": [
       {
         "num": 1,
-        "clue": "Holders of some half-completed crosswords on airplanes, informally",
-        "answer": "MAGS",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Some choir voices",
-        "answer": "ALTOS",
+        "clue": "Green claymation figure",
+        "answer": "GUMBY",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Piece of celery",
-        "answer": "STALK",
+        "num": 2,
+        "clue": "Vehicle for some urban DoorDash deliveries",
+        "answer": "EBIKE",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Shrewd",
-        "answer": "SAVVY",
+        "num": 3,
+        "clue": "Puzzles like the one you're solving",
+        "answer": "MINIS",
         "row": 0,
         "col": 3
       },
       {
+        "num": 4,
+        "clue": "Taxi",
+        "answer": "CAB",
+        "row": 1,
+        "col": 0
+      },
+      {
         "num": 5,
-        "clue": "Great Lake that drains into Niagara Falls",
-        "answer": "ERIE",
-        "row": 0,
+        "clue": "You might get too much of it at the beach",
+        "answer": "SUN",
+        "row": 1,
         "col": 4
+      },
+      {
+        "num": 6,
+        "clue": "Knicks arena, for short",
+        "answer": "MSG",
+        "row": 1,
+        "col": 5
       }
     ]
   }

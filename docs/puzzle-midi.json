@@ -5,330 +5,316 @@
   ],
   "grid": [
     [
-      "T",
-      "A",
-      "P",
-      null,
-      "T",
-      "W",
-      "A",
-      "S",
-      null
-    ],
-    [
-      "E",
-      "R",
-      "R",
-      null,
-      "W",
-      "I",
-      "S",
-      "E",
-      "R"
-    ],
-    [
-      "C",
-      "R",
+      "B",
       "O",
+      "N",
+      "G",
+      null,
       "C",
+      "O",
+      "L",
+      "A"
+    ],
+    [
       "O",
       "D",
-      "I",
-      "L",
-      "E"
-    ],
-    [
-      "H",
       "O",
-      "M",
-      "E",
-      null,
-      "T",
-      "A",
-      "L",
-      "C"
-    ],
-    [
-      "S",
-      "W",
-      "O",
-      "O",
-      "S",
-      "H",
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      "T",
-      "S",
-      "K",
-      null,
-      "K",
-      "E",
-      "N"
-    ],
-    [
-      "E",
-      "Y",
-      "E",
-      null,
-      "A",
-      "P",
-      "P",
-      "L",
-      "E"
-    ],
-    [
-      "M",
-      "A",
       "R",
       null,
-      "T",
-      "O",
-      "O",
-      "L",
+      "H",
+      "U",
+      "E",
       "S"
     ],
     [
-      "O",
-      "K",
-      "S",
-      null,
+      "B",
       "E",
-      "X",
-      "P",
+      "T",
       "A",
+      "W",
+      "A",
+      "R",
+      "D",
+      "S"
+    ],
+    [
+      null,
+      null,
+      null,
+      "P",
+      "E",
+      "R",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "T",
+      "H",
+      "E",
+      "T",
+      "A",
+      "L",
+      "K"
+    ],
+    [
+      "A",
+      "G",
+      "O",
+      null,
+      null,
+      null,
+      "M",
+      "O",
+      "I"
+    ],
+    [
+      "W",
+      "A",
+      "N",
+      "T",
+      "A",
+      "H",
+      "I",
+      "N",
       "T"
+    ],
+    [
+      "E",
+      "M",
+      "A",
+      "I",
+      "L",
+      "I",
+      "N",
+      "G",
+      null
+    ],
+    [
+      "D",
+      "E",
+      "L",
+      "T",
+      "A",
+      "C",
+      "O",
+      null,
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Alternative to insert, for a credit card purchase",
-        "answer": "TAP",
+        "clue": "Glass item purchased at a smoke shop",
+        "answer": "BONG",
         "row": 0,
         "col": 0
       },
       {
-        "num": 4,
-        "clue": "\"___ the night before Christmas ...\"",
-        "answer": "TWAS",
+        "num": 5,
+        "clue": "Brown-colored soft drink",
+        "answer": "COLA",
         "row": 0,
-        "col": 4
-      },
-      {
-        "num": 8,
-        "clue": "Make a mistake",
-        "answer": "ERR",
-        "row": 1,
-        "col": 0
+        "col": 5
       },
       {
         "num": 9,
-        "clue": "More discerning",
-        "answer": "WISER",
+        "clue": "That stinks!",
+        "answer": "ODOR",
         "row": 1,
-        "col": 4
+        "col": 0
+      },
+      {
+        "num": 10,
+        "clue": "Cyan and magenta",
+        "answer": "HUES",
+        "row": 1,
+        "col": 5
       },
       {
         "num": 11,
-        "clue": "Iconic logo for Lacoste",
-        "answer": "CROCODILE",
+        "clue": "Annual ceremony whose 2026 winners included Cardi B and Jalen Brunson",
+        "answer": "BETAWARDS",
         "row": 2,
         "col": 0
       },
       {
         "num": 13,
-        "clue": "Workplace for many a remote worker",
-        "answer": "HOME",
+        "clue": "The \"p\" of m.p.h.",
+        "answer": "PER",
         "row": 3,
-        "col": 0
+        "col": 3
       },
       {
         "num": 14,
-        "clue": "Soft rock?",
-        "answer": "TALC",
-        "row": 3,
-        "col": 5
-      },
-      {
-        "num": 15,
-        "clue": "Iconic logo for Nike",
-        "answer": "SWOOSH",
+        "clue": "Birds-and-bees conversation",
+        "answer": "THETALK",
         "row": 4,
-        "col": 0
-      },
-      {
-        "num": 17,
-        "clue": "\"Shame on you!\"",
-        "answer": "TSK",
-        "row": 5,
         "col": 2
       },
       {
         "num": 18,
-        "clue": "Filmmaker Burns",
-        "answer": "KEN",
+        "clue": "\"Many moons ___ ...\"",
+        "answer": "AGO",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 20,
+        "clue": "Me, in Paris",
+        "answer": "MOI",
         "row": 5,
         "col": 6
       },
       {
         "num": 21,
-        "clue": "Iconic logo for CBS",
-        "answer": "EYE",
+        "clue": "\"Need help with the answer?\"",
+        "answer": "WANTAHINT",
         "row": 6,
         "col": 0
       },
       {
-        "num": 23,
-        "clue": "Iconic logo for ... um ... er ... Apple",
-        "answer": "APPLE",
-        "row": 6,
-        "col": 4
-      },
-      {
         "num": 25,
-        "clue": "Month in which the vernal equinox occurs in the Northern Hemisphere: Abbr.",
-        "answer": "MAR",
+        "clue": "Sending on the web",
+        "answer": "EMAILING",
         "row": 7,
         "col": 0
       },
       {
         "num": 26,
-        "clue": "Hammers and hacksaws",
-        "answer": "TOOLS",
-        "row": 7,
-        "col": 4
-      },
-      {
-        "num": 27,
-        "clue": "Gives one's approval to",
-        "answer": "OKS",
+        "clue": "California-based Mexican fast-food chain",
+        "answer": "DELTACO",
         "row": 8,
         "col": 0
-      },
-      {
-        "num": 28,
-        "clue": "American living in Australia, e.g.",
-        "answer": "EXPAT",
-        "row": 8,
-        "col": 4
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Help desk workers, for short",
-        "answer": "TECHS",
+        "clue": "Move up and down ... and a word that's read the same up and down",
+        "answer": "BOB",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": ":right_arrow: or :left_arrow:",
-        "answer": "ARROW",
+        "clue": "Poem of praise",
+        "answer": "ODE",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Concert boosters",
-        "answer": "PROMOTERS",
+        "clue": "\"Kidding!\"",
+        "answer": "NOT",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "___ left feet",
-        "answer": "TWO",
+        "clue": "Certain data visualization",
+        "answer": "GRAPH",
         "row": 0,
-        "col": 4
+        "col": 3
       },
       {
         "num": 5,
-        "clue": "The \"W\" of L x W x H",
-        "answer": "WIDTH",
+        "clue": "Certain data visualization",
+        "answer": "CHART",
         "row": 0,
         "col": 5
       },
       {
         "num": 6,
-        "clue": "Continent in part of the Ring of Fire",
-        "answer": "ASIA",
+        "clue": "Possessive that indicates joint ownership",
+        "answer": "OUR",
         "row": 0,
         "col": 6
       },
       {
         "num": 7,
-        "clue": "Place on Facebook Marketplace, say",
-        "answer": "SELL",
+        "clue": "Was in first place",
+        "answer": "LED",
         "row": 0,
         "col": 7
       },
       {
-        "num": 10,
-        "clue": "Restaurant endorsement, in brief",
-        "answer": "REC",
-        "row": 1,
+        "num": 8,
+        "clue": "Smart-___",
+        "answer": "ASS",
+        "row": 0,
         "col": 8
       },
       {
         "num": 12,
-        "clue": "Corp. honchos",
-        "answer": "CEOS",
+        "clue": "Itty-bitty",
+        "answer": "WEE",
         "row": 2,
-        "col": 3
-      },
-      {
-        "num": 16,
-        "clue": "Rink rental",
-        "answer": "SKATE",
-        "row": 4,
         "col": 4
       },
       {
-        "num": 18,
-        "clue": "Netflix's \"___ Demon Hunters\"",
-        "answer": "KPOP",
-        "row": 5,
+        "num": 14,
+        "clue": "Like languages where pitch can affect meaning",
+        "answer": "TONAL",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 15,
+        "clue": "Kind of acid in proteins",
+        "answer": "AMINO",
+        "row": 4,
         "col": 6
       },
       {
-        "num": 19,
-        "clue": "Jazz singer Fitzgerald",
-        "answer": "ELLA",
-        "row": 5,
+        "num": 16,
+        "clue": "Like a stretch limo",
+        "answer": "LONG",
+        "row": 4,
         "col": 7
       },
       {
-        "num": 20,
-        "clue": "House made of sticks",
-        "answer": "NEST",
-        "row": 5,
+        "num": 17,
+        "clue": "Do-it-yourself box",
+        "answer": "KIT",
+        "row": 4,
         "col": 8
       },
       {
-        "num": 21,
-        "clue": "Music genre aptly hidden in \"pensive mood\"",
-        "answer": "EMO",
-        "row": 6,
+        "num": 18,
+        "clue": "Wowed",
+        "answer": "AWED",
+        "row": 5,
         "col": 0
       },
       {
-        "num": 22,
-        "clue": "Pack animal that can survive temperatures of -40Â°C",
-        "answer": "YAK",
-        "row": 6,
+        "num": 19,
+        "clue": "Sudoku or Strands",
+        "answer": "GAME",
+        "row": 5,
         "col": 1
       },
       {
+        "num": 22,
+        "clue": "___ for tat",
+        "answer": "TIT",
+        "row": 6,
+        "col": 3
+      },
+      {
+        "num": 23,
+        "clue": "Apple pie ___ mode",
+        "answer": "ALA",
+        "row": 6,
+        "col": 4
+      },
+      {
         "num": 24,
-        "clue": "Chicken ___ (once-common childhood ailment)",
-        "answer": "POX",
+        "clue": "Sound made when the diaphragm spasms",
+        "answer": "HIC",
         "row": 6,
         "col": 5
       }
