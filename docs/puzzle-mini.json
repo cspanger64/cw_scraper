@@ -1,47 +1,42 @@
 {
   "size": [
     5,
-    6
+    5
   ],
   "grid": [
     [
       null,
-      "G",
-      "E",
-      "M",
-      null,
-      null
-    ],
-    [
-      "C",
-      "U",
-      "B",
-      "I",
-      "S",
-      "M"
-    ],
-    [
-      "A",
-      "M",
-      "I",
-      "N",
-      "U",
-      "S"
-    ],
-    [
-      "B",
-      "B",
-      "K",
-      "I",
-      "N",
-      "G"
-    ],
-    [
-      null,
+      "T",
       "Y",
+      "P",
+      "O"
+    ],
+    [
+      "U",
+      "B",
+      "E",
+      "R",
+      "X"
+    ],
+    [
+      "N",
+      "O",
+      "L",
+      "I",
+      "E"
+    ],
+    [
+      "I",
+      "N",
+      "P",
+      "E",
+      "N"
+    ],
+    [
+      "T",
       "E",
       "S",
-      null,
+      "S",
       null
     ]
   ],
@@ -49,82 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "Item in the game Bejeweled",
-        "answer": "GEM",
+        "clue": "Character flaw?",
+        "answer": "TYPO",
         "row": 0,
         "col": 1
       },
       {
-        "num": 4,
-        "clue": "Style of Picasso's \"Girl With a Mandolin\" (1910)",
-        "answer": "CUBISM",
+        "num": 5,
+        "clue": "Standard option on a popular rideshare app",
+        "answer": "UBERX",
         "row": 1,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "Low 90s grade",
-        "answer": "AMINUS",
+        "num": 6,
+        "clue": "\"I'm telling the truth!\"",
+        "answer": "NOLIE",
         "row": 2,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Musician who said \"The blues aren't a science; the blues can't be broken down like mathematics. The blues are a mystery\"",
-        "answer": "BBKING",
+        "num": 7,
+        "clue": "How legal documents should be signed",
+        "answer": "INPEN",
         "row": 3,
         "col": 0
       },
       {
-        "num": 9,
-        "clue": "\"Completely agree!\"",
-        "answer": "YES",
+        "num": 8,
+        "clue": "Woman's name found hidden in QUINTESSENTIAL",
+        "answer": "TESS",
         "row": 4,
-        "col": 1
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Green claymation figure",
-        "answer": "GUMBY",
+        "clue": "Kind of steak that can be hard to cut",
+        "answer": "TBONE",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Vehicle for some urban DoorDash deliveries",
-        "answer": "EBIKE",
+        "clue": "Sharp cries of pain",
+        "answer": "YELPS",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Puzzles like the one you're solving",
-        "answer": "MINIS",
+        "clue": "Digs nosily into someone else's business",
+        "answer": "PRIES",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Taxi",
-        "answer": "CAB",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 5,
-        "clue": "You might get too much of it at the beach",
-        "answer": "SUN",
-        "row": 1,
+        "clue": "Plow-pulling team",
+        "answer": "OXEN",
+        "row": 0,
         "col": 4
       },
       {
-        "num": 6,
-        "clue": "Knicks arena, for short",
-        "answer": "MSG",
+        "num": 5,
+        "clue": "In-___ laundry (apartment amenity)",
+        "answer": "UNIT",
         "row": 1,
-        "col": 5
+        "col": 0
       }
     ]
   }

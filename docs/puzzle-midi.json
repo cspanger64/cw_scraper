@@ -1,106 +1,127 @@
 {
   "size": [
-    9,
-    9
+    10,
+    10
   ],
   "grid": [
     [
       "B",
-      "O",
-      "N",
-      "G",
-      null,
-      "C",
-      "O",
-      "L",
-      "A"
-    ],
-    [
-      "O",
-      "D",
-      "O",
-      "R",
-      null,
-      "H",
-      "U",
-      "E",
-      "S"
-    ],
-    [
-      "B",
-      "E",
-      "T",
       "A",
-      "W",
-      "A",
-      "R",
-      "D",
-      "S"
-    ],
-    [
-      null,
-      null,
-      null,
-      "P",
       "E",
-      "R",
       null,
-      null,
+      "A",
+      "V",
+      "E",
+      "D",
+      "A",
       null
     ],
     [
-      null,
-      null,
-      "T",
-      "H",
-      "E",
-      "T",
-      "A",
-      "L",
-      "K"
-    ],
-    [
-      "A",
-      "G",
-      "O",
-      null,
-      null,
+      "R",
+      "U",
+      "M",
       null,
       "M",
       "O",
-      "I"
+      "U",
+      "R",
+      "N",
+      "S"
     ],
     [
-      "W",
+      "E",
+      "S",
+      "O",
+      null,
+      "P",
+      "I",
+      "R",
       "A",
-      "N",
+      "T",
+      "E"
+    ],
+    [
+      "E",
+      "T",
       "T",
       "A",
-      "H",
+      null,
+      "L",
+      "O",
+      "M",
+      "A",
+      "N"
+    ],
+    [
+      "D",
+      "R",
       "I",
-      "N",
+      "F",
+      "T",
+      "A",
+      "P",
+      "A",
+      "R",
       "T"
     ],
     [
-      "E",
-      "M",
+      "S",
       "A",
-      "I",
-      "L",
-      "I",
-      "N",
-      "G",
+      "C",
+      "R",
+      "E",
+      null,
+      "E",
+      "T",
+      "C",
       null
     ],
     [
-      "D",
-      "E",
-      "L",
-      "T",
-      "A",
-      "C",
-      "O",
       null,
+      "L",
+      "O",
+      "I",
+      "N",
+      "S",
+      null,
+      "I",
+      "T",
+      "S"
+    ],
+    [
+      null,
+      "I",
+      "N",
+      "C",
+      null,
+      "U",
+      "N",
+      "Z",
+      "I",
+      "P"
+    ],
+    [
+      null,
+      "A",
+      "S",
+      "A",
+      null,
+      "N",
+      "I",
+      "E",
+      "C",
+      "Y"
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "T",
+      "S",
+      "A",
       null
     ]
   ],
@@ -108,215 +129,229 @@
     "across": [
       {
         "num": 1,
-        "clue": "Glass item purchased at a smoke shop",
-        "answer": "BONG",
+        "clue": "Main squeeze, casually",
+        "answer": "BAE",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Brown-colored soft drink",
-        "answer": "COLA",
+        "num": 4,
+        "clue": "Cosmetics brand with 100% vegan products",
+        "answer": "AVEDA",
         "row": 0,
-        "col": 5
+        "col": 4
       },
       {
         "num": 9,
-        "clue": "That stinks!",
-        "answer": "ODOR",
+        "clue": "Mai tai ingredient",
+        "answer": "RUM",
         "row": 1,
         "col": 0
       },
       {
         "num": 10,
-        "clue": "Cyan and magenta",
-        "answer": "HUES",
+        "clue": "Laments",
+        "answer": "MOURNS",
         "row": 1,
-        "col": 5
+        "col": 4
       },
       {
-        "num": 11,
-        "clue": "Annual ceremony whose 2026 winners included Cardi B and Jalen Brunson",
-        "answer": "BETAWARDS",
+        "num": 12,
+        "clue": "That, in Spanish",
+        "answer": "ESO",
         "row": 2,
         "col": 0
       },
       {
         "num": 13,
-        "clue": "The \"p\" of m.p.h.",
-        "answer": "PER",
-        "row": 3,
-        "col": 3
-      },
-      {
-        "num": 14,
-        "clue": "Birds-and-bees conversation",
-        "answer": "THETALK",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 18,
-        "clue": "\"Many moons ___ ...\"",
-        "answer": "AGO",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 20,
-        "clue": "Me, in Paris",
-        "answer": "MOI",
-        "row": 5,
-        "col": 6
-      },
-      {
-        "num": 21,
-        "clue": "\"Need help with the answer?\"",
-        "answer": "WANTAHINT",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Sending on the web",
-        "answer": "EMAILING",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 26,
-        "clue": "California-based Mexican fast-food chain",
-        "answer": "DELTACO",
-        "row": 8,
-        "col": 0
-      }
-    ],
-    "down": [
-      {
-        "num": 1,
-        "clue": "Move up and down ... and a word that's read the same up and down",
-        "answer": "BOB",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Poem of praise",
-        "answer": "ODE",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 3,
-        "clue": "\"Kidding!\"",
-        "answer": "NOT",
-        "row": 0,
-        "col": 2
-      },
-      {
-        "num": 4,
-        "clue": "Certain data visualization",
-        "answer": "GRAPH",
-        "row": 0,
-        "col": 3
-      },
-      {
-        "num": 5,
-        "clue": "Certain data visualization",
-        "answer": "CHART",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 6,
-        "clue": "Possessive that indicates joint ownership",
-        "answer": "OUR",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 7,
-        "clue": "Was in first place",
-        "answer": "LED",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 8,
-        "clue": "Smart-___",
-        "answer": "ASS",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 12,
-        "clue": "Itty-bitty",
-        "answer": "WEE",
+        "clue": "Make unauthorized copies of, as software",
+        "answer": "PIRATE",
         "row": 2,
         "col": 4
       },
       {
         "num": 14,
-        "clue": "Like languages where pitch can affect meaning",
-        "answer": "TONAL",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 15,
-        "clue": "Kind of acid in proteins",
-        "answer": "AMINO",
-        "row": 4,
-        "col": 6
+        "clue": "Blues singer James",
+        "answer": "ETTA",
+        "row": 3,
+        "col": 0
       },
       {
         "num": 16,
-        "clue": "Like a stretch limo",
-        "answer": "LONG",
-        "row": 4,
-        "col": 7
+        "clue": "Willy ___, salesman in \"Death of a Salesman\"",
+        "answer": "LOMAN",
+        "row": 3,
+        "col": 5
       },
       {
         "num": 17,
-        "clue": "Do-it-yourself box",
-        "answer": "KIT",
+        "clue": "Slowly lose contact ... or what the answers to four clues started to do about 200 million years ago",
+        "answer": "DRIFTAPART",
         "row": 4,
-        "col": 8
-      },
-      {
-        "num": 18,
-        "clue": "Wowed",
-        "answer": "AWED",
-        "row": 5,
         "col": 0
       },
       {
         "num": 19,
-        "clue": "Sudoku or Strands",
-        "answer": "GAME",
+        "clue": "\"___ bleu!\"",
+        "answer": "SACRE",
         "row": 5,
+        "col": 0
+      },
+      {
+        "num": 20,
+        "clue": "[I'm too lazy to list any more]",
+        "answer": "ETC",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 21,
+        "clue": "Filet mignon sources",
+        "answer": "LOINS",
+        "row": 6,
         "col": 1
       },
       {
-        "num": 22,
-        "clue": "___ for tat",
-        "answer": "TIT",
+        "num": 23,
+        "clue": "\"___ on like Donkey Kong!\"",
+        "answer": "ITS",
         "row": 6,
-        "col": 3
+        "col": 7
       },
       {
-        "num": 23,
-        "clue": "Apple pie ___ mode",
-        "answer": "ALA",
-        "row": 6,
+        "num": 25,
+        "clue": "Business name abbr.",
+        "answer": "INC",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "num": 26,
+        "clue": "Restore to original size, as a compressed file",
+        "answer": "UNZIP",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 28,
+        "clue": "___ last resort",
+        "answer": "ASA",
+        "row": 8,
+        "col": 1
+      },
+      {
+        "num": 29,
+        "clue": "Actress Nash-Betts of \"The Rookie: Feds\"",
+        "answer": "NIECY",
+        "row": 8,
+        "col": 5
+      },
+      {
+        "num": 30,
+        "clue": "Org. that releases an annual list of the year's most interesting contraband",
+        "answer": "TSA",
+        "row": 9,
+        "col": 6
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Bulldog and beagle, e.g.",
+        "answer": "BREEDS",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Breakaway \"state\" #1?",
+        "answer": "AUSTRALIA",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "They often have colons for eyes",
+        "answer": "EMOTICONS",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 4,
+        "clue": "Electric guitar accessory",
+        "answer": "AMP",
+        "row": 0,
         "col": 4
       },
       {
-        "num": 24,
-        "clue": "Sound made when the diaphragm spasms",
-        "answer": "HIC",
+        "num": 5,
+        "clue": "\"Ta-da!\"",
+        "answer": "VOILA",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "Breakaway \"state\" #2?",
+        "answer": "EUROPE",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 7,
+        "clue": "Exaggerates, perhaps",
+        "answer": "DRAMATIZES",
+        "row": 0,
+        "col": 7
+      },
+      {
+        "num": 8,
+        "clue": "Breakaway \"state\" #3?",
+        "answer": "ANTARCTICA",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "num": 11,
+        "clue": "Folder near Drafts and Spam",
+        "answer": "SENT",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "num": 15,
+        "clue": "Breakaway \"state\" #4?",
+        "answer": "AFRICA",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "num": 18,
+        "clue": "Age of a birthday kid being asked \"What does it feel like being double digits?\"",
+        "answer": "TEN",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "num": 22,
+        "clue": "Star that Earth orbits",
+        "answer": "SUN",
         "row": 6,
         "col": 5
+      },
+      {
+        "num": 24,
+        "clue": "Secret agent",
+        "answer": "SPY",
+        "row": 6,
+        "col": 9
+      },
+      {
+        "num": 27,
+        "clue": "Trivial complaint",
+        "answer": "NIT",
+        "row": 7,
+        "col": 6
       }
     ]
   }
