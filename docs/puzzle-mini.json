@@ -5,114 +5,114 @@
   ],
   "grid": [
     [
-      null,
-      "T",
-      "Y",
-      "P",
-      "O"
-    ],
-    [
-      "U",
-      "B",
-      "E",
+      "M",
+      "A",
       "R",
-      "X"
-    ],
-    [
-      "N",
-      "O",
-      "L",
-      "I",
-      "E"
-    ],
-    [
-      "I",
-      "N",
-      "P",
-      "E",
-      "N"
-    ],
-    [
-      "T",
-      "E",
-      "S",
       "S",
       null
+    ],
+    [
+      "W",
+      "H",
+      "E",
+      "A",
+      "T"
+    ],
+    [
+      "A",
+      "E",
+      "T",
+      "N",
+      "A"
+    ],
+    [
+      "H",
+      "A",
+      "I",
+      "T",
+      "I"
+    ],
+    [
+      null,
+      "D",
+      "E",
+      "A",
+      "L"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Character flaw?",
-        "answer": "TYPO",
+        "clue": "Planet that's home to a 25-mile-high volcano (Olympus Mons)",
+        "answer": "MARS",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
         "num": 5,
-        "clue": "Standard option on a popular rideshare app",
-        "answer": "UBERX",
+        "clue": "Word after whole or cracked",
+        "answer": "WHEAT",
         "row": 1,
         "col": 0
       },
       {
-        "num": 6,
-        "clue": "\"I'm telling the truth!\"",
-        "answer": "NOLIE",
+        "num": 7,
+        "clue": "Health insurance giant",
+        "answer": "AETNA",
         "row": 2,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "How legal documents should be signed",
-        "answer": "INPEN",
+        "num": 8,
+        "clue": "French-speaking Caribbean nation",
+        "answer": "HAITI",
         "row": 3,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Woman's name found hidden in QUINTESSENTIAL",
-        "answer": "TESS",
+        "num": 9,
+        "clue": "\"You have an agreement!\"",
+        "answer": "DEAL",
         "row": 4,
-        "col": 0
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Kind of steak that can be hard to cut",
-        "answer": "TBONE",
+        "clue": "Kissing sound",
+        "answer": "MWAH",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "In the future",
+        "answer": "AHEAD",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Sharp cries of pain",
-        "answer": "YELPS",
+        "num": 3,
+        "clue": "Knot again",
+        "answer": "RETIE",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Digs nosily into someone else's business",
-        "answer": "PRIES",
+        "num": 4,
+        "clue": "Nick at night?",
+        "answer": "SANTA",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "Plow-pulling team",
-        "answer": "OXEN",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 5,
-        "clue": "In-___ laundry (apartment amenity)",
-        "answer": "UNIT",
+        "num": 6,
+        "clue": "Part of a shrimp that's often removed before eating",
+        "answer": "TAIL",
         "row": 1,
-        "col": 0
+        "col": 4
       }
     ]
   }
