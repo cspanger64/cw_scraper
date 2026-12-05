@@ -1,118 +1,188 @@
 {
   "size": [
-    5,
-    5
+    7,
+    7
   ],
   "grid": [
     [
+      null,
+      "O",
+      "B",
+      "A",
       "M",
       "A",
-      "R",
-      "S",
-      null
+      "S"
     ],
     [
-      "W",
+      null,
       "H",
       "E",
-      "A",
-      "T"
-    ],
-    [
-      "A",
+      "L",
       "E",
-      "T",
       "N",
       "A"
     ],
     [
+      null,
       "H",
-      "A",
+      "Y",
+      "B",
+      "R",
       "I",
-      "T",
-      "I"
+      "D"
     ],
     [
       null,
+      null,
+      "O",
+      "A",
+      "R",
+      null,
+      null
+    ],
+    [
       "D",
       "E",
+      "N",
+      "N",
+      "I",
+      "S",
+      null
+    ],
+    [
+      "R",
       "A",
-      "L"
+      "C",
+      "I",
+      "A",
+      "L",
+      null
+    ],
+    [
+      "S",
+      "T",
+      "E",
+      "A",
+      "M",
+      "Y",
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Planet that's home to a 25-mile-high volcano (Olympus Mons)",
-        "answer": "MARS",
+        "clue": "White House couple of the early 2010s",
+        "answer": "OBAMAS",
         "row": 0,
-        "col": 0
-      },
-      {
-        "num": 5,
-        "clue": "Word after whole or cracked",
-        "answer": "WHEAT",
-        "row": 1,
-        "col": 0
+        "col": 1
       },
       {
         "num": 7,
-        "clue": "Health insurance giant",
-        "answer": "AETNA",
-        "row": 2,
-        "col": 0
+        "clue": "Capital of Montana",
+        "answer": "HELENA",
+        "row": 1,
+        "col": 1
       },
       {
         "num": 8,
-        "clue": "French-speaking Caribbean nation",
-        "answer": "HAITI",
-        "row": 3,
-        "col": 0
+        "clue": "Working arrangement that splits remote and in-person",
+        "answer": "HYBRID",
+        "row": 2,
+        "col": 1
       },
       {
         "num": 9,
-        "clue": "\"You have an agreement!\"",
-        "answer": "DEAL",
+        "clue": "Rowboat paddle",
+        "answer": "OAR",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "num": 10,
+        "clue": "Narcissistic bar owner on \"It's Always Sunny in Philadelphia\"",
+        "answer": "DENNIS",
         "row": 4,
-        "col": 1
+        "col": 0
+      },
+      {
+        "num": 13,
+        "clue": "Kind of injustice written about in James Baldwin's \"The Fire Next Time\"",
+        "answer": "RACIAL",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 14,
+        "clue": "Like sauna rooms",
+        "answer": "STEAMY",
+        "row": 6,
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Kissing sound",
-        "answer": "MWAH",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "In the future",
-        "answer": "AHEAD",
+        "clue": "\"Now I get it!\"",
+        "answer": "OHH",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Knot again",
-        "answer": "RETIE",
+        "num": 2,
+        "clue": "\"Cowboy Carter\" singer",
+        "answer": "BEYONCE",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Nick at night?",
-        "answer": "SANTA",
+        "num": 3,
+        "clue": "Country that's west of North Macedonia",
+        "answer": "ALBANIA",
         "row": 0,
         "col": 3
       },
       {
-        "num": 6,
-        "clue": "Part of a shrimp that's often removed before eating",
-        "answer": "TAIL",
-        "row": 1,
+        "num": 4,
+        "clue": "___-Webster",
+        "answer": "MERRIAM",
+        "row": 0,
         "col": 4
+      },
+      {
+        "num": 5,
+        "clue": "If you take it away, a Midi becomes mid",
+        "answer": "ANI",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "Feeling blue",
+        "answer": "SAD",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 10,
+        "clue": "Medical professionals: Abbr.",
+        "answer": "DRS",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 11,
+        "clue": "What's perfectly safe to do before swimming, despite the common misconception",
+        "answer": "EAT",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 12,
+        "clue": "Mischievous",
+        "answer": "SLY",
+        "row": 4,
+        "col": 5
       }
     ]
   }

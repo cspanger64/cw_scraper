@@ -1,450 +1,366 @@
 {
   "size": [
-    11,
-    11
+    9,
+    10
   ],
   "grid": [
     [
-      "W",
-      "A",
-      "R",
-      "Y",
-      null,
-      "G",
+      "F",
       "L",
+      "E",
       "A",
-      "S",
+      null,
+      "T",
+      "U",
+      "B",
       "S",
       null
     ],
     [
-      "E",
-      "R",
-      "I",
-      "E",
-      null,
-      "R",
+      "L",
       "O",
-      "U",
-      "T",
-      "E",
-      "R"
+      "A",
+      "D",
+      null,
+      "A",
+      "S",
+      "A",
+      "N",
+      "A"
     ],
     [
-      "B",
-      "I",
-      "G",
-      "S",
       "U",
-      "R",
+      "P",
+      "T",
+      "O",
+      "T",
+      "H",
+      "E",
+      "J",
+      "O",
+      "B"
+    ],
+    [
+      null,
+      null,
+      null,
       "P",
       "R",
-      "I",
-      "S",
+      "O",
+      null,
+      "A",
+      "G",
       "E"
     ],
     [
-      null,
-      "A",
-      "S",
-      "A",
       "P",
+      "O",
+      "I",
+      "T",
+      "I",
+      "E",
+      "R",
       null,
       null,
+      null
+    ],
+    [
+      "O",
+      "D",
+      "D",
+      null,
+      null,
+      null,
+      "N",
       "A",
+      "B",
+      "S"
+    ],
+    [
+      "P",
+      "O",
+      "E",
       "T",
-      "T",
+      "I",
+      "C",
+      "A",
+      "L",
+      "L",
+      "Y"
+    ],
+    [
+      null,
+      "R",
+      "A",
+      "N",
+      "D",
+      "O",
+      null,
+      "P",
+      "U",
       "N"
     ],
     [
       null,
       null,
-      null,
-      "N",
-      "S",
-      "F",
-      "W",
-      null,
-      "C",
-      "E",
-      "O"
-    ],
-    [
-      null,
-      "W",
-      "I",
-      "D",
-      "E",
-      "R",
-      "I",
-      "G",
-      "H",
-      "T",
-      null
-    ],
-    [
-      "W",
-      "O",
-      "N",
-      null,
-      "T",
-      "O",
-      "T",
-      "O",
-      null,
-      null,
-      null
-    ],
-    [
-      "A",
-      "N",
-      "T",
-      "E",
-      null,
-      null,
-      "C",
-      "O",
-      "Z",
-      "Y",
-      null
-    ],
-    [
       "S",
       "T",
-      "R",
-      "E",
-      "T",
-      "C",
-      "H",
-      "G",
       "O",
-      "A",
-      "L"
-    ],
-    [
       "P",
-      "O",
-      "O",
-      "L",
-      "E",
-      "D",
       null,
-      "O",
-      "N",
-      "M",
-      "E"
-    ],
-    [
-      null,
-      "N",
       "S",
-      "Y",
-      "N",
-      "C",
-      null,
-      "L",
       "E",
-      "S",
-      "T"
+      "C"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "On guard",
-        "answer": "WARY",
+        "clue": "Pest on a pom",
+        "answer": "FLEA",
         "row": 0,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "Material used in Marc Chagall's masterpiece \"America Windows\"",
-        "answer": "GLASS",
+        "clue": "Large bathroom fixtures",
+        "answer": "TUBS",
         "row": 0,
         "col": 5
       },
       {
-        "num": 10,
-        "clue": "Lake south of the Niagara River",
-        "answer": "ERIE",
+        "num": 9,
+        "clue": "\"Get a ___ of this guy!\"",
+        "answer": "LOAD",
         "row": 1,
         "col": 0
       },
       {
-        "num": 11,
-        "clue": "Device connected to a modem",
-        "answer": "ROUTER",
+        "num": 10,
+        "clue": "Yoga pose",
+        "answer": "ASANA",
         "row": 1,
         "col": 5
       },
       {
-        "num": 13,
-        "clue": "\"Ooooooooooh!\"?",
-        "answer": "BIGSURPRISE",
+        "num": 12,
+        "clue": "Capable",
+        "answer": "UPTOTHEJOB",
         "row": 2,
         "col": 0
       },
       {
-        "num": 15,
-        "clue": "\"And make it snappy!\"",
-        "answer": "ASAP",
+        "num": 14,
+        "clue": "In favor of",
+        "answer": "PRO",
         "row": 3,
-        "col": 1
-      },
-      {
-        "num": 16,
-        "clue": "Abbr. before a person's name on an envelope",
-        "answer": "ATTN",
-        "row": 3,
-        "col": 7
-      },
-      {
-        "num": 17,
-        "clue": "Like X-rated content, in brief",
-        "answer": "NSFW",
-        "row": 4,
         "col": 3
       },
       {
-        "num": 20,
-        "clue": "Figure at the top of an org chart",
-        "answer": "CEO",
-        "row": 4,
-        "col": 8
-      },
-      {
-        "num": 21,
-        "clue": "\"Yessssssssss!\"?",
-        "answer": "WIDERIGHT",
-        "row": 5,
-        "col": 1
-      },
-      {
-        "num": 24,
-        "clue": "Came in first",
-        "answer": "WON",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "The dog in the classic film line \"... and your little dog, too\"",
-        "answer": "TOTO",
-        "row": 6,
-        "col": 4
-      },
-      {
-        "num": 26,
-        "clue": "Poker stake",
-        "answer": "ANTE",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 28,
-        "clue": "Comfortable and snug",
-        "answer": "COZY",
-        "row": 7,
-        "col": 6
-      },
-      {
-        "num": 31,
-        "clue": "\"Gooooooooool!\"?",
-        "answer": "STRETCHGOAL",
-        "row": 8,
-        "col": 0
-      },
-      {
-        "num": 35,
-        "clue": "Combined, as resources",
-        "answer": "POOLED",
-        "row": 9,
-        "col": 0
-      },
-      {
-        "num": 36,
-        "clue": "\"My treat\"",
-        "answer": "ONME",
-        "row": 9,
+        "num": 15,
+        "clue": "What cheese and wine do over time",
+        "answer": "AGE",
+        "row": 3,
         "col": 7
       },
       {
-        "num": 37,
-        "clue": "\"It's Gonna Be Me\" boy band",
-        "answer": "NSYNC",
-        "row": 10,
+        "num": 16,
+        "clue": "Actor Sidney of \"In the Heat of the Night\"",
+        "answer": "POITIER",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 20,
+        "clue": "Unusual",
+        "answer": "ODD",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 21,
+        "clue": "Catches, as criminals",
+        "answer": "NABS",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 25,
+        "clue": "In a thoughtful, imaginative style, as writing",
+        "answer": "POETICALLY",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 29,
+        "clue": "Complete stranger, in slang",
+        "answer": "RANDO",
+        "row": 7,
         "col": 1
       },
       {
-        "num": 38,
-        "clue": "\"___ we forget ...\"",
-        "answer": "LEST",
-        "row": 10,
+        "num": 30,
+        "clue": "\"Jokes about German sausage are the wurst,\" e.g.",
+        "answer": "PUN",
+        "row": 7,
+        "col": 7
+      },
+      {
+        "num": 31,
+        "clue": "Word on a red sign",
+        "answer": "STOP",
+        "row": 8,
+        "col": 2
+      },
+      {
+        "num": 32,
+        "clue": "College sports org. for Gators, Longhorns and Volunteers",
+        "answer": "SEC",
+        "row": 8,
         "col": 7
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Spider's creation",
-        "answer": "WEB",
+        "clue": "Target of a seasonal vaccine",
+        "answer": "FLU",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Diva's moment in the spotlight",
-        "answer": "ARIA",
+        "clue": "Cut (off)",
+        "answer": "LOP",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "18-wheelers",
-        "answer": "RIGS",
+        "clue": "Consume",
+        "answer": "EAT",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Two-word pillar of collaborative improv comedy",
-        "answer": "YESAND",
+        "clue": "Add a pet to the family, say",
+        "answer": "ADOPT",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Junkyard dog's warning",
-        "answer": "GRR",
+        "clue": "Chevrolet S.U.V. named after a lake",
+        "answer": "TAHOE",
         "row": 0,
         "col": 5
       },
       {
         "num": 6,
-        "clue": "Apt rhyme for \"chop\"",
-        "answer": "LOP",
+        "clue": "\"___ the Force, Luke\"",
+        "answer": "USE",
         "row": 0,
         "col": 6
       },
       {
         "num": 7,
-        "clue": "Atmosphere",
-        "answer": "AURA",
+        "clue": "Mexican state bordering California, informally",
+        "answer": "BAJA",
         "row": 0,
         "col": 7
       },
       {
         "num": 8,
-        "clue": "Bit of sewing",
-        "answer": "STITCH",
+        "clue": "Make out, to Brits",
+        "answer": "SNOG",
         "row": 0,
         "col": 8
       },
       {
-        "num": 9,
-        "clue": "Stanza with six lines",
-        "answer": "SESTET",
-        "row": 0,
+        "num": 11,
+        "clue": "Prez on Mount Rushmore",
+        "answer": "ABE",
+        "row": 1,
         "col": 9
       },
       {
-        "num": 12,
-        "clue": "Nevada city near Lake Tahoe",
-        "answer": "RENO",
-        "row": 1,
-        "col": 10
-      },
-      {
-        "num": 14,
-        "clue": "Unanticipated loss",
-        "answer": "UPSET",
+        "num": 13,
+        "clue": "Prefix with -ceratops",
+        "answer": "TRI",
         "row": 2,
         "col": 4
       },
       {
-        "num": 18,
-        "clue": "To and ___",
-        "answer": "FRO",
+        "num": 16,
+        "clue": "Mom's small business partner",
+        "answer": "POP",
         "row": 4,
-        "col": 5
+        "col": 0
+      },
+      {
+        "num": 17,
+        "clue": "One reason to plug in an air freshener",
+        "answer": "ODOR",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 18,
+        "clue": "Brainstorming session results, hopefully",
+        "answer": "IDEAS",
+        "row": 4,
+        "col": 2
       },
       {
         "num": 19,
-        "clue": "Halloween costume with a pointy hat and broom",
-        "answer": "WITCH",
+        "clue": "Genetic messenger",
+        "answer": "RNA",
         "row": 4,
         "col": 6
       },
       {
-        "num": 21,
-        "clue": "Chinese dumpling",
-        "answer": "WONTON",
-        "row": 5,
-        "col": 1
-      },
-      {
         "num": 22,
-        "clue": "Opening lines",
-        "answer": "INTROS",
-        "row": 5,
-        "col": 2
-      },
-      {
-        "num": 23,
-        "clue": "Number represented by 1 followed by 100 zeros",
-        "answer": "GOOGOL",
+        "clue": "Matterhorn range",
+        "answer": "ALPS",
         "row": 5,
         "col": 7
       },
       {
-        "num": 24,
-        "clue": "Insect whose females bear stingers, and whose males don't",
-        "answer": "WASP",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 27,
-        "clue": "Hard to grasp, in a way",
-        "answer": "EELY",
-        "row": 7,
-        "col": 3
-      },
-      {
-        "num": 29,
-        "clue": "___ blitz (defensive football tactic)",
-        "answer": "ZONE",
-        "row": 7,
+        "num": 23,
+        "clue": "Little Boy ___ (horn-blowing nursery rhyme character)",
+        "answer": "BLUE",
+        "row": 5,
         "col": 8
       },
       {
-        "num": 30,
-        "clue": "Orange Thanksgiving side dish",
-        "answer": "YAMS",
-        "row": 7,
+        "num": 24,
+        "clue": "Coordinate across devices",
+        "answer": "SYNC",
+        "row": 5,
         "col": 9
       },
       {
-        "num": 32,
-        "clue": "Lowest card in a royal flush",
-        "answer": "TEN",
-        "row": 8,
+        "num": 26,
+        "clue": "Explosive whose chemical formula is C7H5N3O6",
+        "answer": "TNT",
+        "row": 6,
+        "col": 3
+      },
+      {
+        "num": 27,
+        "clue": "Common response to \"Who wants dessert?\"",
+        "answer": "IDO",
+        "row": 6,
         "col": 4
       },
       {
-        "num": 33,
-        "clue": "Public health org.",
-        "answer": "CDC",
-        "row": 8,
+        "num": 28,
+        "clue": "___ a plea",
+        "answer": "COP",
+        "row": 6,
         "col": 5
-      },
-      {
-        "num": 34,
-        "clue": "Permit",
-        "answer": "LET",
-        "row": 8,
-        "col": 10
       }
     ]
   }
