@@ -1,69 +1,41 @@
 {
   "size": [
-    7,
-    7
+    5,
+    5
   ],
   "grid": [
     [
       null,
-      "O",
-      "B",
       "A",
-      "M",
-      "A",
-      "S"
-    ],
-    [
-      null,
-      "H",
-      "E",
-      "L",
-      "E",
-      "N",
-      "A"
-    ],
-    [
-      null,
-      "H",
-      "Y",
-      "B",
-      "R",
-      "I",
-      "D"
-    ],
-    [
-      null,
-      null,
-      "O",
-      "A",
-      "R",
-      null,
-      null
-    ],
-    [
-      "D",
-      "E",
-      "N",
-      "N",
-      "I",
       "S",
-      null
+      "S",
+      "T"
     ],
     [
-      "R",
-      "A",
+      null,
       "C",
-      "I",
+      "H",
       "A",
-      "L",
+      "I"
+    ],
+    [
+      "P",
+      "H",
+      "O",
+      "N",
+      "E"
+    ],
+    [
+      "B",
+      "O",
+      "N",
+      "D",
       null
     ],
     [
-      "S",
-      "T",
+      "J",
+      "O",
       "E",
-      "A",
-      "M",
       "Y",
       null
     ]
@@ -72,117 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "White House couple of the early 2010s",
-        "answer": "OBAMAS",
+        "clue": "The \"A\" of T.A.: Abbr.",
+        "answer": "ASST",
         "row": 0,
         "col": 1
       },
       {
-        "num": 7,
-        "clue": "Capital of Montana",
-        "answer": "HELENA",
+        "num": 5,
+        "clue": "___ latte (drink with spiced black tea)",
+        "answer": "CHAI",
         "row": 1,
         "col": 1
       },
       {
-        "num": 8,
-        "clue": "Working arrangement that splits remote and in-person",
-        "answer": "HYBRID",
+        "num": 6,
+        "clue": "Call on me!",
+        "answer": "PHONE",
         "row": 2,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 9,
-        "clue": "Rowboat paddle",
-        "answer": "OAR",
+        "num": 7,
+        "clue": "High-profile role for Robert Pattinson",
+        "answer": "BOND",
         "row": 3,
-        "col": 2
+        "col": 0
       },
       {
-        "num": 10,
-        "clue": "Narcissistic bar owner on \"It's Always Sunny in Philadelphia\"",
-        "answer": "DENNIS",
+        "num": 8,
+        "clue": "Baby kangaroo",
+        "answer": "JOEY",
         "row": 4,
-        "col": 0
-      },
-      {
-        "num": 13,
-        "clue": "Kind of injustice written about in James Baldwin's \"The Fire Next Time\"",
-        "answer": "RACIAL",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 14,
-        "clue": "Like sauna rooms",
-        "answer": "STEAMY",
-        "row": 6,
         "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "\"Now I get it!\"",
-        "answer": "OHH",
+        "clue": "Sound of a sneeze",
+        "answer": "ACHOO",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "\"Cowboy Carter\" singer",
-        "answer": "BEYONCE",
+        "clue": "Gleamed bright",
+        "answer": "SHONE",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Country that's west of North Macedonia",
-        "answer": "ALBANIA",
+        "clue": "Like the Sahara and a seashore",
+        "answer": "SANDY",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "___-Webster",
-        "answer": "MERRIAM",
+        "clue": "Frequent result of a tic-tac-toe game",
+        "answer": "TIE",
         "row": 0,
         "col": 4
       },
       {
-        "num": 5,
-        "clue": "If you take it away, a Midi becomes mid",
-        "answer": "ANI",
-        "row": 0,
-        "col": 5
-      },
-      {
         "num": 6,
-        "clue": "Feeling blue",
-        "answer": "SAD",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 10,
-        "clue": "Medical professionals: Abbr.",
-        "answer": "DRS",
-        "row": 4,
+        "clue": "Three-letter sandwich, informally",
+        "answer": "PBJ",
+        "row": 2,
         "col": 0
-      },
-      {
-        "num": 11,
-        "clue": "What's perfectly safe to do before swimming, despite the common misconception",
-        "answer": "EAT",
-        "row": 4,
-        "col": 1
-      },
-      {
-        "num": 12,
-        "clue": "Mischievous",
-        "answer": "SLY",
-        "row": 4,
-        "col": 5
       }
     ]
   }
