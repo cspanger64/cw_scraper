@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
-      "A",
-      "S",
-      "S",
-      "T"
+      "M",
+      "V",
+      "P",
+      "S"
     ],
     [
-      null,
-      "C",
-      "H",
+      "V",
+      "I",
+      "O",
+      "L",
+      "A"
+    ],
+    [
       "A",
-      "I"
+      "X",
+      "I",
+      "O",
+      "M"
     ],
     [
       "P",
-      "H",
-      "O",
-      "N",
-      "E"
-    ],
-    [
-      "B",
-      "O",
-      "N",
-      "D",
+      "E",
+      "L",
+      "T",
       null
     ],
     [
-      "J",
-      "O",
       "E",
-      "Y",
+      "R",
+      "A",
+      null,
       null
     ]
   ],
@@ -44,36 +44,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "The \"A\" of T.A.: Abbr.",
-        "answer": "ASST",
+        "clue": "Awards won by Wayne Gretzky, Steph Curry and Peyton Manning, for short",
+        "answer": "MVPS",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "___ latte (drink with spiced black tea)",
-        "answer": "CHAI",
+        "clue": "Instrument that becomes 2-Down if you swap two letters",
+        "answer": "VIOLA",
         "row": 1,
-        "col": 1
+        "col": 0
       },
       {
         "num": 6,
-        "clue": "Call on me!",
-        "answer": "PHONE",
+        "clue": "Widely accepted rule",
+        "answer": "AXIOM",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "High-profile role for Robert Pattinson",
-        "answer": "BOND",
+        "clue": "Animal hide",
+        "answer": "PELT",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Baby kangaroo",
-        "answer": "JOEY",
+        "clue": "Villain ___",
+        "answer": "ERA",
         "row": 4,
         "col": 0
       }
@@ -81,37 +81,37 @@
     "down": [
       {
         "num": 1,
-        "clue": "Sound of a sneeze",
-        "answer": "ACHOO",
+        "clue": "Tonic, in a vodka tonic",
+        "answer": "MIXER",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Gleamed bright",
-        "answer": "SHONE",
+        "clue": "Exclamation that becomes 5-Across if you swap two letters",
+        "answer": "VOILA",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Like the Sahara and a seashore",
-        "answer": "SANDY",
+        "clue": "Secret plan",
+        "answer": "PLOT",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Frequent result of a tic-tac-toe game",
-        "answer": "TIE",
+        "clue": "___ Altman, subject of the 2026 film \"Artificial\"",
+        "answer": "SAM",
         "row": 0,
         "col": 4
       },
       {
-        "num": 6,
-        "clue": "Three-letter sandwich, informally",
-        "answer": "PBJ",
-        "row": 2,
+        "num": 5,
+        "clue": "Use an e-cig",
+        "answer": "VAPE",
+        "row": 1,
         "col": 0
       }
     ]

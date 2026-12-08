@@ -1,366 +1,392 @@
 {
   "size": [
-    9,
+    10,
     10
   ],
   "grid": [
     [
-      "F",
-      "L",
+      "O",
+      "O",
+      "Z",
       "E",
-      "A",
+      "D",
       null,
-      "T",
-      "U",
-      "B",
+      "D",
+      "R",
       "S",
       null
     ],
     [
-      "L",
-      "O",
       "A",
-      "D",
-      null,
-      "A",
-      "S",
-      "A",
+      "R",
+      "E",
       "N",
-      "A"
-    ],
-    [
-      "U",
-      "P",
-      "T",
-      "O",
-      "T",
-      "H",
-      "E",
-      "J",
-      "O",
-      "B"
-    ],
-    [
-      null,
-      null,
-      null,
-      "P",
-      "R",
-      "O",
-      null,
       "A",
-      "G",
-      "E"
-    ],
-    [
-      "P",
-      "O",
-      "I",
-      "T",
-      "I",
+      null,
       "E",
-      "R",
-      null,
-      null,
+      "O",
+      "N",
       null
     ],
     [
-      "O",
-      "D",
-      "D",
-      null,
-      null,
-      null,
-      "N",
-      "A",
-      "B",
-      "S"
-    ],
-    [
-      "P",
-      "O",
-      "E",
       "T",
-      "I",
+      "A",
+      "R",
+      "D",
+      "Y",
+      null,
       "C",
-      "A",
       "L",
-      "L",
-      "Y"
-    ],
-    [
-      null,
-      "R",
       "A",
-      "N",
-      "D",
-      "O",
-      null,
-      "P",
-      "U",
       "N"
     ],
     [
       null,
+      "L",
+      "O",
+      "O",
       null,
+      "R",
+      "A",
+      "L",
+      "P",
+      "H"
+    ],
+    [
+      null,
+      null,
+      "T",
+      "R",
+      "U",
+      "E",
+      null,
+      "E",
+      "S",
+      "L"
+    ],
+    [
+      null,
+      "C",
+      "O",
+      "A",
       "S",
       "T",
+      "E",
+      "R",
+      null,
+      null
+    ],
+    [
+      "D",
+      "O",
+      "H",
+      null,
+      "O",
       "O",
       "P",
       null,
-      "S",
+      null,
+      null
+    ],
+    [
+      "I",
+      "N",
       "E",
-      "C"
+      "S",
+      null,
+      "O",
+      "C",
+      "E",
+      "A",
+      "N"
+    ],
+    [
+      "A",
+      "E",
+      "R",
+      "O",
+      null,
+      "K",
+      "O",
+      "A",
+      "L",
+      "A"
+    ],
+    [
+      "L",
+      "Y",
+      "O",
+      "N",
+      null,
+      null,
+      "T",
+      "R",
+      "I",
+      "P"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Pest on a pom",
-        "answer": "FLEA",
+        "clue": "Seeped",
+        "answer": "OOZED",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Large bathroom fixtures",
-        "answer": "TUBS",
+        "num": 6,
+        "clue": "OB/GYNs, e.g.",
+        "answer": "DRS",
         "row": 0,
-        "col": 5
+        "col": 6
       },
       {
         "num": 9,
-        "clue": "\"Get a ___ of this guy!\"",
-        "answer": "LOAD",
+        "clue": "Ice skating spot",
+        "answer": "ARENA",
         "row": 1,
         "col": 0
       },
       {
         "num": 10,
-        "clue": "Yoga pose",
-        "answer": "ASANA",
+        "clue": "Word hidden in \"limited time only,\" inaptly",
+        "answer": "EON",
         "row": 1,
-        "col": 5
+        "col": 6
       },
       {
-        "num": 12,
-        "clue": "Capable",
-        "answer": "UPTOTHEJOB",
+        "num": 11,
+        "clue": "Late to school",
+        "answer": "TARDY",
         "row": 2,
         "col": 0
       },
       {
-        "num": 14,
-        "clue": "In favor of",
-        "answer": "PRO",
-        "row": 3,
-        "col": 3
-      },
-      {
-        "num": 15,
-        "clue": "What cheese and wine do over time",
-        "answer": "AGE",
-        "row": 3,
-        "col": 7
-      },
-      {
-        "num": 16,
-        "clue": "Actor Sidney of \"In the Heat of the Night\"",
-        "answer": "POITIER",
-        "row": 4,
-        "col": 0
-      },
-      {
-        "num": 20,
-        "clue": "Unusual",
-        "answer": "ODD",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 21,
-        "clue": "Catches, as criminals",
-        "answer": "NABS",
-        "row": 5,
+        "num": 12,
+        "clue": "Traditional social unit in the Scottish Highlands",
+        "answer": "CLAN",
+        "row": 2,
         "col": 6
       },
       {
-        "num": 25,
-        "clue": "In a thoughtful, imaginative style, as writing",
-        "answer": "POETICALLY",
+        "num": 14,
+        "clue": "Lav",
+        "answer": "LOO",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "num": 15,
+        "clue": "Fashion icon ___ Lauren",
+        "answer": "RALPH",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "num": 16,
+        "clue": "Factual",
+        "answer": "TRUE",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 18,
+        "clue": "Subj. for refugees in the U.S., maybe",
+        "answer": "ESL",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "num": 19,
+        "clue": "See 7-Down",
+        "answer": "COASTER",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 21,
+        "clue": "Cry accompanying a head slap",
+        "answer": "DOH",
         "row": 6,
         "col": 0
       },
       {
-        "num": 29,
-        "clue": "Complete stranger, in slang",
-        "answer": "RANDO",
+        "num": 22,
+        "clue": "Alley ___",
+        "answer": "OOP",
+        "row": 6,
+        "col": 4
+      },
+      {
+        "num": 23,
+        "clue": "Spanish form of Agnes",
+        "answer": "INES",
         "row": 7,
-        "col": 1
+        "col": 0
+      },
+      {
+        "num": 25,
+        "clue": "Water-related word that serves as an acronym for the \"Big Five\" personality traits",
+        "answer": "OCEAN",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 29,
+        "clue": "Musical lead-in to -smith",
+        "answer": "AERO",
+        "row": 8,
+        "col": 0
       },
       {
         "num": 30,
-        "clue": "\"Jokes about German sausage are the wurst,\" e.g.",
-        "answer": "PUN",
-        "row": 7,
-        "col": 7
+        "clue": "Marsupial with a large, black nose",
+        "answer": "KOALA",
+        "row": 8,
+        "col": 5
       },
       {
         "num": 31,
-        "clue": "Word on a red sign",
-        "answer": "STOP",
-        "row": 8,
-        "col": 2
+        "clue": "Third-largest city in France",
+        "answer": "LYON",
+        "row": 9,
+        "col": 0
       },
       {
         "num": 32,
-        "clue": "College sports org. for Gators, Longhorns and Volunteers",
-        "answer": "SEC",
-        "row": 8,
-        "col": 7
+        "clue": "Vacation",
+        "answer": "TRIP",
+        "row": 9,
+        "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Target of a seasonal vaccine",
-        "answer": "FLU",
+        "clue": "Granola morsel",
+        "answer": "OAT",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Cut (off)",
-        "answer": "LOP",
+        "clue": "___ testimony",
+        "answer": "ORAL",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Consume",
-        "answer": "EAT",
+        "clue": "Transformation involving rapid success",
+        "answer": "ZEROTOHERO",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Add a pet to the family, say",
-        "answer": "ADOPT",
+        "clue": "\"Bewitched\" witch on old TV",
+        "answer": "ENDORA",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Chevrolet S.U.V. named after a lake",
-        "answer": "TAHOE",
+        "clue": "The \"DD\" in MM/DD/YYYY",
+        "answer": "DAY",
         "row": 0,
-        "col": 5
+        "col": 4
       },
       {
         "num": 6,
-        "clue": "\"___ the Force, Luke\"",
-        "answer": "USE",
+        "clue": "Ten: Prefix",
+        "answer": "DECA",
         "row": 0,
         "col": 6
       },
       {
         "num": 7,
-        "clue": "Mexican state bordering California, informally",
-        "answer": "BAJA",
+        "clue": "With 19-Across, amusement park ride depicted in this puzzle",
+        "answer": "ROLLER",
         "row": 0,
         "col": 7
       },
       {
         "num": 8,
-        "clue": "Make out, to Brits",
-        "answer": "SNOG",
+        "clue": "Applause, at a poetry slam",
+        "answer": "SNAPS",
         "row": 0,
         "col": 8
       },
       {
-        "num": 11,
-        "clue": "Prez on Mount Rushmore",
-        "answer": "ABE",
-        "row": 1,
+        "num": 13,
+        "clue": "Org. for Penguins and Panthers",
+        "answer": "NHL",
+        "row": 2,
         "col": 9
       },
       {
-        "num": 13,
-        "clue": "Prefix with -ceratops",
-        "answer": "TRI",
-        "row": 2,
-        "col": 4
-      },
-      {
-        "num": 16,
-        "clue": "Mom's small business partner",
-        "answer": "POP",
-        "row": 4,
-        "col": 0
+        "num": 15,
+        "clue": "Tried for a higher score on, as a standardized test",
+        "answer": "RETOOK",
+        "row": 3,
+        "col": 5
       },
       {
         "num": 17,
-        "clue": "One reason to plug in an air freshener",
-        "answer": "ODOR",
+        "clue": "___ Canine Program (program in which dogs spend time with military families): Abbr.",
+        "answer": "USO",
         "row": 4,
-        "col": 1
-      },
-      {
-        "num": 18,
-        "clue": "Brainstorming session results, hopefully",
-        "answer": "IDEAS",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 19,
-        "clue": "Genetic messenger",
-        "answer": "RNA",
-        "row": 4,
-        "col": 6
-      },
-      {
-        "num": 22,
-        "clue": "Matterhorn range",
-        "answer": "ALPS",
-        "row": 5,
-        "col": 7
-      },
-      {
-        "num": 23,
-        "clue": "Little Boy ___ (horn-blowing nursery rhyme character)",
-        "answer": "BLUE",
-        "row": 5,
-        "col": 8
-      },
-      {
-        "num": 24,
-        "clue": "Coordinate across devices",
-        "answer": "SYNC",
-        "row": 5,
-        "col": 9
-      },
-      {
-        "num": 26,
-        "clue": "Explosive whose chemical formula is C7H5N3O6",
-        "answer": "TNT",
-        "row": 6,
-        "col": 3
-      },
-      {
-        "num": 27,
-        "clue": "Common response to \"Who wants dessert?\"",
-        "answer": "IDO",
-        "row": 6,
         "col": 4
       },
       {
-        "num": 28,
-        "clue": "___ a plea",
-        "answer": "COP",
+        "num": 19,
+        "clue": "___ Island, New York home to the first 7-Down/19-Across in the U.S.",
+        "answer": "CONEY",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 20,
+        "clue": "Theme park whose first 7-Down/19-Across opened in 2022",
+        "answer": "EPCOT",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 21,
+        "clue": "Punch the numbers?",
+        "answer": "DIAL",
         "row": 6,
-        "col": 5
+        "col": 0
+      },
+      {
+        "num": 24,
+        "clue": "Daddy's boy",
+        "answer": "SON",
+        "row": 7,
+        "col": 3
+      },
+      {
+        "num": 26,
+        "clue": "Prominent feature of a bunny",
+        "answer": "EAR",
+        "row": 7,
+        "col": 7
+      },
+      {
+        "num": 27,
+        "clue": "Boxer Muhammad",
+        "answer": "ALI",
+        "row": 7,
+        "col": 8
+      },
+      {
+        "num": 28,
+        "clue": "Quick recharge",
+        "answer": "NAP",
+        "row": 7,
+        "col": 9
       }
     ]
   }
