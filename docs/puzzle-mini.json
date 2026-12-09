@@ -1,41 +1,54 @@
 {
   "size": [
-    5,
-    5
+    6,
+    6
   ],
   "grid": [
     [
       null,
-      "M",
-      "V",
+      null,
+      null,
+      "H",
+      "B",
+      "O"
+    ],
+    [
+      null,
+      "S",
       "P",
+      "O",
+      "O",
+      "F"
+    ],
+    [
+      "A",
+      "L",
+      "O",
+      "T",
+      "O",
+      "F"
+    ],
+    [
+      "L",
+      "A",
+      "T",
+      "K",
+      "E",
       "S"
     ],
     [
-      "V",
-      "I",
-      "O",
-      "L",
-      "A"
-    ],
-    [
       "A",
-      "X",
-      "I",
-      "O",
-      "M"
-    ],
-    [
-      "P",
-      "E",
-      "L",
+      "C",
       "T",
+      "E",
+      "D",
       null
     ],
     [
-      "E",
-      "R",
-      "A",
+      "S",
+      "K",
+      "Y",
+      "Y",
       null,
       null
     ]
@@ -44,74 +57,88 @@
     "across": [
       {
         "num": 1,
-        "clue": "Awards won by Wayne Gretzky, Steph Curry and Peyton Manning, for short",
-        "answer": "MVPS",
+        "clue": "\"Curb Your Enthusiasm\" airer",
+        "answer": "HBO",
         "row": 0,
+        "col": 3
+      },
+      {
+        "num": 4,
+        "clue": "Comedic send-up",
+        "answer": "SPOOF",
+        "row": 1,
         "col": 1
       },
       {
-        "num": 5,
-        "clue": "Instrument that becomes 2-Down if you swap two letters",
-        "answer": "VIOLA",
-        "row": 1,
-        "col": 0
-      },
-      {
         "num": 6,
-        "clue": "Widely accepted rule",
-        "answer": "AXIOM",
+        "clue": "Many, many",
+        "answer": "ALOTOF",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Animal hide",
-        "answer": "PELT",
+        "clue": "Fried potato pancakes",
+        "answer": "LATKES",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Villain ___",
-        "answer": "ERA",
+        "clue": "Performed on Broadway",
+        "answer": "ACTED",
         "row": 4,
+        "col": 0
+      },
+      {
+        "num": 9,
+        "clue": "Vodka brand in blue bottles",
+        "answer": "SKYY",
+        "row": 5,
         "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Tonic, in a vodka tonic",
-        "answer": "MIXER",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 2,
-        "clue": "Exclamation that becomes 5-Across if you swap two letters",
-        "answer": "VOILA",
-        "row": 0,
-        "col": 2
-      },
-      {
-        "num": 3,
-        "clue": "Secret plan",
-        "answer": "PLOT",
+        "clue": "Laptop shortcut",
+        "answer": "HOTKEY",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "___ Altman, subject of the 2026 film \"Artificial\"",
-        "answer": "SAM",
+        "num": 2,
+        "clue": "Reacted to a bad call, maybe",
+        "answer": "BOOED",
         "row": 0,
         "col": 4
       },
       {
-        "num": 5,
-        "clue": "Use an e-cig",
-        "answer": "VAPE",
+        "num": 3,
+        "clue": "Turn-___ (causes of the ick)",
+        "answer": "OFFS",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 4,
+        "clue": "Office messaging software",
+        "answer": "SLACK",
         "row": 1,
+        "col": 1
+      },
+      {
+        "num": 5,
+        "clue": "#1 kind of training for kids?",
+        "answer": "POTTY",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "num": 6,
+        "clue": "\"Ah well, so it goes\"",
+        "answer": "ALAS",
+        "row": 2,
         "col": 0
       }
     ]
