@@ -119,8 +119,11 @@ function buildNumbering(puzzle) {
   for (let r = 0; r < R; r++) {
     for (let c = 0; c < C; c++) {
       if (!isWhite(grid[r][c])) continue;
-      const startsAcross = (c === 0 || !isWhite(grid[r][c - 1]));
-      const startsDown = (r === 0 || !isWhite(grid[r - 1][c]));
+      // A cell is numbered only if it starts a run of 2+ squares. A lone white
+      // square between black ones (an "unchecked" cell, which NYT Midi grids
+      // allow) belongs to just one word and is never numbered.
+      const startsAcross = (c === 0 || !isWhite(grid[r][c - 1])) && (c + 1 < C && isWhite(grid[r][c + 1]));
+      const startsDown = (r === 0 || !isWhite(grid[r - 1][c])) && (r + 1 < R && isWhite(grid[r + 1][c]));
       if (startsAcross || startsDown) startNums[r][c] = n++;
     }
   }
@@ -183,7 +186,7 @@ function buildUI(puzzle) {
           const startC = c; const num = numbering[r][c];
           let coords = [], length = 0;
           while (c < C && isWhite(grid[r][c])) { coords.push([r, c]); length++; c++; }
-          out.push({ num, r, c: startC, length, coords, dir: 'across' });
+          if (length >= 2) out.push({ num, r, c: startC, length, coords, dir: 'across' });
         } else c++;
       }
     }
@@ -198,15 +201,19 @@ function buildUI(puzzle) {
           const startR = r; const num = numbering[r][c];
           let coords = [], length = 0;
           while (r < R && isWhite(grid[r][c])) { coords.push([r, c]); length++; r++; }
-          out.push({ num, r: startR, c, length, coords, dir: 'down' });
+          if (length >= 2) out.push({ num, r: startR, c, length, coords, dir: 'down' });
         } else r++;
       }
     }
     return out;
   }
 
-  const slotsA = slotsAcross();
-  const slotsD = slotsDown();
+  // Across slots come out in row order, which already matches numeric order.
+  // Down slots are collected column by column, which on any grid with black
+  // squares does NOT -- so sort by clue number. This keeps the Down list, the
+  // arrow-key cycling, and "next clue" all in the order the clues are numbered.
+  const slotsA = slotsAcross().sort((a, b) => a.num - b.num);
+  const slotsD = slotsDown().sort((a, b) => a.num - b.num);
   // Combined in the same order as the two clue lists are displayed:
   // all across (in grid order), then all down (in grid order). Cycling
   // walks this single list so 1A,6A,7A,8A,9A -> 1D,2D,3D,4D,5D -> back to 1A.
