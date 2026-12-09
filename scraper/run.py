@@ -41,6 +41,9 @@ def build_one(kind: str, max_dim: int) -> bool:
                 puzzle_json = parse_crossword(clues, max_dim=max_dim)
             except Exception as e:
                 log(f"[-] [{kind}] couldn't build a grid from this source ({e}); trying next source")
+                # Dump the data so a failure can be reproduced exactly from the log alone.
+                dump = " ".join(f"{c['position']}={c['answer']}" for c in clues)
+                log(f"[-] [{kind}] clue data for debugging: {dump}")
                 clues = []
                 continue
             break
