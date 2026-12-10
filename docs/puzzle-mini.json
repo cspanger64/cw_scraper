@@ -1,55 +1,42 @@
 {
   "size": [
-    6,
-    6
+    5,
+    5
   ],
   "grid": [
     [
       null,
-      null,
-      null,
-      "H",
-      "B",
-      "O"
-    ],
-    [
-      null,
-      "S",
-      "P",
-      "O",
-      "O",
-      "F"
-    ],
-    [
-      "A",
+      "F",
+      "I",
       "L",
-      "O",
-      "T",
-      "O",
-      "F"
-    ],
-    [
-      "L",
-      "A",
-      "T",
-      "K",
-      "E",
-      "S"
-    ],
-    [
-      "A",
-      "C",
-      "T",
-      "E",
-      "D",
       null
     ],
     [
+      "M",
+      "I",
+      "X",
+      "E",
+      "D"
+    ],
+    [
+      "C",
+      "O",
+      "N",
+      "D",
+      "O"
+    ],
+    [
       "S",
-      "K",
-      "Y",
-      "Y",
+      "N",
+      "A",
+      "G",
+      "S"
+    ],
+    [
       null,
+      "A",
+      "Y",
+      "E",
       null
     ]
   ],
@@ -57,89 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "\"Curb Your Enthusiasm\" airer",
-        "answer": "HBO",
+        "clue": "Chick-___-A",
+        "answer": "FIL",
         "row": 0,
-        "col": 3
-      },
-      {
-        "num": 4,
-        "clue": "Comedic send-up",
-        "answer": "SPOOF",
-        "row": 1,
         "col": 1
       },
       {
+        "num": 4,
+        "clue": "Like some emotions, results and drinks",
+        "answer": "MIXED",
+        "row": 1,
+        "col": 0
+      },
+      {
         "num": 6,
-        "clue": "Many, many",
-        "answer": "ALOTOF",
+        "clue": "Apartment for purchase",
+        "answer": "CONDO",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Fried potato pancakes",
-        "answer": "LATKES",
+        "clue": "Catches, as a wool sweater might",
+        "answer": "SNAGS",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Performed on Broadway",
-        "answer": "ACTED",
+        "clue": "\"Yes, captain!\"",
+        "answer": "AYE",
         "row": 4,
-        "col": 0
-      },
-      {
-        "num": 9,
-        "clue": "Vodka brand in blue bottles",
-        "answer": "SKYY",
-        "row": 5,
-        "col": 0
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Laptop shortcut",
-        "answer": "HOTKEY",
+        "clue": "Princess who says \"I want what any princess wants: To live happily ever after ... with the ogre I married!\"",
+        "answer": "FIONA",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 2,
+        "clue": "Cancel, in Pig Latin",
+        "answer": "IXNAY",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 3,
+        "clue": "Precarious spot to stand on a cliff",
+        "answer": "LEDGE",
         "row": 0,
         "col": 3
       },
       {
-        "num": 2,
-        "clue": "Reacted to a bad call, maybe",
-        "answer": "BOOED",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 3,
-        "clue": "Turn-___ (causes of the ick)",
-        "answer": "OFFS",
-        "row": 0,
-        "col": 5
-      },
-      {
         "num": 4,
-        "clue": "Office messaging software",
-        "answer": "SLACK",
+        "clue": "Rap artists",
+        "answer": "MCS",
         "row": 1,
-        "col": 1
+        "col": 0
       },
       {
         "num": 5,
-        "clue": "#1 kind of training for kids?",
-        "answer": "POTTY",
+        "clue": "\"Por quÃ© no los ___?\" (\"Why not both?\")",
+        "answer": "DOS",
         "row": 1,
-        "col": 2
-      },
-      {
-        "num": 6,
-        "clue": "\"Ah well, so it goes\"",
-        "answer": "ALAS",
-        "row": 2,
-        "col": 0
+        "col": 4
       }
     ]
   }

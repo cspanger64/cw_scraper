@@ -1,411 +1,399 @@
 {
   "size": [
-    11,
+    10,
     10
   ],
   "grid": [
     [
       null,
+      "F",
+      "A",
+      "D",
+      "S",
+      null,
+      "R",
+      "A",
+      "F",
+      "T"
+    ],
+    [
+      null,
+      "O",
+      "K",
+      "R",
+      "A",
+      null,
+      "B",
+      "O",
+      "R",
+      "E"
+    ],
+    [
+      null,
+      "R",
+      "A",
+      "I",
+      "N",
+      null,
+      "I",
+      "R",
+      "A",
+      "N"
+    ],
+    [
       null,
       null,
-      "C",
+      null,
+      "E",
+      "E",
+      "L",
+      null,
+      "T",
       "U",
-      "K",
-      "E",
-      "S",
-      null,
-      null
+      "T"
     ],
     [
-      null,
-      null,
-      "S",
-      "H",
-      "R",
-      "I",
-      "E",
-      "K",
-      "S",
-      null
-    ],
-    [
-      "S",
       "P",
-      "H",
+      "A",
       "I",
-      "N",
-      "X",
-      "L",
+      "D",
+      null,
       "I",
-      "K",
-      "E"
+      "P",
+      "A",
+      "D",
+      null
     ],
     [
-      "T",
-      "R",
       "A",
-      "M",
+      "B",
       "S",
       null,
-      null,
-      "R",
-      "A",
-      "D"
-    ],
-    [
-      "O",
-      "O",
-      "Z",
+      "F",
+      "E",
       "E",
       null,
-      "C",
-      "A",
-      "T",
-      "T",
-      "Y"
+      null,
+      null
     ],
     [
-      "I",
-      "M",
-      "A",
-      null,
-      "L",
+      "N",
       "A",
       "P",
-      "S",
-      "E",
-      "S"
+      null,
+      "A",
+      "U",
+      "R",
+      "O",
+      "R",
+      "A"
     ],
     [
+      null,
       "C",
       "O",
-      "M",
-      "M",
-      "E",
+      "I",
       "N",
-      "T",
       null,
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      null,
-      "E",
-      "T",
-      "A",
-      null,
-      "T",
       "I",
-      "M"
-    ],
-    [
-      "L",
-      "I",
+      "C",
       "O",
-      "N",
+      "N"
+    ],
+    [
+      null,
+      "U",
       "S",
+      "P",
+      "S",
+      null,
       "S",
       "H",
-      "A",
-      "R",
-      "E"
-    ],
-    [
-      "E",
-      "R",
-      "A",
-      "S",
-      null,
-      "T",
-      "E",
-      "X",
-      "A",
-      "S"
-    ],
-    [
       "O",
-      "K",
-      "R",
+      "T"
+    ],
+    [
+      null,
+      "S",
+      "E",
       "A",
       null,
-      "A",
+      null,
+      "H",
+      "O",
       "M",
-      "I",
-      "S",
-      "H"
+      "E"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Long, green veggies",
-        "answer": "CUKES",
+        "clue": "Cultural crazes",
+        "answer": "FADS",
         "row": 0,
-        "col": 3
+        "col": 1
       },
       {
-        "num": 6,
-        "clue": "Squawks",
-        "answer": "SHRIEKS",
+        "num": 5,
+        "clue": "Watercraft that can require inflation",
+        "answer": "RAFT",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 9,
+        "clue": "Gumbo ingredient",
+        "answer": "OKRA",
         "row": 1,
-        "col": 2
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "Social media response after seeing a pic of an Egyptian attraction?",
-        "answer": "SPHINXLIKE",
-        "row": 2,
-        "col": 0
+        "num": 10,
+        "clue": "Yawn-inducing speaker",
+        "answer": "BORE",
+        "row": 1,
+        "col": 6
       },
       {
         "num": 11,
-        "clue": "Vehicles connecting airport terminals",
-        "answer": "TRAMS",
-        "row": 3,
-        "col": 0
+        "clue": "Thunderstorm precipitation",
+        "answer": "RAIN",
+        "row": 2,
+        "col": 1
       },
       {
         "num": 12,
-        "clue": "\"Far out, dude!\"",
-        "answer": "RAD",
+        "clue": "\"Eyes front, 11-Across!\"",
+        "answer": "IRAN",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "num": 13,
+        "clue": "Moray, for one",
+        "answer": "EEL",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "num": 15,
+        "clue": "King ___ (famed Egyptian pharaoh, informally)",
+        "answer": "TUT",
         "row": 3,
         "col": 7
       },
       {
-        "num": 13,
-        "clue": "Move like molasses",
-        "answer": "OOZE",
+        "num": 16,
+        "clue": "Settled, as a tab",
+        "answer": "PAID",
         "row": 4,
         "col": 0
       },
       {
-        "num": 14,
-        "clue": "With 18-Across, social media response after seeing an image of cuddly kittens?",
-        "answer": "CATTY",
+        "num": 19,
+        "clue": "\"Eyes front, 16-Across!\"",
+        "answer": "IPAD",
         "row": 4,
         "col": 5
       },
       {
-        "num": 16,
-        "clue": "\"___ bit confused\"",
-        "answer": "IMA",
+        "num": 21,
+        "clue": "Situp muscles",
+        "answer": "ABS",
         "row": 5,
         "col": 0
       },
       {
-        "num": 17,
-        "clue": "Memory slip-ups",
-        "answer": "LAPSES",
+        "num": 22,
+        "clue": "Convenience charge",
+        "answer": "FEE",
         "row": 5,
         "col": 4
       },
       {
-        "num": 18,
-        "clue": "See 14-Across",
-        "answer": "COMMENT",
+        "num": 23,
+        "clue": "40 winks",
+        "answer": "NAP",
         "row": 6,
         "col": 0
       },
       {
-        "num": 20,
-        "clue": "Figure that can get pushed back because of engine trouble, for short",
-        "answer": "ETA",
-        "row": 7,
-        "col": 3
-      },
-      {
-        "num": 21,
-        "clue": "Country singer McGraw",
-        "answer": "TIM",
-        "row": 7,
-        "col": 7
-      },
-      {
         "num": 24,
-        "clue": "Social media response after seeing a video of Detroit's game-winning touchdown?",
-        "answer": "LIONSSHARE",
-        "row": 8,
-        "col": 0
+        "clue": "Polar phenomenon sometimes visible in the night sky",
+        "answer": "AURORA",
+        "row": 6,
+        "col": 4
       },
       {
         "num": 28,
-        "clue": "Time periods",
-        "answer": "ERAS",
-        "row": 9,
-        "col": 0
-      },
-      {
-        "num": 29,
-        "clue": "U.S. state since 1845",
-        "answer": "TEXAS",
-        "row": 9,
-        "col": 5
+        "clue": "Loonie or toonie, in Canada",
+        "answer": "COIN",
+        "row": 7,
+        "col": 1
       },
       {
         "num": 30,
-        "clue": "Vegetable used in Creole cuisine",
-        "answer": "OKRA",
-        "row": 10,
-        "col": 0
+        "clue": "\"Eyes front, 28-Across!\"",
+        "answer": "ICON",
+        "row": 7,
+        "col": 6
       },
       {
         "num": 31,
-        "clue": "Group with a large population in Pennsylvania's Lancaster County",
-        "answer": "AMISH",
-        "row": 10,
-        "col": 5
+        "clue": "Org. delivering billions of letters annually",
+        "answer": "USPS",
+        "row": 8,
+        "col": 1
+      },
+      {
+        "num": 32,
+        "clue": "A ___ in the arm",
+        "answer": "SHOT",
+        "row": 8,
+        "col": 6
+      },
+      {
+        "num": 33,
+        "clue": "Where to find buoys and blue-footed boobies",
+        "answer": "SEA",
+        "row": 9,
+        "col": 1
+      },
+      {
+        "num": 34,
+        "clue": "Spot for a five-sided base",
+        "answer": "HOME",
+        "row": 9,
+        "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Bell tower's sound",
-        "answer": "CHIME",
+        "clue": "Pro, in a debate",
+        "answer": "FOR",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 2,
+        "clue": "Letters before a fake name",
+        "answer": "AKA",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 3,
+        "clue": "Sun-___ tomatoes",
+        "answer": "DRIED",
         "row": 0,
         "col": 3
       },
       {
-        "num": 2,
-        "clue": "Big coffee holders",
-        "answer": "URNS",
+        "num": 4,
+        "clue": "Reasonable",
+        "answer": "SANE",
         "row": 0,
         "col": 4
       },
       {
-        "num": 3,
-        "clue": "Cereal in an orange box",
-        "answer": "KIX",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 4,
-        "clue": "Dragon moray ___, fish unable to completely close its jaws",
-        "answer": "EEL",
+        "num": 5,
+        "clue": "Cleanup hitter's stat",
+        "answer": "RBI",
         "row": 0,
         "col": 6
       },
       {
-        "num": 5,
-        "clue": "Mini and midi, for two",
-        "answer": "SKIRTS",
+        "num": 6,
+        "clue": "Major blood vessel with an arch",
+        "answer": "AORTA",
         "row": 0,
         "col": 7
       },
       {
-        "num": 6,
-        "clue": "Song-identifying app",
-        "answer": "SHAZAM",
-        "row": 1,
-        "col": 2
-      },
-      {
         "num": 7,
-        "clue": "Rink rental",
-        "answer": "SKATE",
-        "row": 1,
+        "clue": "Tax or insurance crime",
+        "answer": "FRAUD",
+        "row": 0,
         "col": 8
       },
       {
         "num": 8,
-        "clue": "Unemotional",
-        "answer": "STOIC",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 9,
-        "clue": "Teaser offer",
-        "answer": "PROMO",
-        "row": 2,
-        "col": 1
-      },
-      {
-        "num": 10,
-        "clue": "\"Scooping since 1928\" ice cream brand",
-        "answer": "EDYS",
-        "row": 2,
+        "clue": "Camping shelter",
+        "answer": "TENT",
+        "row": 0,
         "col": 9
       },
       {
         "num": 14,
-        "clue": "Rummy variant played with 108 cards",
-        "answer": "CANASTA",
-        "row": 4,
+        "clue": "\"In ___ of gifts ...\"",
+        "answer": "LIEU",
+        "row": 3,
         "col": 5
       },
       {
-        "num": 15,
-        "clue": "Fitting",
-        "answer": "APT",
+        "num": 16,
+        "clue": "Zero-star review",
+        "answer": "PAN",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 17,
+        "clue": "Counting device with beads",
+        "answer": "ABACUS",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 18,
+        "clue": "\"Hmm, guess that's right,\" informally",
+        "answer": "ISPOSE",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 20,
+        "clue": "Disappear from the face of the earth",
+        "answer": "PERISH",
         "row": 4,
         "col": 6
       },
       {
-        "num": 17,
-        "clue": "Allows",
-        "answer": "LETS",
+        "num": 22,
+        "clue": "Team's supporters",
+        "answer": "FANS",
         "row": 5,
         "col": 4
       },
       {
-        "num": 19,
-        "clue": "High-I.Q. group",
-        "answer": "MENSA",
+        "num": 25,
+        "clue": "Eight, in Spanish",
+        "answer": "OCHO",
         "row": 6,
-        "col": 3
-      },
-      {
-        "num": 21,
-        "clue": "Vehicle with a meter",
-        "answer": "TAXI",
-        "row": 7,
         "col": 7
       },
       {
-        "num": 22,
-        "clue": "Some tax-deferred investments, in brief",
-        "answer": "IRAS",
-        "row": 7,
+        "num": 26,
+        "clue": "Kitchen or den",
+        "answer": "ROOM",
+        "row": 6,
         "col": 8
       },
       {
-        "num": 23,
-        "clue": "Fit together well",
-        "answer": "MESH",
-        "row": 7,
+        "num": 27,
+        "clue": "Pre-deal poker payment",
+        "answer": "ANTE",
+        "row": 6,
         "col": 9
       },
       {
-        "num": 24,
-        "clue": "___ Woodall, English actor on \"The White Lotus\"",
-        "answer": "LEO",
-        "row": 8,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Annoy",
-        "answer": "IRK",
-        "row": 8,
-        "col": 1
-      },
-      {
-        "num": 26,
-        "clue": "Wall decor in a lake house, perhaps",
-        "answer": "OAR",
-        "row": 8,
-        "col": 2
-      },
-      {
-        "num": 27,
-        "clue": "___ and haw",
-        "answer": "HEM",
-        "row": 8,
-        "col": 6
+        "num": 29,
+        "clue": "Hoppy beer, for short",
+        "answer": "IPA",
+        "row": 7,
+        "col": 3
       }
     ]
   }
