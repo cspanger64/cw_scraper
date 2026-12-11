@@ -5,75 +5,75 @@
   ],
   "grid": [
     [
-      null,
-      "F",
-      "I",
-      "L",
+      "A",
+      "P",
+      "P",
+      "S",
       null
     ],
     [
-      "M",
-      "I",
-      "X",
-      "E",
-      "D"
+      "F",
+      "O",
+      "R",
+      "T",
+      null
     ],
     [
       "C",
+      "L",
       "O",
-      "N",
-      "D",
-      "O"
-    ],
-    [
-      "S",
-      "N",
-      "A",
-      "G",
-      "S"
+      "U",
+      "T"
     ],
     [
       null,
-      "A",
-      "Y",
       "E",
-      null
+      "L",
+      "M",
+      "O"
+    ],
+    [
+      null,
+      "S",
+      "E",
+      "P",
+      "T"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Chick-___-A",
-        "answer": "FIL",
+        "clue": "Clickable icons on a smart TV",
+        "answer": "APPS",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 4,
-        "clue": "Like some emotions, results and drinks",
-        "answer": "MIXED",
+        "num": 5,
+        "clue": "Florida's ___ Lauderdale",
+        "answer": "FORT",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Apartment for purchase",
-        "answer": "CONDO",
+        "clue": "Something chased by social media influencers",
+        "answer": "CLOUT",
         "row": 2,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "Catches, as a wool sweater might",
-        "answer": "SNAGS",
+        "num": 8,
+        "clue": "Furry red Muppet",
+        "answer": "ELMO",
         "row": 3,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "\"Yes, captain!\"",
-        "answer": "AYE",
+        "num": 9,
+        "clue": "Month whose name comes from the Latin word for \"seven,\" except it's not seventh: Abbr.",
+        "answer": "SEPT",
         "row": 4,
         "col": 1
       }
@@ -81,37 +81,37 @@
     "down": [
       {
         "num": 1,
-        "clue": "Princess who says \"I want what any princess wants: To live happily ever after ... with the ogre I married!\"",
-        "answer": "FIONA",
+        "clue": "Half of the N.F.L.: Abbr.",
+        "answer": "AFC",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Things seen in subway cars and firehouses",
+        "answer": "POLES",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Cancel, in Pig Latin",
-        "answer": "IXNAY",
+        "num": 3,
+        "clue": "Uneducated worker, in Orwell's \"1984\"",
+        "answer": "PROLE",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Precarious spot to stand on a cliff",
-        "answer": "LEDGE",
+        "num": 4,
+        "clue": "Totally puzzle",
+        "answer": "STUMP",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "Rap artists",
-        "answer": "MCS",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 5,
-        "clue": "\"Por quÃ© no los ___?\" (\"Why not both?\")",
-        "answer": "DOS",
-        "row": 1,
+        "num": 7,
+        "clue": "Little kid",
+        "answer": "TOT",
+        "row": 2,
         "col": 4
       }
     ]

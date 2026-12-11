@@ -1,399 +1,322 @@
 {
   "size": [
-    10,
-    10
+    9,
+    9
   ],
   "grid": [
     [
+      "B",
+      "I",
+      "B",
       null,
-      "F",
+      null,
+      "B",
       "A",
-      "D",
+      "M",
+      null
+    ],
+    [
+      "B",
+      "O",
+      "A",
+      null,
       "S",
-      null,
-      "R",
+      "U",
+      "M",
+      "O",
+      null
+    ],
+    [
+      "C",
+      "U",
+      "L",
+      "D",
+      "E",
+      "S",
       "A",
-      "F",
-      "T"
+      "C",
+      "S"
     ],
     [
       null,
-      "O",
-      "K",
-      "R",
-      "A",
       null,
-      "B",
+      "L",
       "O",
-      "R",
+      "W",
+      null,
+      "S",
+      "H",
       "E"
     ],
     [
-      null,
-      "R",
-      "A",
-      "I",
-      "N",
-      null,
-      "I",
-      "R",
-      "A",
-      "N"
-    ],
-    [
-      null,
-      null,
-      null,
-      "E",
-      "E",
-      "L",
       null,
       "T",
-      "U",
-      "T"
-    ],
-    [
-      "P",
-      "A",
-      "I",
-      "D",
-      null,
-      "I",
-      "P",
-      "A",
-      "D",
-      null
-    ],
-    [
-      "A",
-      "B",
+      "E",
+      "N",
+      "O",
+      "R",
       "S",
+      "A",
+      "X"
+    ],
+    [
       null,
-      "F",
-      "E",
-      "E",
+      "B",
+      "R",
+      "U",
+      "N",
+      "O",
       null,
       null,
       null
     ],
     [
-      "N",
-      "A",
-      "P",
-      null,
-      "A",
-      "U",
-      "R",
-      "O",
-      "R",
-      "A"
-    ],
-    [
-      null,
-      "C",
+      "D",
       "O",
       "I",
-      "N",
+      "T",
       null,
       "I",
-      "C",
-      "O",
+      "M",
+      "I",
       "N"
     ],
     [
+      "I",
+      "N",
+      "N",
+      "S",
       null,
-      "U",
-      "S",
-      "P",
-      "S",
-      null,
-      "S",
-      "H",
-      "O",
-      "T"
+      "D",
+      "I",
+      "N",
+      "O"
     ],
     [
-      null,
-      "S",
+      "P",
       "E",
       "A",
       null,
       null,
-      "H",
-      "O",
-      "M",
-      "E"
+      "S",
+      "A",
+      "K",
+      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Cultural crazes",
-        "answer": "FADS",
+        "clue": "Neckwear for a sloppy eater",
+        "answer": "BIB",
         "row": 0,
-        "col": 1
-      },
-      {
-        "num": 5,
-        "clue": "Watercraft that can require inflation",
-        "answer": "RAFT",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 9,
-        "clue": "Gumbo ingredient",
-        "answer": "OKRA",
-        "row": 1,
-        "col": 1
-      },
-      {
-        "num": 10,
-        "clue": "Yawn-inducing speaker",
-        "answer": "BORE",
-        "row": 1,
-        "col": 6
-      },
-      {
-        "num": 11,
-        "clue": "Thunderstorm precipitation",
-        "answer": "RAIN",
-        "row": 2,
-        "col": 1
-      },
-      {
-        "num": 12,
-        "clue": "\"Eyes front, 11-Across!\"",
-        "answer": "IRAN",
-        "row": 2,
-        "col": 6
-      },
-      {
-        "num": 13,
-        "clue": "Moray, for one",
-        "answer": "EEL",
-        "row": 3,
-        "col": 3
-      },
-      {
-        "num": 15,
-        "clue": "King ___ (famed Egyptian pharaoh, informally)",
-        "answer": "TUT",
-        "row": 3,
-        "col": 7
-      },
-      {
-        "num": 16,
-        "clue": "Settled, as a tab",
-        "answer": "PAID",
-        "row": 4,
         "col": 0
       },
       {
-        "num": 19,
-        "clue": "\"Eyes front, 16-Across!\"",
-        "answer": "IPAD",
-        "row": 4,
+        "num": 4,
+        "clue": "\"Ka-POW!\"",
+        "answer": "BAM",
+        "row": 0,
         "col": 5
       },
       {
-        "num": 21,
-        "clue": "Situp muscles",
-        "answer": "ABS",
-        "row": 5,
+        "num": 7,
+        "clue": "Squeezing snake",
+        "answer": "BOA",
+        "row": 1,
         "col": 0
+      },
+      {
+        "num": 8,
+        "clue": "Japanese sport whose competitors often weigh over 300 pounds",
+        "answer": "SUMO",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "num": 9,
+        "clue": "Some dead ends in the suburbs",
+        "answer": "CULDESACS",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": 12,
+        "clue": "Like the sun at sunset",
+        "answer": "LOW",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "num": 13,
+        "clue": "\"Thar ___ blows!\"",
+        "answer": "SHE",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "num": 14,
+        "clue": "Jazz instrument with a mid-range pitch",
+        "answer": "TENORSAX",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 16,
+        "clue": "Mars who sang the #1 hit \"Uptown Funk\"",
+        "answer": "BRUNO",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 17,
+        "clue": "Just ___ (Nike slogan)",
+        "answer": "DOIT",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 18,
+        "clue": "\"Sounds fun! Sign me up!\"",
+        "answer": "IMIN",
+        "row": 6,
+        "col": 5
       },
       {
         "num": 22,
-        "clue": "Convenience charge",
-        "answer": "FEE",
-        "row": 5,
-        "col": 4
-      },
-      {
-        "num": 23,
-        "clue": "40 winks",
-        "answer": "NAP",
-        "row": 6,
+        "clue": "Bed-and-breakfasts",
+        "answer": "INNS",
+        "row": 7,
         "col": 0
       },
       {
+        "num": 23,
+        "clue": "Raptor or T. rex, for short",
+        "answer": "DINO",
+        "row": 7,
+        "col": 5
+      },
+      {
         "num": 24,
-        "clue": "Polar phenomenon sometimes visible in the night sky",
-        "answer": "AURORA",
-        "row": 6,
-        "col": 4
-      },
-      {
-        "num": 28,
-        "clue": "Loonie or toonie, in Canada",
-        "answer": "COIN",
-        "row": 7,
-        "col": 1
-      },
-      {
-        "num": 30,
-        "clue": "\"Eyes front, 28-Across!\"",
-        "answer": "ICON",
-        "row": 7,
-        "col": 6
-      },
-      {
-        "num": 31,
-        "clue": "Org. delivering billions of letters annually",
-        "answer": "USPS",
+        "clue": "Potpie veggie",
+        "answer": "PEA",
         "row": 8,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 32,
-        "clue": "A ___ in the arm",
-        "answer": "SHOT",
+        "num": 25,
+        "clue": "Fifth Avenue retailer of many high-end bags ... but not the imitation \"sacks\" in this puzzle!",
+        "answer": "SAKS",
         "row": 8,
-        "col": 6
-      },
-      {
-        "num": 33,
-        "clue": "Where to find buoys and blue-footed boobies",
-        "answer": "SEA",
-        "row": 9,
-        "col": 1
-      },
-      {
-        "num": 34,
-        "clue": "Spot for a five-sided base",
-        "answer": "HOME",
-        "row": 9,
-        "col": 6
+        "col": 5
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Pro, in a debate",
-        "answer": "FOR",
+        "clue": "London-based network",
+        "answer": "BBC",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Promise-to-pay note",
+        "answer": "IOU",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Letters before a fake name",
-        "answer": "AKA",
+        "num": 3,
+        "clue": "Performer whose career really keeps her on her toes?",
+        "answer": "BALLERINA",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Sun-___ tomatoes",
-        "answer": "DRIED",
-        "row": 0,
-        "col": 3
-      },
-      {
         "num": 4,
-        "clue": "Reasonable",
-        "answer": "SANE",
+        "clue": "Transport for many a touring band",
+        "answer": "BUS",
         "row": 0,
-        "col": 4
+        "col": 5
       },
       {
         "num": 5,
-        "clue": "Cleanup hitter's stat",
-        "answer": "RBI",
+        "clue": "Accumulate",
+        "answer": "AMASS",
         "row": 0,
         "col": 6
       },
       {
         "num": 6,
-        "clue": "Major blood vessel with an arch",
-        "answer": "AORTA",
+        "clue": "Chocolaty coffee order",
+        "answer": "MOCHA",
         "row": 0,
         "col": 7
       },
       {
-        "num": 7,
-        "clue": "Tax or insurance crime",
-        "answer": "FRAUD",
-        "row": 0,
+        "num": 8,
+        "clue": "Attach with thread, as a button",
+        "answer": "SEWON",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "num": 10,
+        "clue": "Sweets sold by the dozen",
+        "answer": "DONUTS",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "num": 11,
+        "clue": "\"Family Watching Movie White-Knuckles It Through Unexpected ___ Scene\" (The Onion headline)",
+        "answer": "SEX",
+        "row": 2,
         "col": 8
       },
       {
-        "num": 8,
-        "clue": "Camping shelter",
-        "answer": "TENT",
-        "row": 0,
-        "col": 9
-      },
-      {
         "num": 14,
-        "clue": "\"In ___ of gifts ...\"",
-        "answer": "LIEU",
-        "row": 3,
-        "col": 5
-      },
-      {
-        "num": 16,
-        "clue": "Zero-star review",
-        "answer": "PAN",
-        "row": 4,
-        "col": 0
-      },
-      {
-        "num": 17,
-        "clue": "Counting device with beads",
-        "answer": "ABACUS",
+        "clue": "Hearty cut of steak",
+        "answer": "TBONE",
         "row": 4,
         "col": 1
       },
       {
-        "num": 18,
-        "clue": "\"Hmm, guess that's right,\" informally",
-        "answer": "ISPOSE",
+        "num": 15,
+        "clue": "Banned performance enhancers, for short",
+        "answer": "ROIDS",
         "row": 4,
-        "col": 2
+        "col": 5
       },
       {
-        "num": 20,
-        "clue": "Disappear from the face of the earth",
-        "answer": "PERISH",
-        "row": 4,
+        "num": 17,
+        "clue": "Queso or guacamole",
+        "answer": "DIP",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 19,
+        "clue": "Nowhere to be found, for short",
+        "answer": "MIA",
+        "row": 6,
         "col": 6
       },
       {
-        "num": 22,
-        "clue": "Team's supporters",
-        "answer": "FANS",
-        "row": 5,
-        "col": 4
-      },
-      {
-        "num": 25,
-        "clue": "Eight, in Spanish",
-        "answer": "OCHO",
+        "num": 20,
+        "clue": "Tattoos, informally",
+        "answer": "INK",
         "row": 6,
         "col": 7
       },
       {
-        "num": 26,
-        "clue": "Kitchen or den",
-        "answer": "ROOM",
+        "num": 21,
+        "clue": "Rejections",
+        "answer": "NOS",
         "row": 6,
         "col": 8
-      },
-      {
-        "num": 27,
-        "clue": "Pre-deal poker payment",
-        "answer": "ANTE",
-        "row": 6,
-        "col": 9
-      },
-      {
-        "num": 29,
-        "clue": "Hoppy beer, for short",
-        "answer": "IPA",
-        "row": 7,
-        "col": 3
       }
     ]
   }
