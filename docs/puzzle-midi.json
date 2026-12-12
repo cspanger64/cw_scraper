@@ -5,316 +5,281 @@
   ],
   "grid": [
     [
-      "B",
+      null,
+      null,
+      null,
+      "S",
       "I",
-      "B",
-      null,
-      null,
-      "B",
-      "A",
-      "M",
-      null
-    ],
-    [
-      "B",
-      "O",
-      "A",
-      null,
-      "S",
-      "U",
-      "M",
-      "O",
-      null
-    ],
-    [
+      "T",
       "C",
-      "U",
-      "L",
-      "D",
-      "E",
-      "S",
-      "A",
-      "C",
-      "S"
+      "O",
+      "M"
     ],
     [
       null,
       null,
-      "L",
-      "O",
-      "W",
-      null,
-      "S",
+      "C",
+      "A",
+      "T",
       "H",
+      "O",
+      "D",
       "E"
     ],
     [
       null,
-      "T",
-      "E",
-      "N",
-      "O",
-      "R",
-      "S",
+      "M",
       "A",
-      "X"
+      "L",
+      "A",
+      "Y",
+      "S",
+      "I",
+      "A"
     ],
     [
-      null,
-      "B",
-      "R",
-      "U",
-      "N",
+      "S",
       "O",
+      "S",
+      null,
+      null,
+      null,
+      "M",
+      "U",
+      "D"
+    ],
+    [
+      "I",
+      "N",
+      "T",
+      "E",
+      "R",
+      "C",
+      "O",
+      "M",
+      null
+    ],
+    [
+      "C",
+      "E",
+      "L",
+      "L",
+      "A",
+      "R",
       null,
       null,
       null
     ],
     [
-      "D",
-      "O",
-      "I",
+      null,
       "T",
-      null,
-      "I",
-      "M",
-      "I",
-      "N"
-    ],
-    [
-      "I",
-      "N",
-      "N",
-      "S",
-      null,
-      "D",
-      "I",
-      "N",
-      "O"
-    ],
-    [
-      "P",
       "E",
       "A",
+      "T",
+      "A",
+      "B",
+      "L",
+      "E"
+    ],
+    [
       null,
       null,
       "S",
-      "A",
-      "K",
-      "S"
+      "N",
+      "I",
+      "F",
+      "T",
+      "E",
+      "R"
+    ],
+    [
+      null,
+      null,
+      null,
+      "D",
+      "O",
+      "T",
+      "C",
+      "O",
+      "M"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Neckwear for a sloppy eater",
-        "answer": "BIB",
+        "clue": "\"Having trouble training your puppy? Check out the website ___!\"",
+        "answer": "SITCOM",
         "row": 0,
-        "col": 0
-      },
-      {
-        "num": 4,
-        "clue": "\"Ka-POW!\"",
-        "answer": "BAM",
-        "row": 0,
-        "col": 5
+        "col": 3
       },
       {
         "num": 7,
-        "clue": "Squeezing snake",
-        "answer": "BOA",
+        "clue": "Battery terminal",
+        "answer": "CATHODE",
         "row": 1,
-        "col": 0
-      },
-      {
-        "num": 8,
-        "clue": "Japanese sport whose competitors often weigh over 300 pounds",
-        "answer": "SUMO",
-        "row": 1,
-        "col": 4
-      },
-      {
-        "num": 9,
-        "clue": "Some dead ends in the suburbs",
-        "answer": "CULDESACS",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "Like the sun at sunset",
-        "answer": "LOW",
-        "row": 3,
         "col": 2
       },
       {
-        "num": 13,
-        "clue": "\"Thar ___ blows!\"",
-        "answer": "SHE",
+        "num": 8,
+        "clue": "Kuala Lumpur's country",
+        "answer": "MALAYSIA",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "num": 9,
+        "clue": "Message that (one hopes!) might be visible in plane sight?",
+        "answer": "SOS",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 10,
+        "clue": "Soggy wrestling surface",
+        "answer": "MUD",
         "row": 3,
         "col": 6
       },
       {
-        "num": 14,
-        "clue": "Jazz instrument with a mid-range pitch",
-        "answer": "TENORSAX",
+        "num": 11,
+        "clue": "\"Can't find where to lay a body to rest? Check out the website ___!\"",
+        "answer": "INTERCOM",
         "row": 4,
-        "col": 1
+        "col": 0
+      },
+      {
+        "num": 15,
+        "clue": "Wine storage place",
+        "answer": "CELLAR",
+        "row": 5,
+        "col": 0
       },
       {
         "num": 16,
-        "clue": "Mars who sang the #1 hit \"Uptown Funk\"",
-        "answer": "BRUNO",
-        "row": 5,
+        "clue": "Surface for plates of scones and cups of chai",
+        "answer": "TEATABLE",
+        "row": 6,
         "col": 1
       },
       {
-        "num": 17,
-        "clue": "Just ___ (Nike slogan)",
-        "answer": "DOIT",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 18,
-        "clue": "\"Sounds fun! Sign me up!\"",
-        "answer": "IMIN",
-        "row": 6,
-        "col": 5
-      },
-      {
-        "num": 22,
-        "clue": "Bed-and-breakfasts",
-        "answer": "INNS",
+        "num": 20,
+        "clue": "Brandy glass",
+        "answer": "SNIFTER",
         "row": 7,
-        "col": 0
+        "col": 2
       },
       {
-        "num": 23,
-        "clue": "Raptor or T. rex, for short",
-        "answer": "DINO",
-        "row": 7,
-        "col": 5
-      },
-      {
-        "num": 24,
-        "clue": "Potpie veggie",
-        "answer": "PEA",
+        "num": 21,
+        "clue": "\"Ready to learn Morse code? Check out the website ___!\"",
+        "answer": "DOTCOM",
         "row": 8,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Fifth Avenue retailer of many high-end bags ... but not the imitation \"sacks\" in this puzzle!",
-        "answer": "SAKS",
-        "row": 8,
-        "col": 5
+        "col": 3
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "London-based network",
-        "answer": "BBC",
+        "clue": "Spanish seasoning that becomes its English translation when \"t\" is added to the end",
+        "answer": "SAL",
         "row": 0,
-        "col": 0
+        "col": 3
       },
       {
         "num": 2,
-        "clue": "Promise-to-pay note",
-        "answer": "IOU",
+        "clue": "\"Don't call ___ comeback!\"",
+        "answer": "ITA",
         "row": 0,
-        "col": 1
+        "col": 4
       },
       {
         "num": 3,
-        "clue": "Performer whose career really keeps her on her toes?",
-        "answer": "BALLERINA",
-        "row": 0,
-        "col": 2
-      },
-      {
-        "num": 4,
-        "clue": "Transport for many a touring band",
-        "answer": "BUS",
+        "clue": "\"Know ___ enemy\"",
+        "answer": "THY",
         "row": 0,
         "col": 5
       },
       {
-        "num": 5,
-        "clue": "Accumulate",
-        "answer": "AMASS",
+        "num": 4,
+        "clue": "Carrie Bradshaw's signature cocktail on \"Sex and the City\"",
+        "answer": "COSMO",
         "row": 0,
         "col": 6
       },
       {
-        "num": 6,
-        "clue": "Chocolaty coffee order",
-        "answer": "MOCHA",
+        "num": 5,
+        "clue": "Hatred",
+        "answer": "ODIUM",
         "row": 0,
         "col": 7
       },
       {
-        "num": 8,
-        "clue": "Attach with thread, as a button",
-        "answer": "SEWON",
-        "row": 1,
-        "col": 4
-      },
-      {
-        "num": 10,
-        "clue": "Sweets sold by the dozen",
-        "answer": "DONUTS",
-        "row": 2,
-        "col": 3
-      },
-      {
-        "num": 11,
-        "clue": "\"Family Watching Movie White-Knuckles It Through Unexpected ___ Scene\" (The Onion headline)",
-        "answer": "SEX",
-        "row": 2,
+        "num": 6,
+        "clue": "Fermented honey quaff",
+        "answer": "MEAD",
+        "row": 0,
         "col": 8
       },
       {
-        "num": 14,
-        "clue": "Hearty cut of steak",
-        "answer": "TBONE",
-        "row": 4,
+        "num": 7,
+        "clue": "Dwellings for some knights",
+        "answer": "CASTLES",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "num": 8,
+        "clue": "Painter Claude",
+        "answer": "MONET",
+        "row": 2,
         "col": 1
       },
       {
-        "num": 15,
-        "clue": "Banned performance enhancers, for short",
-        "answer": "ROIDS",
+        "num": 9,
+        "clue": "\"___ 'em! Woof! Woof! Woof!\" (Georgia Bulldogs chant)",
+        "answer": "SIC",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 12,
+        "clue": "Spiral-horned antelope",
+        "answer": "ELAND",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "num": 13,
+        "clue": "6:7 or 7:11",
+        "answer": "RATIO",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "num": 14,
+        "clue": "Cross-stitch or crossword construction",
+        "answer": "CRAFT",
         "row": 4,
         "col": 5
       },
       {
         "num": 17,
-        "clue": "Queso or guacamole",
-        "answer": "DIP",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 19,
-        "clue": "Nowhere to be found, for short",
-        "answer": "MIA",
+        "clue": "Popular cryptocurrency: Abbr.",
+        "answer": "BTC",
         "row": 6,
         "col": 6
       },
       {
-        "num": 20,
-        "clue": "Tattoos, informally",
-        "answer": "INK",
+        "num": 18,
+        "clue": "Actor DiCaprio, familiarly",
+        "answer": "LEO",
         "row": 6,
         "col": 7
       },
       {
-        "num": 21,
-        "clue": "Rejections",
-        "answer": "NOS",
+        "num": 19,
+        "clue": "\"Uhh, I mean ...\"",
+        "answer": "ERM",
         "row": 6,
         "col": 8
       }

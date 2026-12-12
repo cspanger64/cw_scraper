@@ -1,42 +1,70 @@
 {
   "size": [
-    5,
-    5
+    7,
+    7
   ],
   "grid": [
     [
-      "A",
-      "P",
-      "P",
-      "S",
-      null
-    ],
-    [
-      "F",
-      "O",
-      "R",
-      "T",
-      null
-    ],
-    [
-      "C",
-      "L",
-      "O",
-      "U",
-      "T"
-    ],
-    [
-      null,
-      "E",
-      "L",
       "M",
-      "O"
+      "A",
+      "X",
+      "X",
+      "I",
+      "N",
+      "G"
+    ],
+    [
+      "O",
+      "N",
+      "E",
+      "R",
+      "O",
+      "O",
+      "M"
+    ],
+    [
+      "S",
+      "T",
+      "R",
+      "A",
+      "U",
+      "S",
+      "S"
+    ],
+    [
+      "S",
+      "E",
+      "X",
+      "Y",
+      null,
+      null,
+      null
     ],
     [
       null,
       "S",
       "E",
-      "P",
+      "L",
+      "F",
+      "I",
+      "E"
+    ],
+    [
+      null,
+      null,
+      "S",
+      "A",
+      "L",
+      "S",
+      "A"
+    ],
+    [
+      null,
+      null,
+      null,
+      "B",
+      "U",
+      "T",
       "T"
     ]
   ],
@@ -44,75 +72,124 @@
     "across": [
       {
         "num": 1,
-        "clue": "Clickable icons on a smart TV",
-        "answer": "APPS",
+        "clue": "\"Excessive\" Gen-Z suffix that Dictionary.com named as its 2026 Word of the Year",
+        "answer": "MAXXING",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Florida's ___ Lauderdale",
-        "answer": "FORT",
+        "num": 8,
+        "clue": "Like a studio apartment",
+        "answer": "ONEROOM",
         "row": 1,
         "col": 0
       },
       {
-        "num": 6,
-        "clue": "Something chased by social media influencers",
-        "answer": "CLOUT",
+        "num": 9,
+        "clue": "Jeans maker Levi ___",
+        "answer": "STRAUSS",
         "row": 2,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Furry red Muppet",
-        "answer": "ELMO",
+        "num": 10,
+        "clue": "Hot",
+        "answer": "SEXY",
         "row": 3,
+        "col": 0
+      },
+      {
+        "num": 11,
+        "clue": "Picture that only you can take",
+        "answer": "SELFIE",
+        "row": 4,
         "col": 1
       },
       {
-        "num": 9,
-        "clue": "Month whose name comes from the Latin word for \"seven,\" except it's not seventh: Abbr.",
-        "answer": "SEPT",
-        "row": 4,
-        "col": 1
+        "num": 15,
+        "clue": "\"Mild, medium or hot?\" topping at Chipotle",
+        "answer": "SALSA",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 16,
+        "clue": "Behind",
+        "answer": "BUTT",
+        "row": 6,
+        "col": 3
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Half of the N.F.L.: Abbr.",
-        "answer": "AFC",
+        "clue": "Fuzzy tree growth",
+        "answer": "MOSS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Things seen in subway cars and firehouses",
-        "answer": "POLES",
+        "clue": "First chips in the pot",
+        "answer": "ANTES",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Uneducated worker, in Orwell's \"1984\"",
-        "answer": "PROLE",
+        "clue": "Persian king in \"300\"",
+        "answer": "XERXES",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Totally puzzle",
-        "answer": "STUMP",
+        "clue": "Hospital area where imaging is done",
+        "answer": "XRAYLAB",
         "row": 0,
         "col": 3
       },
       {
-        "num": 7,
-        "clue": "Little kid",
-        "answer": "TOT",
-        "row": 2,
+        "num": 5,
+        "clue": "\"This will be repaid,\" in three vowels",
+        "answer": "IOU",
+        "row": 0,
         "col": 4
+      },
+      {
+        "num": 6,
+        "clue": "Some Magic 8 Ball answers",
+        "answer": "NOS",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 7,
+        "clue": "Sports team execs",
+        "answer": "GMS",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 12,
+        "clue": "Reason for a seasonal vaccine",
+        "answer": "FLU",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "num": 13,
+        "clue": "Ending with journal or novel",
+        "answer": "IST",
+        "row": 4,
+        "col": 5
+      },
+      {
+        "num": 14,
+        "clue": "\"___, Pray, Love\"",
+        "answer": "EAT",
+        "row": 4,
+        "col": 6
       }
     ]
   }
