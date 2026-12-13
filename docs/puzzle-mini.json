@@ -1,195 +1,118 @@
 {
   "size": [
-    7,
-    7
+    5,
+    5
   ],
   "grid": [
     [
-      "M",
+      null,
+      "H",
       "A",
-      "X",
-      "X",
-      "I",
-      "N",
-      "G"
+      "R",
+      "D"
     ],
     [
-      "O",
-      "N",
-      "E",
-      "R",
-      "O",
-      "O",
-      "M"
-    ],
-    [
-      "S",
-      "T",
-      "R",
+      null,
       "A",
-      "U",
-      "S",
-      "S"
+      "H",
+      "O",
+      "Y"
     ],
     [
-      "S",
-      "E",
-      "X",
+      "B",
+      "R",
       "Y",
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      "S",
-      "E",
-      "L",
-      "F",
-      "I",
+      "C",
       "E"
     ],
     [
-      null,
-      null,
-      "S",
-      "A",
-      "L",
-      "S",
-      "A"
+      "R",
+      "E",
+      "E",
+      "K",
+      "S"
     ],
     [
+      "A",
+      "S",
+      "S",
       null,
-      null,
-      null,
-      "B",
-      "U",
-      "T",
-      "T"
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "\"Excessive\" Gen-Z suffix that Dictionary.com named as its 2026 Word of the Year",
-        "answer": "MAXXING",
+        "clue": "With 3-Down, genre for Black Sabbath and Def Leppard",
+        "answer": "HARD",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "Like a studio apartment",
-        "answer": "ONEROOM",
+        "num": 5,
+        "clue": "\"Hello there!,\" on a ship",
+        "answer": "AHOY",
         "row": 1,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 9,
-        "clue": "Jeans maker Levi ___",
-        "answer": "STRAUSS",
+        "num": 6,
+        "clue": "___ Canyon National Park",
+        "answer": "BRYCE",
         "row": 2,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "Hot",
-        "answer": "SEXY",
+        "num": 7,
+        "clue": "Re-e-e-ally stinks",
+        "answer": "REEKS",
         "row": 3,
         "col": 0
       },
       {
-        "num": 11,
-        "clue": "Picture that only you can take",
-        "answer": "SELFIE",
+        "num": 8,
+        "clue": "Hee-hawer",
+        "answer": "ASS",
         "row": 4,
-        "col": 1
-      },
-      {
-        "num": 15,
-        "clue": "\"Mild, medium or hot?\" topping at Chipotle",
-        "answer": "SALSA",
-        "row": 5,
-        "col": 2
-      },
-      {
-        "num": 16,
-        "clue": "Behind",
-        "answer": "BUTT",
-        "row": 6,
-        "col": 3
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Fuzzy tree growth",
-        "answer": "MOSS",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "First chips in the pot",
-        "answer": "ANTES",
+        "clue": "Furry animals whose name sounds like what makes up fur",
+        "answer": "HARES",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Persian king in \"300\"",
-        "answer": "XERXES",
+        "num": 2,
+        "clue": "\"Oh, of course\"",
+        "answer": "AHYES",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Hospital area where imaging is done",
-        "answer": "XRAYLAB",
+        "num": 3,
+        "clue": "With 1-Across, like well-toned abs",
+        "answer": "ROCK",
         "row": 0,
         "col": 3
       },
       {
-        "num": 5,
-        "clue": "\"This will be repaid,\" in three vowels",
-        "answer": "IOU",
+        "num": 4,
+        "clue": "Hair salon supplies",
+        "answer": "DYES",
         "row": 0,
         "col": 4
       },
       {
         "num": 6,
-        "clue": "Some Magic 8 Ball answers",
-        "answer": "NOS",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 7,
-        "clue": "Sports team execs",
-        "answer": "GMS",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 12,
-        "clue": "Reason for a seasonal vaccine",
-        "answer": "FLU",
-        "row": 4,
-        "col": 4
-      },
-      {
-        "num": 13,
-        "clue": "Ending with journal or novel",
-        "answer": "IST",
-        "row": 4,
-        "col": 5
-      },
-      {
-        "num": 14,
-        "clue": "\"___, Pray, Love\"",
-        "answer": "EAT",
-        "row": 4,
-        "col": 6
+        "clue": "One might be strapless or racerback",
+        "answer": "BRA",
+        "row": 2,
+        "col": 0
       }
     ]
   }

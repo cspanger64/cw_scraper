@@ -1,287 +1,345 @@
 {
   "size": [
     9,
-    9
+    10
   ],
   "grid": [
     [
-      null,
-      null,
-      null,
-      "S",
       "I",
-      "T",
-      "C",
-      "O",
-      "M"
-    ],
-    [
-      null,
-      null,
-      "C",
-      "A",
-      "T",
-      "H",
-      "O",
-      "D",
-      "E"
-    ],
-    [
-      null,
-      "M",
-      "A",
-      "L",
-      "A",
-      "Y",
-      "S",
-      "I",
-      "A"
-    ],
-    [
-      "S",
-      "O",
-      "S",
-      null,
-      null,
-      null,
-      "M",
-      "U",
-      "D"
-    ],
-    [
-      "I",
-      "N",
-      "T",
-      "E",
-      "R",
-      "C",
-      "O",
-      "M",
-      null
-    ],
-    [
-      "C",
-      "E",
       "L",
       "L",
-      "A",
-      "R",
       null,
       null,
-      null
+      null,
+      null,
+      "P",
+      "E",
+      "P"
     ],
     [
-      null,
-      "T",
-      "E",
-      "A",
-      "T",
-      "A",
       "B",
-      "L",
-      "E"
-    ],
-    [
-      null,
+      "E",
+      "E",
+      "R",
       null,
       "S",
-      "N",
+      "K",
       "I",
-      "F",
-      "T",
       "E",
       "R"
     ],
     [
+      "M",
+      "A",
+      "N",
+      "I",
+      null,
+      "A",
+      "I",
+      "S",
+      "L",
+      "E"
+    ],
+    [
+      null,
+      "S",
+      "I",
+      "N",
+      null,
+      "L",
+      "E",
+      "A",
+      null,
+      null
+    ],
+    [
+      null,
+      "E",
+      "N",
+      "G",
+      "R",
+      "A",
+      "V",
+      "I",
+      "N",
+      "G"
+    ],
+    [
       null,
       null,
       null,
-      "D",
-      "O",
       "T",
-      "C",
+      "A",
+      "D",
+      null,
+      "T",
       "O",
-      "M"
+      "E"
+    ],
+    [
+      "T",
+      "H",
+      "R",
+      "O",
+      "W",
+      "S",
+      "H",
+      "A",
+      "D",
+      "E"
+    ],
+    [
+      "D",
+      "I",
+      "A",
+      "N",
+      "E",
+      null,
+      "A",
+      "L",
+      "E",
+      "S"
+    ],
+    [
+      "S",
+      "T",
+      "E",
+      "E",
+      "R",
+      null,
+      "N",
+      "Y",
+      "S",
+      "E"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "\"Having trouble training your puppy? Check out the website ___!\"",
-        "answer": "SITCOM",
+        "clue": "Sick",
+        "answer": "ILL",
         "row": 0,
-        "col": 3
+        "col": 0
+      },
+      {
+        "num": 4,
+        "clue": "Lively spirit",
+        "answer": "PEP",
+        "row": 0,
+        "col": 7
       },
       {
         "num": 7,
-        "clue": "Battery terminal",
-        "answer": "CATHODE",
+        "clue": "Peroni, e.g.",
+        "answer": "BEER",
         "row": 1,
-        "col": 2
-      },
-      {
-        "num": 8,
-        "clue": "Kuala Lumpur's country",
-        "answer": "MALAYSIA",
-        "row": 2,
-        "col": 1
+        "col": 0
       },
       {
         "num": 9,
-        "clue": "Message that (one hopes!) might be visible in plane sight?",
-        "answer": "SOS",
-        "row": 3,
-        "col": 0
-      },
-      {
-        "num": 10,
-        "clue": "Soggy wrestling surface",
-        "answer": "MUD",
-        "row": 3,
-        "col": 6
+        "clue": "One enjoying the Italian Alps, say",
+        "answer": "SKIER",
+        "row": 1,
+        "col": 5
       },
       {
         "num": 11,
-        "clue": "\"Can't find where to lay a body to rest? Check out the website ___!\"",
-        "answer": "INTERCOM",
-        "row": 4,
+        "clue": "___-pedi (spa treatment)",
+        "answer": "MANI",
+        "row": 2,
         "col": 0
       },
       {
-        "num": 15,
-        "clue": "Wine storage place",
-        "answer": "CELLAR",
-        "row": 5,
-        "col": 0
+        "num": 12,
+        "clue": "Preferred seating for many long-legged air travelers",
+        "answer": "AISLE",
+        "row": 2,
+        "col": 5
       },
       {
-        "num": 16,
-        "clue": "Surface for plates of scones and cups of chai",
-        "answer": "TEATABLE",
-        "row": 6,
+        "num": 13,
+        "clue": "Immoral act",
+        "answer": "SIN",
+        "row": 3,
         "col": 1
       },
       {
+        "num": 14,
+        "clue": "Actress ___ Seydoux of \"Dune: Part Two\"",
+        "answer": "LEA",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "num": 15,
+        "clue": "Work etched in stone",
+        "answer": "ENGRAVING",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 19,
+        "clue": "Wee bit",
+        "answer": "TAD",
+        "row": 5,
+        "col": 3
+      },
+      {
         "num": 20,
-        "clue": "Brandy glass",
-        "answer": "SNIFTER",
-        "row": 7,
-        "col": 2
+        "clue": "Wiggler in a shoe",
+        "answer": "TOE",
+        "row": 5,
+        "col": 7
       },
       {
         "num": 21,
-        "clue": "\"Ready to learn Morse code? Check out the website ___!\"",
-        "answer": "DOTCOM",
+        "clue": "Make a subtle dig at something",
+        "answer": "THROWSHADE",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 25,
+        "clue": "Fashion designer ___ von Furstenberg",
+        "answer": "DIANE",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 26,
+        "clue": "Brewpub servings",
+        "answer": "ALES",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "num": 27,
+        "clue": "Take the wheel",
+        "answer": "STEER",
         "row": 8,
-        "col": 3
+        "col": 0
+      },
+      {
+        "num": 28,
+        "clue": "Where Boeing is BA and BlackBerry is BB: Abbr.",
+        "answer": "NYSE",
+        "row": 8,
+        "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Spanish seasoning that becomes its English translation when \"t\" is added to the end",
-        "answer": "SAL",
+        "clue": "Tech co. headquartered in Armonk, N.Y.",
+        "answer": "IBM",
         "row": 0,
-        "col": 3
-      },
-      {
-        "num": 2,
-        "clue": "\"Don't call ___ comeback!\"",
-        "answer": "ITA",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 3,
-        "clue": "\"Know ___ enemy\"",
-        "answer": "THY",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 4,
-        "clue": "Carrie Bradshaw's signature cocktail on \"Sex and the City\"",
-        "answer": "COSMO",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 5,
-        "clue": "Hatred",
-        "answer": "ODIUM",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 6,
-        "clue": "Fermented honey quaff",
-        "answer": "MEAD",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 7,
-        "clue": "Dwellings for some knights",
-        "answer": "CASTLES",
-        "row": 1,
-        "col": 2
-      },
-      {
-        "num": 8,
-        "clue": "Painter Claude",
-        "answer": "MONET",
-        "row": 2,
-        "col": 1
-      },
-      {
-        "num": 9,
-        "clue": "\"___ 'em! Woof! Woof! Woof!\" (Georgia Bulldogs chant)",
-        "answer": "SIC",
-        "row": 3,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Spiral-horned antelope",
-        "answer": "ELAND",
-        "row": 4,
+        "num": 2,
+        "clue": "Car dealer option for nonbuyers",
+        "answer": "LEASE",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "Former Russian leader whose tomb is located in Moscow's Red Square",
+        "answer": "LENIN",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 4,
+        "clue": "Home of the iconic landmark depicted in this puzzle",
+        "answer": "PISAITALY",
+        "row": 0,
+        "col": 7
+      },
+      {
+        "num": 5,
+        "clue": "Slithering fish",
+        "answer": "EEL",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "num": 6,
+        "clue": "Opposite of post-",
+        "answer": "PRE",
+        "row": 0,
+        "col": 9
+      },
+      {
+        "num": 8,
+        "clue": "Sound that often precedes a \"Hello?\"",
+        "answer": "RINGTONE",
+        "row": 1,
         "col": 3
       },
       {
-        "num": 13,
-        "clue": "6:7 or 7:11",
-        "answer": "RATIO",
+        "num": 9,
+        "clue": "Panzanella and insalata mista",
+        "answer": "SALADS",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "num": 10,
+        "clue": "Chicken ___, entree named for a European capital",
+        "answer": "KIEV",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "num": 16,
+        "clue": "Less cooked",
+        "answer": "RAWER",
         "row": 4,
         "col": 4
       },
       {
-        "num": 14,
-        "clue": "Cross-stitch or crossword construction",
-        "answer": "CRAFT",
-        "row": 4,
-        "col": 5
-      },
-      {
         "num": 17,
-        "clue": "Popular cryptocurrency: Abbr.",
-        "answer": "BTC",
-        "row": 6,
-        "col": 6
+        "clue": "Connection points",
+        "answer": "NODES",
+        "row": 4,
+        "col": 8
       },
       {
         "num": 18,
-        "clue": "Actor DiCaprio, familiarly",
-        "answer": "LEO",
-        "row": 6,
-        "col": 7
+        "clue": "Fliers in a V formation",
+        "answer": "GEESE",
+        "row": 4,
+        "col": 9
       },
       {
-        "num": 19,
-        "clue": "\"Uhh, I mean ...\"",
-        "answer": "ERM",
+        "num": 21,
+        "clue": "N.F.L. six-pointers: Abbr.",
+        "answer": "TDS",
         "row": 6,
-        "col": 8
+        "col": 0
+      },
+      {
+        "num": 22,
+        "clue": "Double or triple, but not quintuple or sextuple",
+        "answer": "HIT",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "num": 23,
+        "clue": "\"Barbie\" actress Issa ___",
+        "answer": "RAE",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "num": 24,
+        "clue": "Solo of \"Star Wars\"",
+        "answer": "HAN",
+        "row": 6,
+        "col": 6
       }
     ]
   }
