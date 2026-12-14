@@ -6,74 +6,74 @@
   "grid": [
     [
       null,
-      "H",
-      "A",
-      "R",
-      "D"
-    ],
-    [
-      null,
-      "A",
-      "H",
-      "O",
-      "Y"
-    ],
-    [
+      "M",
       "B",
-      "R",
-      "Y",
-      "C",
-      "E"
-    ],
-    [
-      "R",
-      "E",
-      "E",
-      "K",
+      "A",
       "S"
     ],
     [
-      "A",
-      "S",
-      "S",
       null,
-      null
+      "E",
+      "R",
+      "G",
+      "O"
+    ],
+    [
+      "D",
+      "R",
+      "A",
+      "I",
+      "N"
+    ],
+    [
+      "I",
+      "C",
+      "I",
+      "N",
+      "G"
+    ],
+    [
+      "R",
+      "I",
+      "N",
+      "G",
+      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "With 3-Down, genre for Black Sabbath and Def Leppard",
-        "answer": "HARD",
+        "clue": "Degrees from Penn's Wharton School",
+        "answer": "MBAS",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "\"Hello there!,\" on a ship",
-        "answer": "AHOY",
+        "clue": "\"Therefore ...\"",
+        "answer": "ERGO",
         "row": 1,
         "col": 1
       },
       {
         "num": 6,
-        "clue": "___ Canyon National Park",
-        "answer": "BRYCE",
+        "clue": "Outlet in a bathtub",
+        "answer": "DRAIN",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Re-e-e-ally stinks",
-        "answer": "REEKS",
+        "clue": "Cake decoration",
+        "answer": "ICING",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Hee-hawer",
-        "answer": "ASS",
+        "clue": "What married people often have on hand?",
+        "answer": "RINGS",
         "row": 4,
         "col": 0
       }
@@ -81,36 +81,36 @@
     "down": [
       {
         "num": 1,
-        "clue": "Furry animals whose name sounds like what makes up fur",
-        "answer": "HARES",
+        "clue": "Thierry's \"thanks\"",
+        "answer": "MERCI",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "\"Oh, of course\"",
-        "answer": "AHYES",
+        "clue": "\"A muscle that can move the world,\" per Stephen King",
+        "answer": "BRAIN",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "With 1-Across, like well-toned abs",
-        "answer": "ROCK",
+        "clue": "Going from 0 to 60, say",
+        "answer": "AGING",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Hair salon supplies",
-        "answer": "DYES",
+        "clue": "\"Choosin' Texas\" and \"Sweet Home Alabama\"",
+        "answer": "SONGS",
         "row": 0,
         "col": 4
       },
       {
         "num": 6,
-        "clue": "One might be strapless or racerback",
-        "answer": "BRA",
+        "clue": "North or south: Abbr.",
+        "answer": "DIR",
         "row": 2,
         "col": 0
       }

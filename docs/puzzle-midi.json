@@ -1,345 +1,322 @@
 {
   "size": [
     9,
-    10
+    9
   ],
   "grid": [
     [
+      "A",
       "I",
-      "L",
-      "L",
-      null,
-      null,
+      "D",
+      "E",
       null,
       null,
       "P",
-      "E",
-      "P"
-    ],
-    [
-      "B",
-      "E",
-      "E",
-      "R",
-      null,
-      "S",
-      "K",
-      "I",
-      "E",
-      "R"
-    ],
-    [
-      "M",
       "A",
+      "W"
+    ],
+    [
       "N",
-      "I",
-      null,
-      "A",
-      "I",
-      "S",
+      "O",
+      "E",
       "L",
+      null,
+      "H",
+      "A",
+      "S",
+      "H"
+    ],
+    [
+      "D",
+      "U",
+      "C",
+      "K",
+      "S",
+      "A",
+      "U",
+      "C",
       "E"
     ],
     [
       null,
-      "S",
-      "I",
-      "N",
       null,
-      "L",
-      "E",
+      null,
+      null,
       "A",
+      "L",
+      "L",
+      "O",
+      "T"
+    ],
+    [
+      "D",
+      "U",
+      "C",
+      "K",
+      "B",
+      "O",
+      "O",
+      "T",
+      "S"
+    ],
+    [
+      "U",
+      "S",
+      "H",
+      "E",
+      "R",
+      null,
+      null,
       null,
       null
     ],
     [
-      null,
-      "E",
-      "N",
       "G",
-      "R",
-      "A",
-      "V",
-      "I",
-      "N",
-      "G"
-    ],
-    [
-      null,
-      null,
-      null,
-      "T",
-      "A",
-      "D",
-      null,
-      "T",
       "O",
-      "E"
-    ],
-    [
-      "T",
-      "H",
-      "R",
       "O",
-      "W",
       "S",
-      "H",
-      "A",
-      "D",
-      "E"
+      "E",
+      "B",
+      "U",
+      "M",
+      "P"
     ],
     [
-      "D",
-      "I",
-      "A",
+      null,
       "N",
-      "E",
+      "I",
+      "H",
       null,
       "A",
-      "L",
-      "E",
-      "S"
+      "S",
+      "I",
+      "A"
     ],
     [
-      "S",
-      "T",
-      "E",
+      null,
       "E",
       "R",
+      "A",
       null,
-      "N",
-      "Y",
       "S",
-      "E"
+      "E",
+      "A",
+      "T"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Sick",
-        "answer": "ILL",
+        "clue": "Assistant",
+        "answer": "AIDE",
         "row": 0,
         "col": 0
-      },
-      {
-        "num": 4,
-        "clue": "Lively spirit",
-        "answer": "PEP",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 7,
-        "clue": "Peroni, e.g.",
-        "answer": "BEER",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 9,
-        "clue": "One enjoying the Italian Alps, say",
-        "answer": "SKIER",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "num": 11,
-        "clue": "___-pedi (spa treatment)",
-        "answer": "MANI",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "Preferred seating for many long-legged air travelers",
-        "answer": "AISLE",
-        "row": 2,
-        "col": 5
-      },
-      {
-        "num": 13,
-        "clue": "Immoral act",
-        "answer": "SIN",
-        "row": 3,
-        "col": 1
-      },
-      {
-        "num": 14,
-        "clue": "Actress ___ Seydoux of \"Dune: Part Two\"",
-        "answer": "LEA",
-        "row": 3,
-        "col": 5
-      },
-      {
-        "num": 15,
-        "clue": "Work etched in stone",
-        "answer": "ENGRAVING",
-        "row": 4,
-        "col": 1
-      },
-      {
-        "num": 19,
-        "clue": "Wee bit",
-        "answer": "TAD",
-        "row": 5,
-        "col": 3
-      },
-      {
-        "num": 20,
-        "clue": "Wiggler in a shoe",
-        "answer": "TOE",
-        "row": 5,
-        "col": 7
-      },
-      {
-        "num": 21,
-        "clue": "Make a subtle dig at something",
-        "answer": "THROWSHADE",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Fashion designer ___ von Furstenberg",
-        "answer": "DIANE",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 26,
-        "clue": "Brewpub servings",
-        "answer": "ALES",
-        "row": 7,
-        "col": 6
-      },
-      {
-        "num": 27,
-        "clue": "Take the wheel",
-        "answer": "STEER",
-        "row": 8,
-        "col": 0
-      },
-      {
-        "num": 28,
-        "clue": "Where Boeing is BA and BlackBerry is BB: Abbr.",
-        "answer": "NYSE",
-        "row": 8,
-        "col": 6
-      }
-    ],
-    "down": [
-      {
-        "num": 1,
-        "clue": "Tech co. headquartered in Armonk, N.Y.",
-        "answer": "IBM",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Car dealer option for nonbuyers",
-        "answer": "LEASE",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 3,
-        "clue": "Former Russian leader whose tomb is located in Moscow's Red Square",
-        "answer": "LENIN",
-        "row": 0,
-        "col": 2
-      },
-      {
-        "num": 4,
-        "clue": "Home of the iconic landmark depicted in this puzzle",
-        "answer": "PISAITALY",
-        "row": 0,
-        "col": 7
       },
       {
         "num": 5,
-        "clue": "Slithering fish",
-        "answer": "EEL",
+        "clue": "Something a dog \"high-fives\" with",
+        "answer": "PAW",
         "row": 0,
-        "col": 8
-      },
-      {
-        "num": 6,
-        "clue": "Opposite of post-",
-        "answer": "PRE",
-        "row": 0,
-        "col": 9
+        "col": 6
       },
       {
         "num": 8,
-        "clue": "Sound that often precedes a \"Hello?\"",
-        "answer": "RINGTONE",
+        "clue": "Festive season",
+        "answer": "NOEL",
         "row": 1,
-        "col": 3
+        "col": 0
       },
       {
         "num": 9,
-        "clue": "Panzanella and insalata mista",
-        "answer": "SALADS",
+        "clue": "___ brown (McDonald's breakfast offering)",
+        "answer": "HASH",
         "row": 1,
         "col": 5
       },
       {
         "num": 10,
-        "clue": "Chicken ___, entree named for a European capital",
-        "answer": "KIEV",
-        "row": 1,
-        "col": 6
+        "clue": "Orange condiment served with egg rolls",
+        "answer": "DUCKSAUCE",
+        "row": 2,
+        "col": 0
       },
       {
-        "num": 16,
-        "clue": "Less cooked",
-        "answer": "RAWER",
-        "row": 4,
+        "num": 12,
+        "clue": "Dole out",
+        "answer": "ALLOT",
+        "row": 3,
         "col": 4
       },
       {
-        "num": 17,
-        "clue": "Connection points",
-        "answer": "NODES",
+        "num": 13,
+        "clue": "Wet-weather footwear pioneered by L.L.Bean",
+        "answer": "DUCKBOOTS",
         "row": 4,
-        "col": 8
+        "col": 0
+      },
+      {
+        "num": 17,
+        "clue": "Greeter at a wedding",
+        "answer": "USHER",
+        "row": 5,
+        "col": 0
       },
       {
         "num": 18,
-        "clue": "Fliers in a V formation",
-        "answer": "GEESE",
-        "row": 4,
-        "col": 9
-      },
-      {
-        "num": 21,
-        "clue": "N.F.L. six-pointers: Abbr.",
-        "answer": "TDS",
+        "clue": "Bit of an involuntary fear response",
+        "answer": "GOOSEBUMP",
         "row": 6,
         "col": 0
       },
       {
-        "num": 22,
-        "clue": "Double or triple, but not quintuple or sextuple",
-        "answer": "HIT",
-        "row": 6,
+        "num": 23,
+        "clue": "Partner of the C.D.C.",
+        "answer": "NIH",
+        "row": 7,
         "col": 1
       },
       {
-        "num": 23,
-        "clue": "\"Barbie\" actress Issa ___",
-        "answer": "RAE",
-        "row": 6,
+        "num": 24,
+        "clue": "What one of the five Olympic rings represents",
+        "answer": "ASIA",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 25,
+        "clue": "Notable time period",
+        "answer": "ERA",
+        "row": 8,
+        "col": 1
+      },
+      {
+        "num": 26,
+        "clue": "Hoped-for thing during the game found at the starts of 10-, 13- and 18-Across",
+        "answer": "SEAT",
+        "row": 8,
+        "col": 5
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "\"Your point being?\"",
+        "answer": "AND",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Promissory note, informally",
+        "answer": "IOU",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "Festive month: Abbr.",
+        "answer": "DEC",
+        "row": 0,
         "col": 2
       },
       {
-        "num": 24,
-        "clue": "Solo of \"Star Wars\"",
-        "answer": "HAN",
+        "num": 4,
+        "clue": "Animal whose antlers can grow an inch a day",
+        "answer": "ELK",
+        "row": 0,
+        "col": 3
+      },
+      {
+        "num": 5,
+        "clue": "Sao ___, biggest city in South America",
+        "answer": "PAULO",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 6,
+        "clue": "Fancy piece of neckwear",
+        "answer": "ASCOT",
+        "row": 0,
+        "col": 7
+      },
+      {
+        "num": 7,
+        "clue": "Stimulates, as an appetite",
+        "answer": "WHETS",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "num": 9,
+        "clue": "Sign of goodness",
+        "answer": "HALO",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "num": 11,
+        "clue": "Buffalo hockey player",
+        "answer": "SABRE",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": 13,
+        "clue": "Really enjoyed",
+        "answer": "DUG",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 14,
+        "clue": "Highway that connects Maine to Florida, for short",
+        "answer": "USONE",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "num": 15,
+        "clue": "Singer's group",
+        "answer": "CHOIR",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 16,
+        "clue": "Pop star who once stylized her name with a $ as the third letter",
+        "answer": "KESHA",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "num": 19,
+        "clue": "Common undergraduate degrees, for short",
+        "answer": "BAS",
+        "row": 6,
+        "col": 5
+      },
+      {
+        "num": 20,
+        "clue": "Take advantage of",
+        "answer": "USE",
         "row": 6,
         "col": 6
+      },
+      {
+        "num": 21,
+        "clue": "___ Wallace, Uma Thurman's character in \"Pulp Fiction\"",
+        "answer": "MIA",
+        "row": 6,
+        "col": 7
+      },
+      {
+        "num": 22,
+        "clue": "Apt anagram of \"tap\"",
+        "answer": "PAT",
+        "row": 6,
+        "col": 8
       }
     ]
   }
