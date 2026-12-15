@@ -1,322 +1,345 @@
 {
   "size": [
     9,
-    9
+    10
   ],
   "grid": [
     [
-      "A",
-      "I",
-      "D",
-      "E",
-      null,
-      null,
-      "P",
-      "A",
-      "W"
-    ],
-    [
-      "N",
-      "O",
-      "E",
-      "L",
-      null,
-      "H",
-      "A",
-      "S",
-      "H"
-    ],
-    [
-      "D",
-      "U",
-      "C",
-      "K",
-      "S",
-      "A",
-      "U",
-      "C",
-      "E"
-    ],
-    [
-      null,
-      null,
-      null,
-      null,
-      "A",
-      "L",
-      "L",
-      "O",
-      "T"
-    ],
-    [
-      "D",
-      "U",
-      "C",
-      "K",
-      "B",
-      "O",
-      "O",
       "T",
-      "S"
-    ],
-    [
-      "U",
-      "S",
-      "H",
       "E",
-      "R",
+      "A",
+      "M",
       null,
-      null,
+      "E",
+      "T",
+      "C",
       null,
       null
     ],
     [
-      "G",
-      "O",
-      "O",
-      "S",
-      "E",
+      "V",
+      "R",
       "B",
-      "U",
+      "O",
+      null,
       "M",
-      "P"
-    ],
-    [
-      null,
-      "N",
-      "I",
-      "H",
-      null,
-      "A",
-      "S",
-      "I",
-      "A"
-    ],
-    [
-      null,
+      "O",
+      "O",
       "E",
+      "D"
+    ],
+    [
+      "S",
+      "A",
+      "C",
       "R",
       "A",
+      "M",
+      "E",
+      "N",
+      "T",
+      "O"
+    ],
+    [
+      null,
+      null,
+      null,
+      "A",
+      "N",
+      "Y",
+      null,
+      "G",
+      "A",
+      "G"
+    ],
+    [
+      null,
+      "A",
+      "T",
+      "L",
+      "A",
+      "N",
+      "T",
+      "A",
+      null,
+      null
+    ],
+    [
+      null,
+      "L",
+      "A",
+      "C",
+      null,
+      "O",
+      "I",
+      "L",
+      "S",
+      null
+    ],
+    [
+      "S",
+      "E",
+      "C",
+      "O",
+      "N",
+      "D",
+      "C",
+      "I",
+      "T",
+      "Y"
+    ],
+    [
+      "O",
+      "X",
+      "I",
+      "D",
+      "E",
+      null,
+      "K",
+      "N",
+      "E",
+      "E"
+    ],
+    [
+      "D",
+      "A",
+      "T",
+      "E",
+      "D",
       null,
       "S",
       "E",
-      "A",
-      "T"
+      "W",
+      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Assistant",
-        "answer": "AIDE",
+        "clue": "One of 12 in the M.L.B. playoffs",
+        "answer": "TEAM",
         "row": 0,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "Something a dog \"high-fives\" with",
-        "answer": "PAW",
+        "clue": "\"... and so forth\"",
+        "answer": "ETC",
         "row": 0,
-        "col": 6
+        "col": 5
       },
       {
         "num": 8,
-        "clue": "Festive season",
-        "answer": "NOEL",
+        "clue": "Airbnb competitor",
+        "answer": "VRBO",
         "row": 1,
         "col": 0
       },
       {
         "num": 9,
-        "clue": "___ brown (McDonald's breakfast offering)",
-        "answer": "HASH",
+        "clue": "Emulated a cow",
+        "answer": "MOOED",
         "row": 1,
         "col": 5
       },
       {
-        "num": 10,
-        "clue": "Orange condiment served with egg rolls",
-        "answer": "DUCKSAUCE",
+        "num": 12,
+        "clue": "West Coast capital ... that contains an East Coast entertainment destination, familiarly",
+        "answer": "SACRAMENTO",
         "row": 2,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Dole out",
-        "answer": "ALLOT",
+        "num": 14,
+        "clue": "\"___ more bright ideas?\"",
+        "answer": "ANY",
         "row": 3,
-        "col": 4
+        "col": 3
       },
       {
-        "num": 13,
-        "clue": "Wet-weather footwear pioneered by L.L.Bean",
-        "answer": "DUCKBOOTS",
+        "num": 15,
+        "clue": "[Eww!]",
+        "answer": "GAG",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "num": 16,
+        "clue": "East Coast capital ... that contains a West Coast entertainment destination, familiarly",
+        "answer": "ATLANTA",
         "row": 4,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 17,
-        "clue": "Greeter at a wedding",
-        "answer": "USHER",
+        "num": 19,
+        "clue": "French body of water",
+        "answer": "LAC",
         "row": 5,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 18,
-        "clue": "Bit of an involuntary fear response",
-        "answer": "GOOSEBUMP",
+        "num": 20,
+        "clue": "Makes less squeaky, at times",
+        "answer": "OILS",
+        "row": 5,
+        "col": 5
+      },
+      {
+        "num": 22,
+        "clue": "Chicago-based improv group, familiarly ... or what 12- and 16-Across each contain?",
+        "answer": "SECONDCITY",
         "row": 6,
         "col": 0
       },
       {
-        "num": 23,
-        "clue": "Partner of the C.D.C.",
-        "answer": "NIH",
-        "row": 7,
-        "col": 1
-      },
-      {
-        "num": 24,
-        "clue": "What one of the five Olympic rings represents",
-        "answer": "ASIA",
-        "row": 7,
-        "col": 5
-      },
-      {
         "num": 25,
-        "clue": "Notable time period",
-        "answer": "ERA",
-        "row": 8,
-        "col": 1
+        "clue": "Nitrous ___ (laughing gas)",
+        "answer": "OXIDE",
+        "row": 7,
+        "col": 0
       },
       {
         "num": 26,
-        "clue": "Hoped-for thing during the game found at the starts of 10-, 13- and 18-Across",
-        "answer": "SEAT",
+        "clue": "Joint strengthened by a glute bridge or heel slide",
+        "answer": "KNEE",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "num": 27,
+        "clue": "Was seeing romantically",
+        "answer": "DATED",
         "row": 8,
-        "col": 5
+        "col": 0
+      },
+      {
+        "num": 28,
+        "clue": "Uses needle and thread",
+        "answer": "SEWS",
+        "row": 8,
+        "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "\"Your point being?\"",
-        "answer": "AND",
+        "clue": "Sets on the wall, perhaps",
+        "answer": "TVS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Promissory note, informally",
-        "answer": "IOU",
+        "clue": "Span of history",
+        "answer": "ERA",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Festive month: Abbr.",
-        "answer": "DEC",
+        "clue": "\"9-1-1: Nashville\" network",
+        "answer": "ABC",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Animal whose antlers can grow an inch a day",
-        "answer": "ELK",
+        "clue": "Principles that guide a person",
+        "answer": "MORALCODE",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Sao ___, biggest city in South America",
-        "answer": "PAULO",
+        "clue": "Small-screen recognition, informally",
+        "answer": "EMMYNOD",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "\"Little piggy\"",
+        "answer": "TOE",
         "row": 0,
         "col": 6
       },
       {
-        "num": 6,
-        "clue": "Fancy piece of neckwear",
-        "answer": "ASCOT",
+        "num": 7,
+        "clue": "Snake at a party?",
+        "answer": "CONGALINE",
         "row": 0,
         "col": 7
       },
       {
-        "num": 7,
-        "clue": "Stimulates, as an appetite",
-        "answer": "WHETS",
-        "row": 0,
+        "num": 10,
+        "clue": "Airport flight listing, for short",
+        "answer": "ETA",
+        "row": 1,
         "col": 8
       },
       {
-        "num": 9,
-        "clue": "Sign of goodness",
-        "answer": "HALO",
+        "num": 11,
+        "clue": "One loving a walk in the park, maybe",
+        "answer": "DOG",
         "row": 1,
-        "col": 5
+        "col": 9
       },
       {
-        "num": 11,
-        "clue": "Buffalo hockey player",
-        "answer": "SABRE",
+        "num": 13,
+        "clue": "___ Navarro, co-host of \"The View\"",
+        "answer": "ANA",
         "row": 2,
         "col": 4
       },
       {
-        "num": 13,
-        "clue": "Really enjoyed",
-        "answer": "DUG",
-        "row": 4,
-        "col": 0
-      },
-      {
-        "num": 14,
-        "clue": "Highway that connects Maine to Florida, for short",
-        "answer": "USONE",
+        "num": 16,
+        "clue": "Virtual assistant whose name starts with the same letter as its company's name",
+        "answer": "ALEXA",
         "row": 4,
         "col": 1
       },
       {
-        "num": 15,
-        "clue": "Singer's group",
-        "answer": "CHOIR",
+        "num": 17,
+        "clue": "Implied",
+        "answer": "TACIT",
         "row": 4,
         "col": 2
       },
       {
-        "num": 16,
-        "clue": "Pop star who once stylized her name with a $ as the third letter",
-        "answer": "KESHA",
+        "num": 18,
+        "clue": "Grandfather clock sounds",
+        "answer": "TICKS",
         "row": 4,
-        "col": 3
-      },
-      {
-        "num": 19,
-        "clue": "Common undergraduate degrees, for short",
-        "answer": "BAS",
-        "row": 6,
-        "col": 5
-      },
-      {
-        "num": 20,
-        "clue": "Take advantage of",
-        "answer": "USE",
-        "row": 6,
         "col": 6
       },
       {
         "num": 21,
-        "clue": "___ Wallace, Uma Thurman's character in \"Pulp Fiction\"",
-        "answer": "MIA",
-        "row": 6,
-        "col": 7
+        "clue": "Comforting dish on a cold day",
+        "answer": "STEW",
+        "row": 5,
+        "col": 8
       },
       {
         "num": 22,
-        "clue": "Apt anagram of \"tap\"",
-        "answer": "PAT",
+        "clue": "Quick fix for a patchy lawn, maybe",
+        "answer": "SOD",
         "row": 6,
-        "col": 8
+        "col": 0
+      },
+      {
+        "num": 23,
+        "clue": "Rod and Todd's dad on \"The Simpsons\"",
+        "answer": "NED",
+        "row": 6,
+        "col": 4
+      },
+      {
+        "num": 24,
+        "clue": "\"Certainly!\"",
+        "answer": "YES",
+        "row": 6,
+        "col": 9
       }
     ]
   }

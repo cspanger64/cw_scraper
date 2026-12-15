@@ -6,74 +6,74 @@
   "grid": [
     [
       null,
-      "M",
-      "B",
-      "A",
-      "S"
-    ],
-    [
-      null,
-      "E",
-      "R",
-      "G",
-      "O"
-    ],
-    [
       "D",
-      "R",
       "A",
-      "I",
+      "R",
       "N"
     ],
     [
+      "T",
       "I",
-      "C",
+      "B",
       "I",
-      "N",
-      "G"
+      "A"
     ],
     [
-      "R",
-      "I",
-      "N",
-      "G",
+      "A",
+      "D",
+      "A",
+      "P",
+      "T"
+    ],
+    [
+      "T",
+      "U",
+      "B",
+      "E",
       "S"
+    ],
+    [
+      "S",
+      "P",
+      "A",
+      "R",
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Degrees from Penn's Wharton School",
-        "answer": "MBAS",
+        "clue": "Repair, as socks",
+        "answer": "DARN",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "\"Therefore ...\"",
-        "answer": "ERGO",
+        "clue": "Leg bone that's connected to the fibula",
+        "answer": "TIBIA",
         "row": 1,
-        "col": 1
+        "col": 0
       },
       {
         "num": 6,
-        "clue": "Outlet in a bathtub",
-        "answer": "DRAIN",
+        "clue": "Change with the times",
+        "answer": "ADAPT",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Cake decoration",
-        "answer": "ICING",
+        "clue": "Ziti shapes",
+        "answer": "TUBES",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "What married people often have on hand?",
-        "answer": "RINGS",
+        "clue": "Exchange some socks?",
+        "answer": "SPAR",
         "row": 4,
         "col": 0
       }
@@ -81,37 +81,37 @@
     "down": [
       {
         "num": 1,
-        "clue": "Thierry's \"thanks\"",
-        "answer": "MERCI",
+        "clue": "Made into a bun with bobby pins, perhaps",
+        "answer": "DIDUP",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "\"A muscle that can move the world,\" per Stephen King",
-        "answer": "BRAIN",
+        "clue": "Addis ___ (capital of Ethiopia)",
+        "answer": "ABABA",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Going from 0 to 60, say",
-        "answer": "AGING",
+        "clue": "Like bananas that are more yellow than green",
+        "answer": "RIPER",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "\"Choosin' Texas\" and \"Sweet Home Alabama\"",
-        "answer": "SONGS",
+        "clue": "D.C. ballplayers",
+        "answer": "NATS",
         "row": 0,
         "col": 4
       },
       {
-        "num": 6,
-        "clue": "North or south: Abbr.",
-        "answer": "DIR",
-        "row": 2,
+        "num": 5,
+        "clue": "Ink-and-needle drawings, familiarly",
+        "answer": "TATS",
+        "row": 1,
         "col": 0
       }
     ]
