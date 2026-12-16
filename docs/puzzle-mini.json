@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
-      "D",
+      "S",
+      "H",
       "A",
-      "R",
+      "M"
+    ],
+    [
+      "F",
+      "L",
+      "A",
+      "K",
+      "E"
+    ],
+    [
+      "L",
+      "U",
+      "P",
+      "I",
       "N"
     ],
     [
-      "T",
-      "I",
-      "B",
-      "I",
-      "A"
-    ],
-    [
-      "A",
-      "D",
-      "A",
-      "P",
-      "T"
-    ],
-    [
-      "T",
-      "U",
-      "B",
       "E",
-      "S"
-    ],
-    [
       "S",
       "P",
-      "A",
-      "R",
+      "N",
+      null
+    ],
+    [
+      "W",
+      "H",
+      "Y",
+      null,
       null
     ]
   ],
@@ -44,36 +44,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "Repair, as socks",
-        "answer": "DARN",
+        "clue": "Fake",
+        "answer": "SHAM",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "Leg bone that's connected to the fibula",
-        "answer": "TIBIA",
+        "clue": "Something in a flurry that starts with the same two letters as \"flurry\"",
+        "answer": "FLAKE",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Change with the times",
-        "answer": "ADAPT",
+        "clue": "Harry Potter's werewolf professor",
+        "answer": "LUPIN",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Ziti shapes",
-        "answer": "TUBES",
+        "clue": "\"Monday Night Football\" channel",
+        "answer": "ESPN",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Exchange some socks?",
-        "answer": "SPAR",
+        "clue": "\"How come?\"",
+        "answer": "WHY",
         "row": 4,
         "col": 0
       }
@@ -81,36 +81,36 @@
     "down": [
       {
         "num": 1,
-        "clue": "Made into a bun with bobby pins, perhaps",
-        "answer": "DIDUP",
+        "clue": "Something made by sleet that starts with the same two letters as \"sleet\"",
+        "answer": "SLUSH",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Addis ___ (capital of Ethiopia)",
-        "answer": "ABABA",
+        "clue": "First word of a birthday song",
+        "answer": "HAPPY",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Like bananas that are more yellow than green",
-        "answer": "RIPER",
+        "clue": "Comparable",
+        "answer": "AKIN",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "D.C. ballplayers",
-        "answer": "NATS",
+        "clue": "Half of the contestants on \"Love Is Blind\"",
+        "answer": "MEN",
         "row": 0,
         "col": 4
       },
       {
         "num": 5,
-        "clue": "Ink-and-needle drawings, familiarly",
-        "answer": "TATS",
+        "clue": "Went by airplane",
+        "answer": "FLEW",
         "row": 1,
         "col": 0
       }
