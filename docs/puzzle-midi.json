@@ -5,218 +5,218 @@
   ],
   "grid": [
     [
-      "T",
+      "A",
+      "N",
+      "N",
+      "A",
+      null,
+      "R",
+      "Y",
+      "D",
       "E",
+      "R"
+    ],
+    [
+      "R",
+      "O",
       "A",
       "M",
       null,
+      "A",
       "E",
-      "T",
+      "I",
+      "O",
+      "U"
+    ],
+    [
       "C",
+      "O",
+      "M",
+      "P",
+      "L",
+      "I",
+      "M",
+      "E",
+      "N",
+      "T"
+    ],
+    [
+      null,
+      "N",
+      "E",
+      "M",
+      "E",
+      "S",
+      "E",
+      "S",
       null,
       null
     ],
     [
+      null,
+      null,
+      null,
+      null,
+      "G",
+      "E",
+      "N",
+      "E",
       "V",
-      "R",
-      "B",
-      "O",
-      null,
-      "M",
-      "O",
-      "O",
-      "E",
-      "D"
-    ],
-    [
-      "S",
-      "A",
-      "C",
-      "R",
-      "A",
-      "M",
-      "E",
-      "N",
-      "T",
-      "O"
+      "A"
     ],
     [
       null,
       null,
-      null,
-      "A",
-      "N",
-      "Y",
       null,
       "G",
       "A",
-      "G"
-    ],
-    [
-      null,
-      "A",
-      "T",
-      "L",
-      "A",
-      "N",
-      "T",
-      "A",
-      null,
-      null
-    ],
-    [
-      null,
-      "L",
-      "A",
-      "C",
-      null,
-      "O",
-      "I",
-      "L",
       "S",
-      null
+      null,
+      "L",
+      "I",
+      "L"
     ],
     [
       "S",
+      "W",
       "E",
+      "L",
+      "L",
+      null,
       "C",
       "O",
-      "N",
-      "D",
-      "C",
-      "I",
-      "T",
-      "Y"
+      "O",
+      "L"
     ],
     [
-      "O",
-      "X",
-      "I",
-      "D",
-      "E",
+      "A",
+      "W",
+      "F",
+      "U",
+      "L",
       null,
-      "K",
-      "N",
-      "E",
+      "V",
+      "I",
+      "L",
       "E"
     ],
     [
-      "D",
-      "A",
+      "N",
+      "I",
+      "F",
       "T",
-      "E",
-      "D",
+      "Y",
       null,
       "S",
-      "E",
-      "W",
-      "S"
+      "L",
+      "A",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "One of 12 in the M.L.B. playoffs",
-        "answer": "TEAM",
+        "clue": "Tolstoy's \"___ Karenina\"",
+        "answer": "ANNA",
         "row": 0,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "\"... and so forth\"",
-        "answer": "ETC",
+        "clue": "Winona of \"Beetlejuice\" and \"Beetlejuice Beetlejuice\"",
+        "answer": "RYDER",
         "row": 0,
         "col": 5
       },
       {
-        "num": 8,
-        "clue": "Airbnb competitor",
-        "answer": "VRBO",
+        "num": 10,
+        "clue": "Wander aimlessly",
+        "answer": "ROAM",
         "row": 1,
         "col": 0
       },
       {
-        "num": 9,
-        "clue": "Emulated a cow",
-        "answer": "MOOED",
+        "num": 11,
+        "clue": "Alphabet quintet followed by \"and sometimes Y\"",
+        "answer": "AEIOU",
         "row": 1,
         "col": 5
       },
       {
         "num": 12,
-        "clue": "West Coast capital ... that contains an East Coast entertainment destination, familiarly",
-        "answer": "SACRAMENTO",
+        "clue": "___ sandwich, feedback consisting of a criticism between two positive statements ... as seen twice in this puzzle?",
+        "answer": "COMPLIMENT",
         "row": 2,
         "col": 0
       },
       {
         "num": 14,
-        "clue": "\"___ more bright ideas?\"",
-        "answer": "ANY",
+        "clue": "Archrivals",
+        "answer": "NEMESES",
         "row": 3,
-        "col": 3
+        "col": 1
       },
       {
         "num": 15,
-        "clue": "[Eww!]",
-        "answer": "GAG",
-        "row": 3,
-        "col": 7
+        "clue": "Swiss city that's home to the Palais des Nations",
+        "answer": "GENEVA",
+        "row": 4,
+        "col": 4
       },
       {
-        "num": 16,
-        "clue": "East Coast capital ... that contains a West Coast entertainment destination, familiarly",
-        "answer": "ATLANTA",
-        "row": 4,
-        "col": 1
+        "num": 18,
+        "clue": "Carbon dioxide, e.g.",
+        "answer": "GAS",
+        "row": 5,
+        "col": 3
       },
       {
         "num": 19,
-        "clue": "French body of water",
-        "answer": "LAC",
+        "clue": "\"Old Town Road\" rapper ___ Nas X",
+        "answer": "LIL",
         "row": 5,
-        "col": 1
+        "col": 7
       },
       {
         "num": 20,
-        "clue": "Makes less squeaky, at times",
-        "answer": "OILS",
-        "row": 5,
-        "col": 5
-      },
-      {
-        "num": 22,
-        "clue": "Chicago-based improv group, familiarly ... or what 12- and 16-Across each contain?",
-        "answer": "SECONDCITY",
+        "clue": "\"That's neat!\"",
+        "answer": "SWELL",
         "row": 6,
         "col": 0
       },
       {
-        "num": 25,
-        "clue": "Nitrous ___ (laughing gas)",
-        "answer": "OXIDE",
+        "num": 23,
+        "clue": "\"That's rad!\"",
+        "answer": "COOL",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "num": 24,
+        "clue": "\"That's horrible!\"",
+        "answer": "AWFUL",
         "row": 7,
         "col": 0
       },
       {
-        "num": 26,
-        "clue": "Joint strengthened by a glute bridge or heel slide",
-        "answer": "KNEE",
+        "num": 25,
+        "clue": "\"That's nasty!\"",
+        "answer": "VILE",
         "row": 7,
         "col": 6
       },
       {
-        "num": 27,
-        "clue": "Was seeing romantically",
-        "answer": "DATED",
+        "num": 26,
+        "clue": "\"That's peachy!\"",
+        "answer": "NIFTY",
         "row": 8,
         "col": 0
       },
       {
-        "num": 28,
-        "clue": "Uses needle and thread",
-        "answer": "SEWS",
+        "num": 27,
+        "clue": "\"That's fierce!\"",
+        "answer": "SLAY",
         "row": 8,
         "col": 6
       }
@@ -224,122 +224,122 @@
     "down": [
       {
         "num": 1,
-        "clue": "Sets on the wall, perhaps",
-        "answer": "TVS",
+        "clue": "Part of a circle",
+        "answer": "ARC",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Span of history",
-        "answer": "ERA",
+        "clue": "Lunch rush time",
+        "answer": "NOON",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "\"9-1-1: Nashville\" network",
-        "answer": "ABC",
+        "clue": "Something decided on by new parents",
+        "answer": "NAME",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Principles that guide a person",
-        "answer": "MORALCODE",
+        "clue": "Alarm clock toggle",
+        "answer": "AMPM",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Small-screen recognition, informally",
-        "answer": "EMMYNOD",
+        "clue": "Pay hikes",
+        "answer": "RAISES",
         "row": 0,
         "col": 5
       },
       {
         "num": 6,
-        "clue": "\"Little piggy\"",
-        "answer": "TOE",
+        "clue": "Country bordering Oman and Saudi Arabia",
+        "answer": "YEMEN",
         "row": 0,
         "col": 6
       },
       {
         "num": 7,
-        "clue": "Snake at a party?",
-        "answer": "CONGALINE",
+        "clue": "Fuel for a heavy-duty truck",
+        "answer": "DIESELOIL",
         "row": 0,
         "col": 7
       },
       {
-        "num": 10,
-        "clue": "Airport flight listing, for short",
-        "answer": "ETA",
-        "row": 1,
+        "num": 8,
+        "clue": "Interminably long time",
+        "answer": "EON",
+        "row": 0,
         "col": 8
       },
       {
-        "num": 11,
-        "clue": "One loving a walk in the park, maybe",
-        "answer": "DOG",
-        "row": 1,
+        "num": 9,
+        "clue": "Track in the ground",
+        "answer": "RUT",
+        "row": 0,
         "col": 9
       },
       {
         "num": 13,
-        "clue": "___ Navarro, co-host of \"The View\"",
-        "answer": "ANA",
+        "clue": "In compliance with the law",
+        "answer": "LEGALLY",
         "row": 2,
         "col": 4
       },
       {
         "num": 16,
-        "clue": "Virtual assistant whose name starts with the same letter as its company's name",
-        "answer": "ALEXA",
+        "clue": "EGOT-winning actress Davis who starred in \"Fences\"",
+        "answer": "VIOLA",
         "row": 4,
-        "col": 1
-      },
-      {
-        "num": 17,
-        "clue": "Implied",
-        "answer": "TACIT",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 18,
-        "clue": "Grandfather clock sounds",
-        "answer": "TICKS",
-        "row": 4,
-        "col": 6
-      },
-      {
-        "num": 21,
-        "clue": "Comforting dish on a cold day",
-        "answer": "STEW",
-        "row": 5,
         "col": 8
       },
       {
-        "num": 22,
-        "clue": "Quick fix for a patchy lawn, maybe",
-        "answer": "SOD",
+        "num": 17,
+        "clue": "Where a bowler bowls",
+        "answer": "ALLEY",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "num": 18,
+        "clue": "Excessive supply",
+        "answer": "GLUT",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "num": 20,
+        "clue": "___ Francisco",
+        "answer": "SAN",
         "row": 6,
         "col": 0
       },
       {
-        "num": 23,
-        "clue": "Rod and Todd's dad on \"The Simpsons\"",
-        "answer": "NED",
+        "num": 21,
+        "clue": "Conflict central to the movie \"1917,\" for short",
+        "answer": "WWI",
         "row": 6,
-        "col": 4
+        "col": 1
       },
       {
-        "num": 24,
-        "clue": "\"Certainly!\"",
-        "answer": "YES",
+        "num": 22,
+        "clue": "Letter before \"gee\"",
+        "answer": "EFF",
         "row": 6,
-        "col": 9
+        "col": 2
+      },
+      {
+        "num": 23,
+        "clue": "Walgreens competitor",
+        "answer": "CVS",
+        "row": 6,
+        "col": 6
       }
     ]
   }

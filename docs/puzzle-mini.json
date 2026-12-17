@@ -6,36 +6,36 @@
   "grid": [
     [
       null,
-      "S",
-      "H",
+      "P",
       "A",
-      "M"
+      "C",
+      "K"
     ],
     [
-      "F",
+      "S",
       "L",
-      "A",
-      "K",
+      "I",
+      "C",
       "E"
     ],
     [
-      "L",
-      "U",
-      "P",
-      "I",
-      "N"
+      "T",
+      "A",
+      "S",
+      "T",
+      "Y"
     ],
     [
-      "E",
-      "S",
-      "P",
+      "U",
       "N",
+      "L",
+      "V",
       null
     ],
     [
-      "W",
-      "H",
-      "Y",
+      "B",
+      "E",
+      "E",
       null,
       null
     ]
@@ -44,36 +44,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "Fake",
-        "answer": "SHAM",
+        "clue": "Get ready to travel",
+        "answer": "PACK",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "Something in a flurry that starts with the same two letters as \"flurry\"",
-        "answer": "FLAKE",
+        "clue": "Grab-and-go pizza selection",
+        "answer": "SLICE",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Harry Potter's werewolf professor",
-        "answer": "LUPIN",
+        "clue": "\"Yum!\"",
+        "answer": "TASTY",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "\"Monday Night Football\" channel",
-        "answer": "ESPN",
+        "clue": "The Runnin' Rebels of the N.C.A.A.",
+        "answer": "UNLV",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "\"How come?\"",
-        "answer": "WHY",
+        "clue": "Queen ___",
+        "answer": "BEE",
         "row": 4,
         "col": 0
       }
@@ -81,36 +81,36 @@
     "down": [
       {
         "num": 1,
-        "clue": "Something made by sleet that starts with the same two letters as \"sleet\"",
-        "answer": "SLUSH",
+        "clue": "Where one might experience cabin fever?",
+        "answer": "PLANE",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "First word of a birthday song",
-        "answer": "HAPPY",
+        "clue": "Seating option on a 1-Down",
+        "answer": "AISLE",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Comparable",
-        "answer": "AKIN",
+        "clue": "Video surveillance system, for short",
+        "answer": "CCTV",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Half of the contestants on \"Love Is Blind\"",
-        "answer": "MEN",
+        "clue": "Lock opener",
+        "answer": "KEY",
         "row": 0,
         "col": 4
       },
       {
         "num": 5,
-        "clue": "Went by airplane",
-        "answer": "FLEW",
+        "clue": "Bang, as one's toe",
+        "answer": "STUB",
         "row": 1,
         "col": 0
       }
