@@ -5,75 +5,75 @@
   ],
   "grid": [
     [
-      null,
-      "P",
+      "M",
       "A",
-      "C",
-      "K"
-    ],
-    [
-      "S",
-      "L",
-      "I",
-      "C",
+      "D",
+      "R",
       "E"
     ],
     [
-      "T",
-      "A",
-      "S",
-      "T",
-      "Y"
+      "I",
+      "D",
+      "I",
+      "O",
+      "M"
     ],
     [
-      "U",
-      "N",
       "L",
-      "V",
-      null
+      "A",
+      "Y",
+      "U",
+      "P"
     ],
     [
-      "B",
+      "A",
+      "G",
       "E",
+      "N",
+      "T"
+    ],
+    [
+      "N",
       "E",
-      null,
-      null
+      "R",
+      "D",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Get ready to travel",
-        "answer": "PACK",
+        "clue": "Mother, in Spanish",
+        "answer": "MADRE",
         "row": 0,
-        "col": 1
-      },
-      {
-        "num": 5,
-        "clue": "Grab-and-go pizza selection",
-        "answer": "SLICE",
-        "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "\"Yum!\"",
-        "answer": "TASTY",
-        "row": 2,
+        "clue": "\"Piece of cake,\" for one",
+        "answer": "IDIOM",
+        "row": 1,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "The Runnin' Rebels of the N.C.A.A.",
-        "answer": "UNLV",
-        "row": 3,
+        "clue": "Easy basketball shot",
+        "answer": "LAYUP",
+        "row": 2,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Queen ___",
-        "answer": "BEE",
+        "clue": "Celebrity's representative",
+        "answer": "AGENT",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 9,
+        "clue": "Passionately brainy",
+        "answer": "NERDY",
         "row": 4,
         "col": 0
       }
@@ -81,38 +81,38 @@
     "down": [
       {
         "num": 1,
-        "clue": "Where one might experience cabin fever?",
-        "answer": "PLANE",
+        "clue": "Fashion capital of Italy",
+        "answer": "MILAN",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "\"You can't have your cake and eat it too,\" for one",
+        "answer": "ADAGE",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Seating option on a 1-Down",
-        "answer": "AISLE",
+        "num": 3,
+        "clue": "Handy person to live with when the house is falling apart",
+        "answer": "DIYER",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Video surveillance system, for short",
-        "answer": "CCTV",
+        "num": 4,
+        "clue": "Circular",
+        "answer": "ROUND",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "Lock opener",
-        "answer": "KEY",
+        "num": 5,
+        "clue": "Like a con artist's promises",
+        "answer": "EMPTY",
         "row": 0,
         "col": 4
-      },
-      {
-        "num": 5,
-        "clue": "Bang, as one's toe",
-        "answer": "STUB",
-        "row": 1,
-        "col": 0
       }
     ]
   }

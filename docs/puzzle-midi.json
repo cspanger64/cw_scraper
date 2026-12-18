@@ -5,218 +5,211 @@
   ],
   "grid": [
     [
+      "F",
+      "L",
+      "O",
       "A",
-      "N",
-      "N",
-      "A",
+      "T",
       null,
-      "R",
-      "Y",
+      "L",
+      "A",
+      "S",
+      "E"
+    ],
+    [
       "D",
       "E",
-      "R"
-    ],
-    [
-      "R",
-      "O",
-      "A",
-      "M",
-      null,
-      "A",
-      "E",
-      "I",
-      "O",
-      "U"
-    ],
-    [
+      "U",
       "C",
-      "O",
-      "M",
-      "P",
-      "L",
-      "I",
-      "M",
       "E",
-      "N",
-      "T"
+      null,
+      "I",
+      "R",
+      "K",
+      "S"
+    ],
+    [
+      "A",
+      "I",
+      "R",
+      "T",
+      "R",
+      "A",
+      "F",
+      "F",
+      "I",
+      "C"
     ],
     [
       null,
-      "N",
+      null,
+      null,
+      null,
+      "R",
+      "U",
       "E",
-      "M",
-      "E",
-      "S",
-      "E",
-      "S",
+      null,
       null,
       null
     ],
     [
       null,
-      null,
-      null,
-      null,
-      "G",
+      "O",
+      "C",
       "E",
+      "A",
       "N",
-      "E",
       "V",
+      "I",
+      "E",
+      "W"
+    ],
+    [
+      null,
+      "M",
+      "O",
+      "N",
+      null,
+      "T",
+      "E",
+      "S",
+      "L",
       "A"
     ],
     [
-      null,
-      null,
-      null,
-      "G",
+      "J",
       "A",
+      "M",
       "S",
-      null,
-      "L",
-      "I",
-      "L"
-    ],
-    [
-      "S",
-      "W",
       "E",
-      "L",
-      "L",
-      null,
-      "C",
+      "S",
+      "S",
+      "I",
       "O",
-      "O",
-      "L"
+      "N"
     ],
     [
-      "A",
-      "W",
+      "O",
+      "H",
       "F",
       "U",
-      "L",
+      "N",
       null,
-      "V",
-      "I",
-      "L",
+      "T",
+      "A",
+      "P",
       "E"
     ],
     [
-      "N",
-      "I",
-      "F",
-      "T",
+      "B",
+      "A",
       "Y",
+      "E",
+      "D",
       null,
       "S",
-      "L",
-      "A",
-      "Y"
+      "H",
+      "E",
+      "D"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Tolstoy's \"___ Karenina\"",
-        "answer": "ANNA",
+        "clue": "Beverage with a scoop of ice cream",
+        "answer": "FLOAT",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Winona of \"Beetlejuice\" and \"Beetlejuice Beetlejuice\"",
-        "answer": "RYDER",
+        "num": 6,
+        "clue": "Perform eye surgery on, in a way",
+        "answer": "LASE",
         "row": 0,
-        "col": 5
+        "col": 6
       },
       {
         "num": 10,
-        "clue": "Wander aimlessly",
-        "answer": "ROAM",
+        "clue": "40-all, in tennis-speak",
+        "answer": "DEUCE",
         "row": 1,
         "col": 0
       },
       {
         "num": 11,
-        "clue": "Alphabet quintet followed by \"and sometimes Y\"",
-        "answer": "AEIOU",
+        "clue": "Annoys",
+        "answer": "IRKS",
         "row": 1,
-        "col": 5
+        "col": 6
       },
       {
         "num": 12,
-        "clue": "___ sandwich, feedback consisting of a criticism between two positive statements ... as seen twice in this puzzle?",
-        "answer": "COMPLIMENT",
+        "clue": "Web analytics metric for a site selling thin iPads?",
+        "answer": "AIRTRAFFIC",
         "row": 2,
         "col": 0
       },
       {
         "num": 14,
-        "clue": "Archrivals",
-        "answer": "NEMESES",
+        "clue": "___ the day",
+        "answer": "RUE",
         "row": 3,
-        "col": 1
-      },
-      {
-        "num": 15,
-        "clue": "Swiss city that's home to the Palais des Nations",
-        "answer": "GENEVA",
-        "row": 4,
         "col": 4
       },
       {
-        "num": 18,
-        "clue": "Carbon dioxide, e.g.",
-        "answer": "GAS",
-        "row": 5,
-        "col": 3
+        "num": 15,
+        "clue": "Web analytics metric for a site selling R&B; singer Frank's music?",
+        "answer": "OCEANVIEW",
+        "row": 4,
+        "col": 1
       },
       {
-        "num": 19,
-        "clue": "\"Old Town Road\" rapper ___ Nas X",
-        "answer": "LIL",
+        "num": 21,
+        "clue": "Labor Day day: Abbr.",
+        "answer": "MON",
         "row": 5,
-        "col": 7
+        "col": 1
       },
       {
-        "num": 20,
-        "clue": "\"That's neat!\"",
-        "answer": "SWELL",
-        "row": 6,
-        "col": 0
+        "num": 22,
+        "clue": "Inventor Nikola",
+        "answer": "TESLA",
+        "row": 5,
+        "col": 5
       },
       {
         "num": 23,
-        "clue": "\"That's rad!\"",
-        "answer": "COOL",
+        "clue": "Web analytics metric for a site selling jelly and marmalade?",
+        "answer": "JAMSESSION",
         "row": 6,
-        "col": 6
-      },
-      {
-        "num": 24,
-        "clue": "\"That's horrible!\"",
-        "answer": "AWFUL",
-        "row": 7,
         "col": 0
       },
       {
         "num": 25,
-        "clue": "\"That's nasty!\"",
-        "answer": "VILE",
+        "clue": "\"Sounds like a great time\"",
+        "answer": "OHFUN",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 26,
+        "clue": "Record",
+        "answer": "TAPE",
         "row": 7,
         "col": 6
       },
       {
-        "num": 26,
-        "clue": "\"That's peachy!\"",
-        "answer": "NIFTY",
+        "num": 27,
+        "clue": "Emulated a wolf",
+        "answer": "BAYED",
         "row": 8,
         "col": 0
       },
       {
-        "num": 27,
-        "clue": "\"That's fierce!\"",
-        "answer": "SLAY",
+        "num": 28,
+        "clue": "___ some light on",
+        "answer": "SHED",
         "row": 8,
         "col": 6
       }
@@ -224,122 +217,129 @@
     "down": [
       {
         "num": 1,
-        "clue": "Part of a circle",
-        "answer": "ARC",
+        "clue": "Big Pharma watchdog",
+        "answer": "FDA",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Lunch rush time",
-        "answer": "NOON",
+        "clue": "Hawaiian neckwear",
+        "answer": "LEI",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Something decided on by new parents",
-        "answer": "NAME",
+        "clue": "\"Don we now ___ gay apparel ...\"",
+        "answer": "OUR",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Alarm clock toggle",
-        "answer": "AMPM",
+        "clue": "Perform in a play",
+        "answer": "ACT",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Pay hikes",
-        "answer": "RAISES",
+        "clue": "___ firma",
+        "answer": "TERRA",
         "row": 0,
-        "col": 5
+        "col": 4
       },
       {
         "num": 6,
-        "clue": "Country bordering Oman and Saudi Arabia",
-        "answer": "YEMEN",
+        "clue": "They help keep people's heads above water",
+        "answer": "LIFEVESTS",
         "row": 0,
         "col": 6
       },
       {
         "num": 7,
-        "clue": "Fuel for a heavy-duty truck",
-        "answer": "DIESELOIL",
+        "clue": "[Time for kibble?]",
+        "answer": "ARF",
         "row": 0,
         "col": 7
       },
       {
         "num": 8,
-        "clue": "Interminably long time",
-        "answer": "EON",
+        "clue": "Enjoy the mountain, say",
+        "answer": "SKI",
         "row": 0,
         "col": 8
       },
       {
         "num": 9,
-        "clue": "Track in the ground",
-        "answer": "RUT",
+        "clue": "Upper-left Mac key",
+        "answer": "ESC",
         "row": 0,
         "col": 9
       },
       {
         "num": 13,
-        "clue": "In compliance with the law",
-        "answer": "LEGALLY",
+        "clue": "Viv on \"The Fresh Prince of Bel-Air\" and Patty and Selma on \"The Simpsons\"",
+        "answer": "AUNTS",
         "row": 2,
-        "col": 4
+        "col": 5
+      },
+      {
+        "num": 15,
+        "clue": "Big city in Nebraska",
+        "answer": "OMAHA",
+        "row": 4,
+        "col": 1
       },
       {
         "num": 16,
-        "clue": "EGOT-winning actress Davis who starred in \"Fences\"",
-        "answer": "VIOLA",
+        "clue": "In sweatpants under a warm blanket, say",
+        "answer": "COMFY",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 17,
+        "clue": "Occur next",
+        "answer": "ENSUE",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "num": 18,
+        "clue": "Thomas who was the 1990 N.B.A. Finals M.V.P.",
+        "answer": "ISIAH",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "num": 19,
+        "clue": "Run off to marry",
+        "answer": "ELOPE",
         "row": 4,
         "col": 8
       },
       {
-        "num": 17,
-        "clue": "Where a bowler bowls",
-        "answer": "ALLEY",
+        "num": 20,
+        "clue": "Became less visible, like the moon",
+        "answer": "WANED",
         "row": 4,
         "col": 9
       },
       {
-        "num": 18,
-        "clue": "Excessive supply",
-        "answer": "GLUT",
-        "row": 5,
-        "col": 3
-      },
-      {
-        "num": 20,
-        "clue": "___ Francisco",
-        "answer": "SAN",
+        "num": 23,
+        "clue": "Astronomer or astrologer",
+        "answer": "JOB",
         "row": 6,
         "col": 0
       },
       {
-        "num": 21,
-        "clue": "Conflict central to the movie \"1917,\" for short",
-        "answer": "WWI",
+        "num": 24,
+        "clue": "Finale",
+        "answer": "END",
         "row": 6,
-        "col": 1
-      },
-      {
-        "num": 22,
-        "clue": "Letter before \"gee\"",
-        "answer": "EFF",
-        "row": 6,
-        "col": 2
-      },
-      {
-        "num": 23,
-        "clue": "Walgreens competitor",
-        "answer": "CVS",
-        "row": 6,
-        "col": 6
+        "col": 4
       }
     ]
   }
