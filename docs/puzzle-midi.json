@@ -1,450 +1,397 @@
 {
   "size": [
     11,
-    11
+    10
   ],
   "grid": [
     [
       "A",
-      "P",
-      "P",
-      null,
-      "V",
-      "I",
-      "A",
-      "L",
-      null,
-      null,
-      null
-    ],
-    [
-      "M",
-      "O",
-      "O",
-      null,
-      "E",
-      "D",
-      "G",
-      "Y",
-      null,
-      null,
-      null
-    ],
-    [
-      "P",
-      "R",
-      "O",
-      "M",
-      "G",
-      "O",
-      "E",
-      "R",
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      "T",
-      "R",
-      "I",
-      "O",
-      null,
-      "S",
-      "E",
-      "A",
-      "L",
-      "S"
-    ],
-    [
-      null,
-      null,
-      null,
       "C",
-      "U",
-      "T",
-      null,
-      null,
-      "S",
-      "E",
-      "A"
-    ],
-    [
-      "F",
-      "I",
-      "R",
-      "S",
-      "T",
-      "A",
-      "I",
       "D",
-      "K",
-      "I",
-      "T"
-    ],
-    [
-      "A",
-      "P",
-      "E",
-      null,
-      null,
-      "O",
-      "D",
-      "E",
-      null,
-      null,
-      null
-    ],
-    [
-      "M",
-      "O",
       "C",
+      null,
+      null,
       "H",
-      "A",
+      "E",
+      "L",
+      "P"
+    ],
+    [
+      "B",
+      "E",
+      "E",
+      "R",
       null,
+      null,
+      "O",
+      "W",
+      "I",
+      "E"
+    ],
+    [
+      "S",
+      "O",
       "L",
       "A",
-      "B",
-      "S",
+      "R",
+      "P",
+      "O",
+      "W",
+      "E",
+      "R"
+    ],
+    [
+      null,
+      null,
+      null,
+      "Y",
+      "E",
+      "A",
+      "R",
+      null,
+      null,
       null
     ],
     [
       null,
       null,
-      null,
-      "I",
-      "F",
-      "E",
-      "E",
-      "L",
+      "C",
       "O",
-      "L",
-      "D"
+      "M",
+      "M",
+      "A",
+      "S",
+      null,
+      null
     ],
     [
-      null,
-      null,
-      null,
-      "P",
-      "R",
+      "C",
       "O",
+      "A",
+      "L",
       null,
-      "E",
-      "B",
+      null,
+      "Y",
+      "A",
+      "W",
+      "N"
+    ],
+    [
+      "A",
+      "L",
+      "T",
+      "A",
+      null,
+      null,
+      "S",
+      "L",
       "A",
       "Y"
     ],
     [
-      null,
-      null,
-      null,
-      "S",
-      "O",
+      "F",
+      "I",
       "N",
       null,
-      "R",
-      "A",
+      null,
+      null,
+      null,
+      "I",
+      "N",
+      "C"
+    ],
+    [
+      null,
+      "V",
+      "I",
       "T",
-      "E"
+      "A",
+      "M",
+      "I",
+      "N",
+      "D",
+      null
+    ],
+    [
+      null,
+      "E",
+      "P",
+      "I",
+      "S",
+      "O",
+      "D",
+      "E",
+      "S",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "E",
+      "L",
+      "M",
+      "O",
+      null,
+      null,
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "It might get installed or updated",
-        "answer": "APP",
+        "clue": "Rock band with aptly titled albums such as \"Power Up\" and \"Powerage\"",
+        "answer": "ACDC",
         "row": 0,
         "col": 0
       },
       {
-        "num": 4,
-        "clue": "Small glass container",
-        "answer": "VIAL",
+        "num": 5,
+        "clue": "\"Thanks, you've been a great ___\"",
+        "answer": "HELP",
         "row": 0,
-        "col": 4
-      },
-      {
-        "num": 8,
-        "clue": "Sound heard on a cattle farm",
-        "answer": "MOO",
-        "row": 1,
-        "col": 0
+        "col": 6
       },
       {
         "num": 9,
-        "clue": "Like a provocative comedy bit",
-        "answer": "EDGY",
+        "clue": "Sam Adams or Dos Equis",
+        "answer": "BEER",
         "row": 1,
-        "col": 4
+        "col": 0
       },
       {
         "num": 10,
-        "clue": "\"'High school dance attendee' ... r u serious with that clue!?!\"",
-        "answer": "PROMGOER",
+        "clue": "Boo-boo",
+        "answer": "OWIE",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "num": 11,
+        "clue": "Energy created by the image in this puzzle",
+        "answer": "SOLARPOWER",
         "row": 2,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Quartet minus one",
-        "answer": "TRIO",
+        "num": 14,
+        "clue": "Time it takes Earth to revolve around this puzzle's image",
+        "answer": "YEAR",
         "row": 3,
-        "col": 1
-      },
-      {
-        "num": 13,
-        "clue": "Makes completely watertight, say",
-        "answer": "SEALS",
-        "row": 3,
-        "col": 6
-      },
-      {
-        "num": 17,
-        "clue": "\"___ me some slack\"",
-        "answer": "CUT",
-        "row": 4,
         "col": 3
       },
       {
-        "num": 19,
-        "clue": "Blue view from a canoe",
-        "answer": "SEA",
+        "num": 15,
+        "clue": ",,,",
+        "answer": "COMMAS",
         "row": 4,
-        "col": 8
+        "col": 2
       },
       {
-        "num": 20,
-        "clue": "\"'Box with emergency medical supplies' ... srsly, that clue beat me\"",
-        "answer": "FIRSTAIDKIT",
+        "num": 17,
+        "clue": "Stereotypical stocking stuffer for the naughty",
+        "answer": "COAL",
         "row": 5,
         "col": 0
       },
       {
-        "num": 25,
-        "clue": "Donkey Kong, e.g.",
-        "answer": "APE",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 26,
-        "clue": "Poetic tribute",
-        "answer": "ODE",
-        "row": 6,
-        "col": 5
-      },
-      {
-        "num": 27,
-        "clue": "Chocolate-and-coffee drink",
-        "answer": "MOCHA",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 30,
-        "clue": "Hands-on chemistry classes",
-        "answer": "LABS",
-        "row": 7,
+        "num": 19,
+        "clue": "[This is sooo boring]",
+        "answer": "YAWN",
+        "row": 5,
         "col": 6
       },
       {
-        "num": 33,
-        "clue": "\"'Jokey comment after hearing Gen Z textspeak, say' ... man, that clue is 2 funny!!\"",
-        "answer": "IFEELOLD",
+        "num": 22,
+        "clue": "Tall, in Spanish",
+        "answer": "ALTA",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 23,
+        "clue": "Off, as a dragon",
+        "answer": "SLAY",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "num": 24,
+        "clue": "Bit of snorkeling gear",
+        "answer": "FIN",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 25,
+        "clue": "\"Monsters, ___\" (Pixar film)",
+        "answer": "INC",
+        "row": 7,
+        "col": 7
+      },
+      {
+        "num": 26,
+        "clue": "Something produced when human skin is exposed to this puzzle's image",
+        "answer": "VITAMIND",
         "row": 8,
-        "col": 3
+        "col": 1
       },
       {
-        "num": 36,
-        "clue": "Hardly a newbie",
-        "answer": "PRO",
+        "num": 31,
+        "clue": "\"The Simpsons\" has over 800 of them",
+        "answer": "EPISODES",
         "row": 9,
-        "col": 3
+        "col": 1
       },
       {
-        "num": 37,
-        "clue": "Online shopping site with bids",
-        "answer": "EBAY",
-        "row": 9,
-        "col": 7
-      },
-      {
-        "num": 38,
-        "clue": "Pinocchio, to Geppetto",
-        "answer": "SON",
+        "num": 32,
+        "clue": "Fuzzy red \"Sesame Street\" character",
+        "answer": "ELMO",
         "row": 10,
         "col": 3
-      },
-      {
-        "num": 39,
-        "clue": "Resting heart ___",
-        "answer": "RATE",
-        "row": 10,
-        "col": 7
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Electric violin accessory",
-        "answer": "AMP",
+        "clue": "\"Washboard\" features",
+        "answer": "ABS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Cruise ship stop",
-        "answer": "PORT",
+        "clue": "Corp. head",
+        "answer": "CEO",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Substandard rating",
-        "answer": "POOR",
+        "clue": "Keyboard key that is also a traditional state abbreviation",
+        "answer": "DEL",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Chill on the couch, say",
-        "answer": "VEGOUT",
+        "clue": "Brand of colorful markers",
+        "answer": "CRAYOLA",
         "row": 0,
-        "col": 4
+        "col": 3
       },
       {
         "num": 5,
-        "clue": "Possible response to \"Who wants pizza?!\"",
-        "answer": "IDO",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 6,
-        "clue": "Gets better over time, like wine",
-        "answer": "AGES",
+        "clue": "Cries of joy",
+        "answer": "HOORAYS",
         "row": 0,
         "col": 6
       },
       {
-        "num": 7,
-        "clue": "Bard's stringed instrument",
-        "answer": "LYRE",
+        "num": 6,
+        "clue": "[Gross!]",
+        "answer": "EWW",
         "row": 0,
         "col": 7
       },
       {
-        "num": 11,
-        "clue": "Podcasters' equipment",
-        "answer": "MICS",
-        "row": 2,
-        "col": 3
-      },
-      {
-        "num": 14,
-        "clue": "Inquire",
-        "answer": "ASK",
-        "row": 3,
+        "num": 7,
+        "clue": "Make up stuff",
+        "answer": "LIE",
+        "row": 0,
         "col": 8
       },
       {
-        "num": 15,
-        "clue": "Neckwear that may be made of puka shells",
-        "answer": "LEI",
-        "row": 3,
+        "num": 8,
+        "clue": "___ diem",
+        "answer": "PER",
+        "row": 0,
         "col": 9
       },
       {
-        "num": 16,
-        "clue": "Plopped down",
-        "answer": "SAT",
-        "row": 3,
-        "col": 10
+        "num": 12,
+        "clue": "Sleep stage, in brief",
+        "answer": "REM",
+        "row": 2,
+        "col": 4
       },
       {
-        "num": 18,
-        "clue": "Confucian philosophy",
-        "answer": "TAO",
-        "row": 4,
+        "num": 13,
+        "clue": "H.R. lead on \"Archer\"",
+        "answer": "PAM",
+        "row": 2,
         "col": 5
       },
       {
-        "num": 20,
-        "clue": "Close relatives, with \"the\"",
-        "answer": "FAM",
+        "num": 15,
+        "clue": "Temptation for a tabby or tom",
+        "answer": "CATNIP",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 16,
+        "clue": "Solution for cleaning contact lenses",
+        "answer": "SALINE",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "num": 17,
+        "clue": "Half-___ (coffee order)",
+        "answer": "CAF",
         "row": 5,
         "col": 0
       },
       {
-        "num": 21,
-        "clue": "Stock market debut, in brief",
-        "answer": "IPO",
+        "num": 18,
+        "clue": "Classic martini (or hummus) garnish",
+        "answer": "OLIVE",
         "row": 5,
         "col": 1
       },
       {
-        "num": 22,
-        "clue": "___ room (place for indoor games)",
-        "answer": "REC",
+        "num": 20,
+        "clue": "Sticks for magicians and T.S.A. agents",
+        "answer": "WANDS",
         "row": 5,
-        "col": 2
-      },
-      {
-        "num": 23,
-        "clue": "Twiddling one's thumbs",
-        "answer": "IDLE",
-        "row": 5,
-        "col": 6
-      },
-      {
-        "num": 24,
-        "clue": "Figure who must hit when it's 16 or lower, in blackjack",
-        "answer": "DEALER",
-        "row": 5,
-        "col": 7
-      },
-      {
-        "num": 28,
-        "clue": "Shakira says they \"don't lie\"",
-        "answer": "HIPS",
-        "row": 7,
-        "col": 3
-      },
-      {
-        "num": 29,
-        "clue": "Natural hairstyle",
-        "answer": "AFRO",
-        "row": 7,
-        "col": 4
-      },
-      {
-        "num": 31,
-        "clue": "Tea served with an extra-wide straw",
-        "answer": "BOBA",
-        "row": 7,
         "col": 8
       },
       {
-        "num": 32,
-        "clue": "Wood strip under a mattress",
-        "answer": "SLAT",
-        "row": 7,
+        "num": 21,
+        "clue": "MoMA's home, for short",
+        "answer": "NYC",
+        "row": 5,
         "col": 9
       },
       {
-        "num": 34,
-        "clue": "Seemingly endless stretch of time",
-        "answer": "EON",
+        "num": 27,
+        "clue": "Even score",
+        "answer": "TIE",
+        "row": 8,
+        "col": 3
+      },
+      {
+        "num": 28,
+        "clue": "Silent way to communicate, for short",
+        "answer": "ASL",
+        "row": 8,
+        "col": 4
+      },
+      {
+        "num": 29,
+        "clue": "Certain parent",
+        "answer": "MOM",
         "row": 8,
         "col": 5
       },
       {
-        "num": 35,
-        "clue": "Hair salon product",
-        "answer": "DYE",
+        "num": 30,
+        "clue": "Words before a ring exchange",
+        "answer": "IDO",
         "row": 8,
-        "col": 10
+        "col": 6
       }
     ]
   }

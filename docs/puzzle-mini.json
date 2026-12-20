@@ -1,70 +1,42 @@
 {
   "size": [
-    7,
-    7
+    5,
+    5
   ],
   "grid": [
     [
-      null,
-      null,
-      "T",
-      "N",
-      "T",
-      null,
-      null
-    ],
-    [
-      null,
-      "L",
-      "A",
-      "B",
-      "U",
-      "B",
-      "U"
-    ],
-    [
-      "N",
+      "P",
       "O",
-      "T",
-      "A",
-      "B",
-      "I",
-      "T"
-    ],
-    [
-      "O",
-      "A",
-      "T",
-      null,
-      "E",
-      "R",
-      "A"
-    ],
-    [
       "U",
-      "N",
-      "L",
-      "A",
-      "T",
       "C",
       "H"
     ],
     [
-      "N",
-      "E",
-      "E",
-      "D",
-      "O",
+      "A",
+      "C",
       "H",
-      null
+      "O",
+      "O"
+    ],
+    [
+      "S",
+      "C",
+      "A",
+      "L",
+      "P"
+    ],
+    [
+      "S",
+      "A",
+      "U",
+      "D",
+      "I"
     ],
     [
       null,
-      "D",
-      "R",
-      "O",
-      "P",
-      null,
+      "M",
+      "L",
+      "S",
       null
     ]
   ],
@@ -72,117 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "Explosive stuff in \"Coyote vs. Acme\"",
-        "answer": "TNT",
+        "clue": "Primordial ___, droopy flap of skin on a cat's belly",
+        "answer": "POUCH",
         "row": 0,
-        "col": 2
+        "col": 0
       },
       {
-        "num": 4,
-        "clue": "Fuzzy, ugly-cute toy in a 2025 craze",
-        "answer": "LABUBU",
+        "num": 6,
+        "clue": "Allergy season sound",
+        "answer": "ACHOO",
         "row": 1,
-        "col": 1
+        "col": 0
       },
       {
         "num": 7,
-        "clue": "Opposite of completely",
-        "answer": "NOTABIT",
+        "clue": "Resell illegally, as tickets",
+        "answer": "SCALP",
         "row": 2,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Grain in a granola bar",
-        "answer": "OAT",
+        "clue": "___ Arabia",
+        "answer": "SAUDI",
         "row": 3,
         "col": 0
       },
       {
         "num": 9,
-        "clue": "Period of history",
-        "answer": "ERA",
-        "row": 3,
-        "col": 4
-      },
-      {
-        "num": 10,
-        "clue": "Open, as a backyard gate",
-        "answer": "UNLATCH",
+        "clue": "Sports org. that Lionel Messi joined in 2023",
+        "answer": "MLS",
         "row": 4,
-        "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "Squishy fidget toy in a 2026 craze",
-        "answer": "NEEDOH",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 13,
-        "clue": "Bit of rain",
-        "answer": "DROP",
-        "row": 6,
         "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Playground informant",
-        "answer": "TATTLER",
+        "clue": "\"Nah, I'm good\"",
+        "answer": "PASS",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Philosopher with a \"razor\"",
+        "answer": "OCCAM",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "Self-mover's rental",
+        "answer": "UHAUL",
         "row": 0,
         "col": 2
       },
       {
-        "num": 2,
-        "clue": "Org. for the Timberwolves and Grizzlies",
-        "answer": "NBA",
+        "num": 4,
+        "clue": "Common winter ailments",
+        "answer": "COLDS",
         "row": 0,
         "col": 3
-      },
-      {
-        "num": 3,
-        "clue": "Kind of shirt that's a simple sewing project",
-        "answer": "TUBETOP",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 4,
-        "clue": "Gave temporarily",
-        "answer": "LOANED",
-        "row": 1,
-        "col": 1
       },
       {
         "num": 5,
-        "clue": "Tree sometimes confused with an aspen",
-        "answer": "BIRCH",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "num": 6,
-        "clue": "Salt Lake City's state",
-        "answer": "UTAH",
-        "row": 1,
-        "col": 6
-      },
-      {
-        "num": 7,
-        "clue": "Person, place or thing",
-        "answer": "NOUN",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 11,
-        "clue": "Commotion",
-        "answer": "ADO",
-        "row": 4,
-        "col": 3
+        "clue": "Indigenous people of Arizona",
+        "answer": "HOPI",
+        "row": 0,
+        "col": 4
       }
     ]
   }
