@@ -1,397 +1,379 @@
 {
   "size": [
     11,
-    10
+    9
   ],
   "grid": [
     [
-      "A",
-      "C",
-      "D",
-      "C",
-      null,
+      "P",
+      "E",
+      "P",
       null,
       "H",
-      "E",
-      "L",
-      "P"
+      "M",
+      "O",
+      null,
+      null
     ],
     [
-      "B",
       "E",
-      "E",
-      "R",
-      null,
-      null,
-      "O",
-      "W",
+      "L",
       "I",
-      "E"
-    ],
-    [
-      "S",
+      null,
       "O",
-      "L",
-      "A",
-      "R",
+      "O",
       "P",
-      "O",
-      "W",
-      "E",
-      "R"
-    ],
-    [
-      null,
-      null,
-      null,
-      "Y",
-      "E",
-      "A",
-      "R",
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      "C",
-      "O",
-      "M",
-      "M",
-      "A",
       "S",
-      null,
-      null
-    ],
-    [
-      "C",
-      "O",
-      "A",
-      "L",
-      null,
-      null,
-      "Y",
-      "A",
-      "W",
-      "N"
-    ],
-    [
-      "A",
-      "L",
-      "T",
-      "A",
-      null,
-      null,
-      "S",
-      "L",
-      "A",
       "Y"
     ],
     [
-      "F",
-      "I",
+      "A",
+      "L",
+      "A",
+      null,
+      "P",
+      "E",
+      "E",
+      "V",
+      "E"
+    ],
+    [
+      "R",
+      "E",
       "N",
+      "E",
+      "E",
       null,
-      null,
-      null,
-      null,
-      "I",
-      "N",
-      "C"
+      "D",
+      "U",
+      "A"
     ],
     [
       null,
-      "V",
-      "I",
-      "T",
-      "A",
-      "M",
-      "I",
       "N",
+      "O",
+      "R",
       "D",
+      "I",
+      "C",
+      null,
       null
     ],
     [
       null,
-      "E",
+      null,
       "P",
+      "R",
       "I",
       "S",
       "O",
-      "D",
-      "E",
-      "S",
-      null
+      "N",
+      "S"
     ],
     [
+      "P",
+      "R",
+      "E",
       null,
+      "A",
+      "L",
+      "L",
+      "O",
+      "T"
+    ],
+    [
+      "R",
+      "O",
+      "D",
       null,
+      "M",
+      "A",
+      "U",
+      "D",
+      "E"
+    ],
+    [
+      "I",
+      "D",
+      "A",
+      "H",
+      "O",
       null,
+      "M",
+      "E",
+      "A"
+    ],
+    [
+      "M",
       "E",
       "L",
-      "M",
       "O",
+      "N",
       null,
+      "N",
+      "A",
+      "M"
+    ],
+    [
+      "P",
+      "O",
+      "S",
+      "E",
+      "D",
       null,
-      null
+      "S",
+      "L",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Rock band with aptly titled albums such as \"Power Up\" and \"Powerage\"",
-        "answer": "ACDC",
+        "clue": "Liveliness",
+        "answer": "PEP",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "\"Thanks, you've been a great ___\"",
-        "answer": "HELP",
+        "num": 4,
+        "clue": "Medical insurance plan, for short",
+        "answer": "HMO",
         "row": 0,
-        "col": 6
+        "col": 4
       },
       {
-        "num": 9,
-        "clue": "Sam Adams or Dos Equis",
-        "answer": "BEER",
+        "num": 7,
+        "clue": "Cotton gin inventor Whitney",
+        "answer": "ELI",
         "row": 1,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "Boo-boo",
-        "answer": "OWIE",
+        "num": 8,
+        "clue": "\"My bad!\"",
+        "answer": "OOPSY",
         "row": 1,
-        "col": 6
+        "col": 4
       },
       {
         "num": 11,
-        "clue": "Energy created by the image in this puzzle",
-        "answer": "SOLARPOWER",
+        "clue": "___ carte",
+        "answer": "ALA",
         "row": 2,
         "col": 0
       },
       {
-        "num": 14,
-        "clue": "Time it takes Earth to revolve around this puzzle's image",
-        "answer": "YEAR",
-        "row": 3,
-        "col": 3
-      },
-      {
-        "num": 15,
-        "clue": ",,,",
-        "answer": "COMMAS",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 17,
-        "clue": "Stereotypical stocking stuffer for the naughty",
-        "answer": "COAL",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 19,
-        "clue": "[This is sooo boring]",
-        "answer": "YAWN",
-        "row": 5,
-        "col": 6
-      },
-      {
-        "num": 22,
-        "clue": "Tall, in Spanish",
-        "answer": "ALTA",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 23,
-        "clue": "Off, as a dragon",
-        "answer": "SLAY",
-        "row": 6,
-        "col": 6
-      },
-      {
-        "num": 24,
-        "clue": "Bit of snorkeling gear",
-        "answer": "FIN",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "\"Monsters, ___\" (Pixar film)",
-        "answer": "INC",
-        "row": 7,
-        "col": 7
-      },
-      {
-        "num": 26,
-        "clue": "Something produced when human skin is exposed to this puzzle's image",
-        "answer": "VITAMIND",
-        "row": 8,
-        "col": 1
-      },
-      {
-        "num": 31,
-        "clue": "\"The Simpsons\" has over 800 of them",
-        "answer": "EPISODES",
-        "row": 9,
-        "col": 1
-      },
-      {
-        "num": 32,
-        "clue": "Fuzzy red \"Sesame Street\" character",
-        "answer": "ELMO",
-        "row": 10,
-        "col": 3
-      }
-    ],
-    "down": [
-      {
-        "num": 1,
-        "clue": "\"Washboard\" features",
-        "answer": "ABS",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Corp. head",
-        "answer": "CEO",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 3,
-        "clue": "Keyboard key that is also a traditional state abbreviation",
-        "answer": "DEL",
-        "row": 0,
-        "col": 2
-      },
-      {
-        "num": 4,
-        "clue": "Brand of colorful markers",
-        "answer": "CRAYOLA",
-        "row": 0,
-        "col": 3
-      },
-      {
-        "num": 5,
-        "clue": "Cries of joy",
-        "answer": "HOORAYS",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 6,
-        "clue": "[Gross!]",
-        "answer": "EWW",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 7,
-        "clue": "Make up stuff",
-        "answer": "LIE",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 8,
-        "clue": "___ diem",
-        "answer": "PER",
-        "row": 0,
-        "col": 9
-      },
-      {
         "num": 12,
-        "clue": "Sleep stage, in brief",
-        "answer": "REM",
+        "clue": "Irk",
+        "answer": "PEEVE",
         "row": 2,
         "col": 4
       },
       {
         "num": 13,
-        "clue": "H.R. lead on \"Archer\"",
-        "answer": "PAM",
-        "row": 2,
-        "col": 5
-      },
-      {
-        "num": 15,
-        "clue": "Temptation for a tabby or tom",
-        "answer": "CATNIP",
-        "row": 4,
-        "col": 2
-      },
-      {
-        "num": 16,
-        "clue": "Solution for cleaning contact lenses",
-        "answer": "SALINE",
-        "row": 4,
-        "col": 7
-      },
-      {
-        "num": 17,
-        "clue": "Half-___ (coffee order)",
-        "answer": "CAF",
-        "row": 5,
+        "clue": "Actress Zellweger",
+        "answer": "RENEE",
+        "row": 3,
         "col": 0
       },
       {
-        "num": 18,
-        "clue": "Classic martini (or hummus) garnish",
-        "answer": "OLIVE",
-        "row": 5,
+        "num": 15,
+        "clue": "___ Lipa, Grammy-winning pop star",
+        "answer": "DUA",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "num": 16,
+        "clue": "Like many Swedes and Danes",
+        "answer": "NORDIC",
+        "row": 4,
         "col": 1
       },
       {
+        "num": 18,
+        "clue": "Backdrops for \"The Shawshank Redemption\" and \"The Count of Monte Cristo\"",
+        "answer": "PRISONS",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 21,
+        "clue": "Opposite of post-",
+        "answer": "PRE",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 23,
+        "clue": "Divvy up",
+        "answer": "ALLOT",
+        "row": 6,
+        "col": 4
+      },
+      {
+        "num": 24,
+        "clue": "Shape of some pretzels sold in tubs",
+        "answer": "ROD",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 25,
+        "clue": "Late wife of Ned Flanders on \"The Simpsons\"",
+        "answer": "MAUDE",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "num": 26,
+        "clue": "State west of Montana",
+        "answer": "IDAHO",
+        "row": 8,
+        "col": 0
+      },
+      {
+        "num": 28,
+        "clue": "\"Can you do ___ favor?\"",
+        "answer": "MEA",
+        "row": 8,
+        "col": 6
+      },
+      {
+        "num": 29,
+        "clue": "Fruit that's often in fruit salad",
+        "answer": "MELON",
+        "row": 9,
+        "col": 0
+      },
+      {
+        "num": 30,
+        "clue": "1960s war site, familiarly",
+        "answer": "NAM",
+        "row": 9,
+        "col": 6
+      },
+      {
+        "num": 31,
+        "clue": "Sat, as for a fancy painting",
+        "answer": "POSED",
+        "row": 10,
+        "col": 0
+      },
+      {
+        "num": 32,
+        "clue": "Crafty",
+        "answer": "SLY",
+        "row": 10,
+        "col": 6
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Fruit with a pyriform shape",
+        "answer": "PEAR",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Comic DeGeneres",
+        "answer": "ELLEN",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "Levers at the bottom of a baby grand",
+        "answer": "PIANOPEDALS",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "num": 4,
+        "clue": "45.52-carat blue gemstone",
+        "answer": "HOPEDIAMOND",
+        "row": 0,
+        "col": 4
+      },
+      {
+        "num": 5,
+        "clue": "One of the Three Stooges",
+        "answer": "MOE",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "Opinion page pieces ... or something seen three times in this puzzle?",
+        "answer": "OPEDCOLUMNS",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 9,
+        "clue": "\"Law & Order\" spinoff, familiarly",
+        "answer": "SVU",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "num": 10,
+        "clue": "Opposite of nay",
+        "answer": "YEA",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "num": 14,
+        "clue": "Mess up",
+        "answer": "ERR",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "num": 17,
+        "clue": "Land surrounded by el ocÃ©ano",
+        "answer": "ISLA",
+        "row": 4,
+        "col": 5
+      },
+      {
+        "num": 19,
+        "clue": "\"I can't agree to those terms\"",
+        "answer": "NODEAL",
+        "row": 5,
+        "col": 7
+      },
+      {
         "num": 20,
-        "clue": "Sticks for magicians and T.S.A. agents",
-        "answer": "WANDS",
+        "clue": "Like a bathroom after a hot shower",
+        "answer": "STEAMY",
         "row": 5,
         "col": 8
       },
       {
         "num": 21,
-        "clue": "MoMA's home, for short",
-        "answer": "NYC",
-        "row": 5,
-        "col": 9
+        "clue": "Groom carefully",
+        "answer": "PRIMP",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 22,
+        "clue": "Contest in which cowboy hats are worn",
+        "answer": "RODEO",
+        "row": 6,
+        "col": 1
       },
       {
         "num": 27,
-        "clue": "Even score",
-        "answer": "TIE",
+        "clue": "Garden tool used for tilling",
+        "answer": "HOE",
         "row": 8,
         "col": 3
-      },
-      {
-        "num": 28,
-        "clue": "Silent way to communicate, for short",
-        "answer": "ASL",
-        "row": 8,
-        "col": 4
-      },
-      {
-        "num": 29,
-        "clue": "Certain parent",
-        "answer": "MOM",
-        "row": 8,
-        "col": 5
-      },
-      {
-        "num": 30,
-        "clue": "Words before a ring exchange",
-        "answer": "IDO",
-        "row": 8,
-        "col": 6
       }
     ]
   }

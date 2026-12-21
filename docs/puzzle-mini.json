@@ -5,75 +5,75 @@
   ],
   "grid": [
     [
-      "P",
-      "O",
-      "U",
-      "C",
-      "H"
-    ],
-    [
+      null,
+      "V",
       "A",
-      "C",
-      "H",
-      "O",
-      "O"
-    ],
-    [
       "S",
-      "C",
-      "A",
-      "L",
-      "P"
+      "T"
     ],
     [
-      "S",
-      "A",
-      "U",
-      "D",
+      "V",
+      "E",
+      "N",
+      "T",
       "I"
     ],
     [
+      "A",
+      "N",
+      "G",
+      "E",
+      "L"
+    ],
+    [
+      "C",
+      "U",
+      "R",
+      "V",
+      "E"
+    ],
+    [
       null,
-      "M",
-      "L",
-      "S",
-      null
+      "E",
+      "Y",
+      "E",
+      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Primordial ___, droopy flap of skin on a cat's belly",
-        "answer": "POUCH",
+        "clue": "Immense",
+        "answer": "VAST",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 6,
-        "clue": "Allergy season sound",
-        "answer": "ACHOO",
+        "num": 5,
+        "clue": "One step up from \"grande\" at Starbucks",
+        "answer": "VENTI",
         "row": 1,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "Resell illegally, as tickets",
-        "answer": "SCALP",
+        "num": 6,
+        "clue": "Figure atop a Christmas tree",
+        "answer": "ANGEL",
         "row": 2,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "___ Arabia",
-        "answer": "SAUDI",
+        "num": 7,
+        "clue": "Bend in the road",
+        "answer": "CURVE",
         "row": 3,
         "col": 0
       },
       {
-        "num": 9,
-        "clue": "Sports org. that Lionel Messi joined in 2023",
-        "answer": "MLS",
+        "num": 8,
+        "clue": "Word after private or googly",
+        "answer": "EYES",
         "row": 4,
         "col": 1
       }
@@ -81,38 +81,38 @@
     "down": [
       {
         "num": 1,
-        "clue": "\"Nah, I'm good\"",
-        "answer": "PASS",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Philosopher with a \"razor\"",
-        "answer": "OCCAM",
+        "clue": "Theater or stadium",
+        "answer": "VENUE",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Self-mover's rental",
-        "answer": "UHAUL",
+        "num": 2,
+        "clue": "Furious",
+        "answer": "ANGRY",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Common winter ailments",
-        "answer": "COLDS",
+        "num": 3,
+        "clue": "Carell of \"The Office\"",
+        "answer": "STEVE",
         "row": 0,
         "col": 3
       },
       {
-        "num": 5,
-        "clue": "Indigenous people of Arizona",
-        "answer": "HOPI",
+        "num": 4,
+        "clue": "New York Times daily game with a Zen Mode",
+        "answer": "TILES",
         "row": 0,
         "col": 4
+      },
+      {
+        "num": 5,
+        "clue": "Shop ___ (cleaning equipment)",
+        "answer": "VAC",
+        "row": 1,
+        "col": 0
       }
     ]
   }
