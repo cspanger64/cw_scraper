@@ -1,379 +1,322 @@
 {
   "size": [
-    11,
+    9,
     9
   ],
   "grid": [
     [
-      "P",
-      "E",
-      "P",
-      null,
-      "H",
-      "M",
-      "O",
-      null,
-      null
-    ],
-    [
-      "E",
-      "L",
-      "I",
-      null,
-      "O",
-      "O",
-      "P",
-      "S",
-      "Y"
-    ],
-    [
-      "A",
-      "L",
-      "A",
-      null,
-      "P",
-      "E",
-      "E",
-      "V",
-      "E"
-    ],
-    [
-      "R",
-      "E",
-      "N",
-      "E",
-      "E",
-      null,
-      "D",
       "U",
+      "S",
+      "B",
+      null,
+      null,
+      "S",
+      "E",
+      "W",
+      "N"
+    ],
+    [
+      "S",
+      "T",
+      "E",
+      "P",
+      null,
+      "I",
+      "D",
+      "E",
       "A"
     ],
     [
-      null,
-      "N",
-      "O",
-      "R",
+      "C",
+      "A",
+      "L",
+      "L",
+      "S",
       "D",
       "I",
-      "C",
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      "P",
-      "R",
-      "I",
-      "S",
-      "O",
-      "N",
+      "B",
       "S"
     ],
     [
-      "P",
-      "R",
+      null,
+      "G",
+      "L",
+      "E",
       "E",
       null,
-      "A",
-      "L",
-      "L",
-      "O",
-      "T"
-    ],
-    [
-      "R",
-      "O",
-      "D",
-      null,
-      "M",
-      "A",
-      "U",
-      "D",
-      "E"
-    ],
-    [
-      "I",
-      "D",
-      "A",
-      "H",
-      "O",
-      null,
-      "M",
-      "E",
+      "T",
+      "S",
       "A"
     ],
     [
-      "M",
-      "E",
-      "L",
-      "O",
-      "N",
       null,
-      "N",
+      null,
+      "C",
       "A",
+      "N",
+      "D",
+      "O",
+      null,
+      null
+    ],
+    [
+      "E",
+      "M",
+      "U",
+      null,
+      "S",
+      "U",
+      "R",
+      "F",
+      null
+    ],
+    [
+      "C",
+      "A",
+      "R",
+      "P",
+      "E",
+      "D",
+      "I",
+      "E",
       "M"
     ],
     [
-      "P",
-      "O",
-      "S",
+      "H",
+      "I",
+      "V",
       "E",
-      "D",
       null,
-      "S",
+      "E",
+      "A",
+      "T",
+      "S"
+    ],
+    [
+      "O",
+      "M",
+      "E",
+      "N",
+      null,
+      null,
       "L",
-      "Y"
+      "A",
+      "G"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Liveliness",
-        "answer": "PEP",
+        "clue": "Kind of computer port",
+        "answer": "USB",
         "row": 0,
         "col": 0
       },
       {
         "num": 4,
-        "clue": "Medical insurance plan, for short",
-        "answer": "HMO",
+        "clue": "Embroidered, e.g.",
+        "answer": "SEWN",
         "row": 0,
-        "col": 4
-      },
-      {
-        "num": 7,
-        "clue": "Cotton gin inventor Whitney",
-        "answer": "ELI",
-        "row": 1,
-        "col": 0
+        "col": 5
       },
       {
         "num": 8,
-        "clue": "\"My bad!\"",
-        "answer": "OOPSY",
+        "clue": "\"1) Mix flour, sugar, salt and baking powder,\" e.g.",
+        "answer": "STEP",
         "row": 1,
-        "col": 4
+        "col": 0
+      },
+      {
+        "num": 10,
+        "clue": "Product of a lightbulb moment",
+        "answer": "IDEA",
+        "row": 1,
+        "col": 5
       },
       {
         "num": 11,
-        "clue": "___ carte",
-        "answer": "ALA",
+        "clue": "Claims in advance, with \"on\"",
+        "answer": "CALLSDIBS",
         "row": 2,
         "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "Irk",
-        "answer": "PEEVE",
-        "row": 2,
-        "col": 4
       },
       {
         "num": 13,
-        "clue": "Actress Zellweger",
-        "answer": "RENEE",
+        "clue": "TV series about a high school choir club",
+        "answer": "GLEE",
         "row": 3,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 15,
-        "clue": "___ Lipa, Grammy-winning pop star",
-        "answer": "DUA",
+        "num": 14,
+        "clue": "Bag-checking org.",
+        "answer": "TSA",
         "row": 3,
         "col": 6
       },
       {
-        "num": 16,
-        "clue": "Like many Swedes and Danes",
-        "answer": "NORDIC",
+        "num": 15,
+        "clue": "\"Happy to help\"",
+        "answer": "CANDO",
         "row": 4,
-        "col": 1
-      },
-      {
-        "num": 18,
-        "clue": "Backdrops for \"The Shawshank Redemption\" and \"The Count of Monte Cristo\"",
-        "answer": "PRISONS",
-        "row": 5,
         "col": 2
       },
       {
+        "num": 17,
+        "clue": "Big bird that lays big green eggs",
+        "answer": "EMU",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 19,
+        "clue": "Do the wave?",
+        "answer": "SURF",
+        "row": 5,
+        "col": 4
+      },
+      {
         "num": 21,
-        "clue": "Opposite of post-",
-        "answer": "PRE",
+        "clue": "Latin motto that encourages living in the moment",
+        "answer": "CARPEDIEM",
         "row": 6,
         "col": 0
       },
       {
-        "num": 23,
-        "clue": "Divvy up",
-        "answer": "ALLOT",
-        "row": 6,
-        "col": 4
-      },
-      {
         "num": 24,
-        "clue": "Shape of some pretzels sold in tubs",
-        "answer": "ROD",
+        "clue": "Queen's home",
+        "answer": "HIVE",
         "row": 7,
         "col": 0
       },
       {
         "num": 25,
-        "clue": "Late wife of Ned Flanders on \"The Simpsons\"",
-        "answer": "MAUDE",
+        "clue": "Uber ___ (DoorDash rival)",
+        "answer": "EATS",
         "row": 7,
-        "col": 4
+        "col": 5
       },
       {
         "num": 26,
-        "clue": "State west of Montana",
-        "answer": "IDAHO",
+        "clue": "Troubling sign",
+        "answer": "OMEN",
         "row": 8,
         "col": 0
       },
       {
-        "num": 28,
-        "clue": "\"Can you do ___ favor?\"",
-        "answer": "MEA",
+        "num": 27,
+        "clue": "Gamer's complaint",
+        "answer": "LAG",
         "row": 8,
-        "col": 6
-      },
-      {
-        "num": 29,
-        "clue": "Fruit that's often in fruit salad",
-        "answer": "MELON",
-        "row": 9,
-        "col": 0
-      },
-      {
-        "num": 30,
-        "clue": "1960s war site, familiarly",
-        "answer": "NAM",
-        "row": 9,
-        "col": 6
-      },
-      {
-        "num": 31,
-        "clue": "Sat, as for a fancy painting",
-        "answer": "POSED",
-        "row": 10,
-        "col": 0
-      },
-      {
-        "num": 32,
-        "clue": "Crafty",
-        "answer": "SLY",
-        "row": 10,
         "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Fruit with a pyriform shape",
-        "answer": "PEAR",
+        "clue": "Los Angeles sch. whose football rallying cry is \"Fight On\"",
+        "answer": "USC",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Comic DeGeneres",
-        "answer": "ELLEN",
+        "clue": "\"The White ___,\" classic children's book with an antlered animal on the cover",
+        "answer": "STAG",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Levers at the bottom of a baby grand",
-        "answer": "PIANOPEDALS",
+        "clue": "\"Normal\" shape",
+        "answer": "BELLCURVE",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "45.52-carat blue gemstone",
-        "answer": "HOPEDIAMOND",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 5,
-        "clue": "One of the Three Stooges",
-        "answer": "MOE",
+        "clue": "Sloth in \"Ice Age\"",
+        "answer": "SID",
         "row": 0,
         "col": 5
       },
       {
-        "num": 6,
-        "clue": "Opinion page pieces ... or something seen three times in this puzzle?",
-        "answer": "OPEDCOLUMNS",
+        "num": 5,
+        "clue": "Opinionated piece",
+        "answer": "EDITORIAL",
         "row": 0,
         "col": 6
       },
       {
-        "num": 9,
-        "clue": "\"Law & Order\" spinoff, familiarly",
-        "answer": "SVU",
-        "row": 1,
+        "num": 6,
+        "clue": "Spider's creations",
+        "answer": "WEBS",
+        "row": 0,
         "col": 7
       },
       {
-        "num": 10,
-        "clue": "Opposite of nay",
-        "answer": "YEA",
-        "row": 1,
+        "num": 7,
+        "clue": "Org. that operates the Hubble telescope",
+        "answer": "NASA",
+        "row": 0,
         "col": 8
       },
       {
-        "num": 14,
-        "clue": "Mess up",
-        "answer": "ERR",
-        "row": 3,
+        "num": 9,
+        "clue": "Earnest request",
+        "answer": "PLEA",
+        "row": 1,
         "col": 3
       },
       {
-        "num": 17,
-        "clue": "Land surrounded by el ocÃ©ano",
-        "answer": "ISLA",
+        "num": 12,
+        "clue": "Catch a vibe of",
+        "answer": "SENSE",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": 16,
+        "clue": "Protagonist in \"The Big Lebowski,\" with \"the\"",
+        "answer": "DUDE",
         "row": 4,
         "col": 5
       },
       {
-        "num": 19,
-        "clue": "\"I can't agree to those terms\"",
-        "answer": "NODEAL",
+        "num": 17,
+        "clue": "\"Is there an ___ (___, ___, ___) in here?\"",
+        "answer": "ECHO",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 18,
+        "clue": "Severely injure",
+        "answer": "MAIM",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 20,
+        "clue": "Greek salad topping",
+        "answer": "FETA",
         "row": 5,
         "col": 7
       },
       {
-        "num": 20,
-        "clue": "Like a bathroom after a hot shower",
-        "answer": "STEAMY",
-        "row": 5,
-        "col": 8
-      },
-      {
-        "num": 21,
-        "clue": "Groom carefully",
-        "answer": "PRIMP",
-        "row": 6,
-        "col": 0
-      },
-      {
         "num": 22,
-        "clue": "Contest in which cowboy hats are worn",
-        "answer": "RODEO",
+        "clue": "Journaling tool",
+        "answer": "PEN",
         "row": 6,
-        "col": 1
+        "col": 3
       },
       {
-        "num": 27,
-        "clue": "Garden tool used for tilling",
-        "answer": "HOE",
-        "row": 8,
-        "col": 3
+        "num": 23,
+        "clue": "N.Y.C. arena",
+        "answer": "MSG",
+        "row": 6,
+        "col": 8
       }
     ]
   }

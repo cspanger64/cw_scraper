@@ -6,113 +6,113 @@
   "grid": [
     [
       null,
-      "V",
+      "A",
+      "T",
+      "M",
+      null
+    ],
+    [
+      "A",
+      "T",
+      "E",
+      "I",
+      "N"
+    ],
+    [
+      "P",
+      "E",
+      "S",
+      "T",
+      "O"
+    ],
+    [
+      "P",
       "A",
       "S",
-      "T"
-    ],
-    [
-      "V",
-      "E",
-      "N",
       "T",
-      "I"
+      "A"
     ],
     [
+      "S",
+      "M",
       "A",
-      "N",
-      "G",
-      "E",
-      "L"
-    ],
-    [
-      "C",
-      "U",
-      "R",
-      "V",
-      "E"
-    ],
-    [
-      null,
-      "E",
-      "Y",
-      "E",
-      "S"
+      "S",
+      "H"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Immense",
-        "answer": "VAST",
+        "clue": "$$$ dispenser",
+        "answer": "ATM",
         "row": 0,
         "col": 1
       },
       {
-        "num": 5,
-        "clue": "One step up from \"grande\" at Starbucks",
-        "answer": "VENTI",
+        "num": 4,
+        "clue": "Didn't go out for dinner",
+        "answer": "ATEIN",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Figure atop a Christmas tree",
-        "answer": "ANGEL",
+        "clue": "With 7-Across, green noodle dish with an alliterative name",
+        "answer": "PESTO",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Bend in the road",
-        "answer": "CURVE",
+        "clue": "See 6-Across",
+        "answer": "PASTA",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Word after private or googly",
-        "answer": "EYES",
+        "clue": "\"___ that like button!\" (YouTuber's phrase)",
+        "answer": "SMASH",
         "row": 4,
-        "col": 1
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Theater or stadium",
-        "answer": "VENUE",
+        "clue": "First-string players",
+        "answer": "ATEAM",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Furious",
-        "answer": "ANGRY",
+        "clue": "Actress Thompson of \"Creed\"",
+        "answer": "TESSA",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Carell of \"The Office\"",
-        "answer": "STEVE",
+        "clue": "Baseball gloves",
+        "answer": "MITTS",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "New York Times daily game with a Zen Mode",
-        "answer": "TILES",
-        "row": 0,
-        "col": 4
+        "clue": "Discord, DoorDash, Duolingo, etc.",
+        "answer": "APPS",
+        "row": 1,
+        "col": 0
       },
       {
         "num": 5,
-        "clue": "Shop ___ (cleaning equipment)",
-        "answer": "VAC",
+        "clue": "Famous ark-itect?",
+        "answer": "NOAH",
         "row": 1,
-        "col": 0
+        "col": 4
       }
     ]
   }
