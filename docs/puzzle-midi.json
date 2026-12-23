@@ -1,322 +1,347 @@
 {
   "size": [
-    9,
+    10,
     9
   ],
   "grid": [
     [
-      "U",
-      "S",
-      "B",
-      null,
-      null,
-      "S",
-      "E",
-      "W",
-      "N"
-    ],
-    [
-      "S",
-      "T",
-      "E",
-      "P",
-      null,
-      "I",
-      "D",
-      "E",
-      "A"
-    ],
-    [
-      "C",
-      "A",
       "L",
-      "L",
-      "S",
-      "D",
-      "I",
-      "B",
-      "S"
-    ],
-    [
-      null,
-      "G",
-      "L",
-      "E",
-      "E",
-      null,
-      "T",
-      "S",
-      "A"
-    ],
-    [
-      null,
-      null,
-      "C",
-      "A",
-      "N",
-      "D",
       "O",
+      "W",
       null,
-      null
+      null,
+      null,
+      "F",
+      "O",
+      "L"
     ],
     [
-      "E",
+      "I",
+      "B",
+      "I",
+      "S",
+      null,
       "M",
-      "U",
+      "I",
+      "M",
+      "E"
+    ],
+    [
+      "N",
+      "I",
+      "T",
+      "E",
+      null,
+      "I",
+      "N",
+      "F",
+      "I"
+    ],
+    [
       null,
       "S",
-      "U",
-      "R",
-      "F",
+      "H",
+      "A",
+      "D",
+      "I",
+      "N",
+      "G",
       null
     ],
     [
-      "C",
-      "A",
-      "R",
-      "P",
-      "E",
-      "D",
-      "I",
-      "E",
-      "M"
-    ],
-    [
+      null,
+      null,
+      null,
       "H",
       "I",
-      "V",
-      "E",
+      "S",
       null,
-      "E",
-      "A",
-      "T",
-      "S"
+      null,
+      null
     ],
     [
+      null,
+      "A",
+      "D",
       "O",
-      "M",
-      "E",
-      "N",
+      "S",
       null,
+      "B",
+      "R",
+      "A"
+    ],
+    [
       null,
+      "C",
+      "I",
+      "R",
+      "C",
+      "U",
       "L",
       "A",
+      "R"
+    ],
+    [
+      "R",
+      "E",
+      "A",
+      "S",
+      "O",
+      "N",
+      "I",
+      "N",
       "G"
+    ],
+    [
+      "B",
+      "O",
+      "R",
+      "E",
+      null,
+      "I",
+      "M",
+      "T",
+      "O"
+    ],
+    [
+      "I",
+      "F",
+      "Y",
+      null,
+      null,
+      "S",
+      "P",
+      "O",
+      "T"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Kind of computer port",
-        "answer": "USB",
+        "clue": "[See next clue]",
+        "answer": "LOW",
         "row": 0,
         "col": 0
       },
       {
         "num": 4,
-        "clue": "Embroidered, e.g.",
-        "answer": "SEWN",
+        "clue": "Follow around",
+        "answer": "FOL",
         "row": 0,
-        "col": 5
+        "col": 6
       },
       {
-        "num": 8,
-        "clue": "\"1) Mix flour, sugar, salt and baking powder,\" e.g.",
-        "answer": "STEP",
+        "num": 7,
+        "clue": "Wading bird hidden in \"hibiscus\"",
+        "answer": "IBIS",
         "row": 1,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "Product of a lightbulb moment",
-        "answer": "IDEA",
+        "num": 9,
+        "clue": "Silent performer who might pretend to be trapped in a box",
+        "answer": "MIME",
         "row": 1,
         "col": 5
       },
       {
-        "num": 11,
-        "clue": "Claims in advance, with \"on\"",
-        "answer": "CALLSDIBS",
+        "num": 10,
+        "clue": "[See next clue]",
+        "answer": "NITE",
         "row": 2,
         "col": 0
       },
       {
-        "num": 13,
-        "clue": "TV series about a high school choir club",
-        "answer": "GLEE",
+        "num": 11,
+        "clue": "Infinite loop",
+        "answer": "INFI",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "num": 12,
+        "clue": "Filling in, as a bubble on a multiple-choice test",
+        "answer": "SHADING",
         "row": 3,
         "col": 1
       },
       {
         "num": 14,
-        "clue": "Bag-checking org.",
-        "answer": "TSA",
-        "row": 3,
-        "col": 6
+        "clue": "___ and hers towels",
+        "answer": "HIS",
+        "row": 4,
+        "col": 3
       },
       {
         "num": 15,
-        "clue": "\"Happy to help\"",
-        "answer": "CANDO",
-        "row": 4,
-        "col": 2
+        "clue": "Big commotions",
+        "answer": "ADOS",
+        "row": 5,
+        "col": 1
       },
       {
         "num": 17,
-        "clue": "Big bird that lays big green eggs",
-        "answer": "EMU",
+        "clue": "Undergarment that can get all twisted up in the washing machine",
+        "answer": "BRA",
         "row": 5,
+        "col": 6
+      },
+      {
+        "num": 20,
+        "clue": "With 22-Across, certain logical flaw ... or what'll help you figure out how to enter several Across answers?",
+        "answer": "CIRCULAR",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "num": 22,
+        "clue": "See 20-Across",
+        "answer": "REASONING",
+        "row": 7,
         "col": 0
       },
       {
-        "num": 19,
-        "clue": "Do the wave?",
-        "answer": "SURF",
-        "row": 5,
-        "col": 4
-      },
-      {
-        "num": 21,
-        "clue": "Latin motto that encourages living in the moment",
-        "answer": "CARPEDIEM",
-        "row": 6,
+        "num": 23,
+        "clue": "Snoozefest",
+        "answer": "BORE",
+        "row": 8,
         "col": 0
       },
       {
         "num": 24,
-        "clue": "Queen's home",
-        "answer": "HIVE",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Uber ___ (DoorDash rival)",
-        "answer": "EATS",
-        "row": 7,
+        "clue": "\"Are you saying that ___ blame?\"",
+        "answer": "IMTO",
+        "row": 8,
         "col": 5
       },
       {
-        "num": 26,
-        "clue": "Troubling sign",
-        "answer": "OMEN",
-        "row": 8,
+        "num": 25,
+        "clue": "[See next clue]",
+        "answer": "IFY",
+        "row": 9,
         "col": 0
       },
       {
-        "num": 27,
-        "clue": "Gamer's complaint",
-        "answer": "LAG",
-        "row": 8,
-        "col": 6
+        "num": 26,
+        "clue": "Spotify wrapped",
+        "answer": "SPOT",
+        "row": 9,
+        "col": 5
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Los Angeles sch. whose football rallying cry is \"Fight On\"",
-        "answer": "USC",
+        "clue": "___-Manuel Miranda",
+        "answer": "LIN",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "\"The White ___,\" classic children's book with an antlered animal on the cover",
-        "answer": "STAG",
+        "clue": "Sashes for Japanese robes",
+        "answer": "OBIS",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "\"Normal\" shape",
-        "answer": "BELLCURVE",
+        "clue": "Accompanying",
+        "answer": "WITH",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Sloth in \"Ice Age\"",
-        "answer": "SID",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 5,
-        "clue": "Opinionated piece",
-        "answer": "EDITORIAL",
+        "clue": "Helsinki native",
+        "answer": "FINN",
         "row": 0,
         "col": 6
       },
       {
-        "num": 6,
-        "clue": "Spider's creations",
-        "answer": "WEBS",
+        "num": 5,
+        "clue": "\"Holy @#$%!,\" in a text",
+        "answer": "OMFG",
         "row": 0,
         "col": 7
       },
       {
-        "num": 7,
-        "clue": "Org. that operates the Hubble telescope",
-        "answer": "NASA",
+        "num": 6,
+        "clue": "Hawaiian garland",
+        "answer": "LEI",
         "row": 0,
         "col": 8
       },
       {
-        "num": 9,
-        "clue": "Earnest request",
-        "answer": "PLEA",
+        "num": 8,
+        "clue": "Aquatic creature with an equine-shaped head",
+        "answer": "SEAHORSE",
         "row": 1,
         "col": 3
       },
       {
-        "num": 12,
-        "clue": "Catch a vibe of",
-        "answer": "SENSE",
-        "row": 2,
-        "col": 4
-      },
-      {
-        "num": 16,
-        "clue": "Protagonist in \"The Big Lebowski,\" with \"the\"",
-        "answer": "DUDE",
-        "row": 4,
+        "num": 9,
+        "clue": "Nintendo console avatars",
+        "answer": "MIIS",
+        "row": 1,
         "col": 5
       },
       {
-        "num": 17,
-        "clue": "\"Is there an ___ (___, ___, ___) in here?\"",
-        "answer": "ECHO",
-        "row": 5,
-        "col": 0
+        "num": 13,
+        "clue": "Genre for the Bee Gees",
+        "answer": "DISCO",
+        "row": 3,
+        "col": 4
       },
       {
-        "num": 18,
-        "clue": "Severely injure",
-        "answer": "MAIM",
+        "num": 15,
+        "clue": "___ spades (powerful card)",
+        "answer": "ACEOF",
         "row": 5,
         "col": 1
       },
       {
-        "num": 20,
-        "clue": "Greek salad topping",
-        "answer": "FETA",
+        "num": 16,
+        "clue": "\"Dear ...\" book",
+        "answer": "DIARY",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 17,
+        "clue": "Goodyear flier",
+        "answer": "BLIMP",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 18,
+        "clue": "Made a dash for",
+        "answer": "RANTO",
         "row": 5,
         "col": 7
       },
       {
-        "num": 22,
-        "clue": "Journaling tool",
-        "answer": "PEN",
-        "row": 6,
-        "col": 3
+        "num": 19,
+        "clue": "Specialized vocabulary",
+        "answer": "ARGOT",
+        "row": 5,
+        "col": 8
       },
       {
-        "num": 23,
-        "clue": "N.Y.C. arena",
-        "answer": "MSG",
+        "num": 21,
+        "clue": "Sports team outfits, informally",
+        "answer": "UNIS",
         "row": 6,
-        "col": 8
+        "col": 5
+      },
+      {
+        "num": 22,
+        "clue": "Baseball slugger's stat",
+        "answer": "RBI",
+        "row": 7,
+        "col": 0
       }
     ]
   }

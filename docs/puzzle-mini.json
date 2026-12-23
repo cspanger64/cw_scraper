@@ -6,111 +6,111 @@
   "grid": [
     [
       null,
-      "A",
+      "O",
+      "U",
       "T",
-      "M",
       null
     ],
     [
       "A",
-      "T",
-      "E",
+      "N",
+      "V",
       "I",
-      "N"
+      "L"
     ],
     [
-      "P",
+      "D",
+      "I",
+      "R",
+      "T",
+      "Y"
+    ],
+    [
+      "S",
+      "C",
+      "A",
+      "L",
+      "E"
+    ],
+    [
+      null,
       "E",
-      "S",
-      "T",
-      "O"
-    ],
-    [
-      "P",
-      "A",
-      "S",
-      "T",
-      "A"
-    ],
-    [
-      "S",
-      "M",
-      "A",
-      "S",
-      "H"
+      "Y",
+      "E",
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "$$$ dispenser",
-        "answer": "ATM",
+        "clue": "Down and ___",
+        "answer": "OUT",
         "row": 0,
         "col": 1
       },
       {
         "num": 4,
-        "clue": "Didn't go out for dinner",
-        "answer": "ATEIN",
+        "clue": "Block in blacksmithing",
+        "answer": "ANVIL",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "With 7-Across, green noodle dish with an alliterative name",
-        "answer": "PESTO",
+        "clue": "Down and ___",
+        "answer": "DIRTY",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "See 6-Across",
-        "answer": "PASTA",
+        "clue": "Way to weigh",
+        "answer": "SCALE",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "\"___ that like button!\" (YouTuber's phrase)",
-        "answer": "SMASH",
+        "clue": "Distinctive feature of a cyclops",
+        "answer": "EYE",
         "row": 4,
-        "col": 0
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "First-string players",
-        "answer": "ATEAM",
+        "clue": "How hockey games are played and shrimp cocktail is served",
+        "answer": "ONICE",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Actress Thompson of \"Creed\"",
-        "answer": "TESSA",
+        "clue": "Tanning bed emission",
+        "answer": "UVRAY",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Baseball gloves",
-        "answer": "MITTS",
+        "clue": "Tournament winner's achievement",
+        "answer": "TITLE",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Discord, DoorDash, Duolingo, etc.",
-        "answer": "APPS",
+        "clue": "Sponsored interruptions",
+        "answer": "ADS",
         "row": 1,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "Famous ark-itect?",
-        "answer": "NOAH",
+        "clue": "Harsh cleaning solution",
+        "answer": "LYE",
         "row": 1,
         "col": 4
       }
