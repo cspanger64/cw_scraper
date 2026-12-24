@@ -1,347 +1,322 @@
 {
   "size": [
-    10,
+    9,
     9
   ],
   "grid": [
     [
-      "L",
-      "O",
-      "W",
+      "A",
+      "S",
+      "P",
+      "S",
       null,
       null,
-      null,
-      "F",
-      "O",
-      "L"
+      "H",
+      "I",
+      "C"
     ],
     [
       "I",
-      "B",
-      "I",
-      "S",
+      "C",
+      "E",
+      "E",
       null,
-      "M",
-      "I",
-      "M",
+      "L",
+      "A",
+      "N",
       "E"
     ],
     [
-      "N",
-      "I",
-      "T",
-      "E",
-      null,
-      "I",
-      "N",
-      "F",
-      "I"
-    ],
-    [
-      null,
-      "S",
-      "H",
-      "A",
-      "D",
-      "I",
-      "N",
-      "G",
-      null
-    ],
-    [
-      null,
-      null,
-      null,
-      "H",
-      "I",
-      "S",
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      "A",
-      "D",
-      "O",
-      "S",
-      null,
-      "B",
-      "R",
-      "A"
-    ],
-    [
-      null,
-      "C",
-      "I",
-      "R",
-      "C",
-      "U",
       "L",
       "A",
-      "R"
-    ],
-    [
-      "R",
-      "E",
-      "A",
-      "S",
+      "T",
+      "C",
+      "H",
       "O",
       "N",
-      "I",
-      "N",
-      "G"
-    ],
-    [
-      "B",
-      "O",
-      "R",
-      "E",
-      null,
-      "I",
-      "M",
       "T",
       "O"
     ],
     [
-      "I",
-      "F",
-      "Y",
-      null,
-      null,
       "S",
-      "P",
+      "R",
+      "S",
+      null,
       "O",
-      "T"
+      "B",
+      "O",
+      "E",
+      "S"
+    ],
+    [
+      null,
+      "F",
+      "I",
+      "S",
+      "H",
+      "O",
+      "I",
+      "L",
+      null
+    ],
+    [
+      null,
+      null,
+      "T",
+      "A",
+      "O",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "D",
+      "U",
+      "T",
+      "C",
+      "H",
+      "O",
+      "V",
+      "E",
+      "N"
+    ],
+    [
+      "U",
+      "S",
+      "E",
+      null,
+      "O",
+      "L",
+      "I",
+      "V",
+      "E"
+    ],
+    [
+      "B",
+      "A",
+      "R",
+      null,
+      null,
+      "D",
+      "E",
+      "E",
+      "D"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "[See next clue]",
-        "answer": "LOW",
+        "clue": "Egyptian cobras",
+        "answer": "ASPS",
         "row": 0,
         "col": 0
       },
       {
-        "num": 4,
-        "clue": "Follow around",
-        "answer": "FOL",
+        "num": 5,
+        "clue": "Sweet drink whose name suggests its vitamin content",
+        "answer": "HIC",
         "row": 0,
         "col": 6
       },
       {
-        "num": 7,
-        "clue": "Wading bird hidden in \"hibiscus\"",
-        "answer": "IBIS",
+        "num": 8,
+        "clue": "Sweet drink often enjoyed in the summer",
+        "answer": "ICEE",
         "row": 1,
         "col": 0
       },
       {
         "num": 9,
-        "clue": "Silent performer who might pretend to be trapped in a box",
-        "answer": "MIME",
+        "clue": "Lovers' ___",
+        "answer": "LANE",
         "row": 1,
         "col": 5
       },
       {
         "num": 10,
-        "clue": "[See next clue]",
-        "answer": "NITE",
+        "clue": "Eagerly embrace, as an idea",
+        "answer": "LATCHONTO",
         "row": 2,
         "col": 0
       },
       {
-        "num": 11,
-        "clue": "Infinite loop",
-        "answer": "INFI",
-        "row": 2,
-        "col": 5
+        "num": 12,
+        "clue": "Many H.S. yearbook committee members",
+        "answer": "SRS",
+        "row": 3,
+        "col": 0
       },
       {
-        "num": 12,
-        "clue": "Filling in, as a bubble on a multiple-choice test",
-        "answer": "SHADING",
+        "num": 13,
+        "clue": "Double-reed instruments",
+        "answer": "OBOES",
         "row": 3,
-        "col": 1
+        "col": 4
       },
       {
         "num": 14,
-        "clue": "___ and hers towels",
-        "answer": "HIS",
+        "clue": "Liquid that's a good source of omega-3 fatty acids",
+        "answer": "FISHOIL",
         "row": 4,
-        "col": 3
+        "col": 1
       },
       {
-        "num": 15,
-        "clue": "Big commotions",
-        "answer": "ADOS",
+        "num": 16,
+        "clue": "\"___ Te Ching\" (classic religious text)",
+        "answer": "TAO",
         "row": 5,
-        "col": 1
+        "col": 2
       },
       {
         "num": 17,
-        "clue": "Undergarment that can get all twisted up in the washing machine",
-        "answer": "BRA",
-        "row": 5,
-        "col": 6
-      },
-      {
-        "num": 20,
-        "clue": "With 22-Across, certain logical flaw ... or what'll help you figure out how to enter several Across answers?",
-        "answer": "CIRCULAR",
+        "clue": "Sturdy cast-iron pot",
+        "answer": "DUTCHOVEN",
         "row": 6,
-        "col": 1
-      },
-      {
-        "num": 22,
-        "clue": "See 20-Across",
-        "answer": "REASONING",
-        "row": 7,
         "col": 0
       },
       {
         "num": 23,
-        "clue": "Snoozefest",
-        "answer": "BORE",
-        "row": 8,
+        "clue": "Wield",
+        "answer": "USE",
+        "row": 7,
         "col": 0
       },
       {
         "num": 24,
-        "clue": "\"Are you saying that ___ blame?\"",
-        "answer": "IMTO",
-        "row": 8,
-        "col": 5
+        "clue": "Martini garnish",
+        "answer": "OLIVE",
+        "row": 7,
+        "col": 4
       },
       {
         "num": 25,
-        "clue": "[See next clue]",
-        "answer": "IFY",
-        "row": 9,
+        "clue": "Spot to get a Singapore sling or Moscow mule",
+        "answer": "BAR",
+        "row": 8,
         "col": 0
       },
       {
         "num": 26,
-        "clue": "Spotify wrapped",
-        "answer": "SPOT",
-        "row": 9,
+        "clue": "Proof of ownership, in Monopoly",
+        "answer": "DEED",
+        "row": 8,
         "col": 5
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "___-Manuel Miranda",
-        "answer": "LIN",
+        "clue": "Feels under the weather",
+        "answer": "AILS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Sashes for Japanese robes",
-        "answer": "OBIS",
+        "clue": "Red-and-gold accessory in a Harry Potter Halloween costume",
+        "answer": "SCARF",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Accompanying",
-        "answer": "WITH",
+        "clue": "One watching a watchdog, say",
+        "answer": "PETSITTER",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Helsinki native",
-        "answer": "FINN",
+        "clue": "\"Hold on a ___\" (\"One moment\")",
+        "answer": "SEC",
+        "row": 0,
+        "col": 3
+      },
+      {
+        "num": 5,
+        "clue": "Capital of Vietnam",
+        "answer": "HANOI",
         "row": 0,
         "col": 6
       },
       {
-        "num": 5,
-        "clue": "\"Holy @#$%!,\" in a text",
-        "answer": "OMFG",
+        "num": 6,
+        "clue": "Tech giant with the onetime tagline \"Look Inside\"",
+        "answer": "INTEL",
         "row": 0,
         "col": 7
       },
       {
-        "num": 6,
-        "clue": "Hawaiian garland",
-        "answer": "LEI",
+        "num": 7,
+        "clue": "Execs that may lead all-hands meetings",
+        "answer": "CEOS",
         "row": 0,
         "col": 8
       },
       {
-        "num": 8,
-        "clue": "Aquatic creature with an equine-shaped head",
-        "answer": "SEAHORSE",
-        "row": 1,
-        "col": 3
-      },
-      {
         "num": 9,
-        "clue": "Nintendo console avatars",
-        "answer": "MIIS",
+        "clue": "Spanish for \"wolf\"",
+        "answer": "LOBO",
         "row": 1,
         "col": 5
       },
       {
-        "num": 13,
-        "clue": "Genre for the Bee Gees",
-        "answer": "DISCO",
-        "row": 3,
+        "num": 11,
+        "clue": "Exclamation heard around Christmas ... and seen in this puzzle's shaded squares",
+        "answer": "HOHOHO",
+        "row": 2,
         "col": 4
       },
       {
         "num": 15,
-        "clue": "___ spades (powerful card)",
-        "answer": "ACEOF",
-        "row": 5,
-        "col": 1
-      },
-      {
-        "num": 16,
-        "clue": "\"Dear ...\" book",
-        "answer": "DIARY",
-        "row": 5,
-        "col": 2
+        "clue": "Cul-de-___",
+        "answer": "SAC",
+        "row": 4,
+        "col": 3
       },
       {
         "num": 17,
-        "clue": "Goodyear flier",
-        "answer": "BLIMP",
-        "row": 5,
-        "col": 6
+        "clue": "Nickname",
+        "answer": "DUB",
+        "row": 6,
+        "col": 0
       },
       {
         "num": 18,
-        "clue": "Made a dash for",
-        "answer": "RANTO",
-        "row": 5,
-        "col": 7
+        "clue": "Country with the most Summer Olympics medals: Abbr.",
+        "answer": "USA",
+        "row": 6,
+        "col": 1
       },
       {
         "num": 19,
-        "clue": "Specialized vocabulary",
-        "answer": "ARGOT",
-        "row": 5,
-        "col": 8
-      },
-      {
-        "num": 21,
-        "clue": "Sports team outfits, informally",
-        "answer": "UNIS",
+        "clue": "Antiquated",
+        "answer": "OLD",
         "row": 6,
         "col": 5
       },
       {
+        "num": 20,
+        "clue": "Try (for)",
+        "answer": "VIE",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "num": 21,
+        "clue": "Christmas ___",
+        "answer": "EVE",
+        "row": 6,
+        "col": 7
+      },
+      {
         "num": 22,
-        "clue": "Baseball slugger's stat",
-        "answer": "RBI",
-        "row": 7,
-        "col": 0
+        "clue": "___ Leeds, reporter in the Marvel Universe",
+        "answer": "NED",
+        "row": 6,
+        "col": 8
       }
     ]
   }

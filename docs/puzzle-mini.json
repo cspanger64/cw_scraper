@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
+      "P",
+      "S",
+      "S",
+      "T"
+    ],
+    [
+      "J",
+      "E",
+      "L",
+      "L",
+      "Y"
+    ],
+    [
       "O",
+      "N",
+      "E",
       "U",
-      "T",
-      null
+      "P"
     ],
     [
       "A",
       "N",
-      "V",
-      "I",
-      "L"
-    ],
-    [
       "D",
-      "I",
-      "R",
-      "T",
-      "Y"
+      "G",
+      "O"
     ],
     [
+      "N",
+      "E",
       "S",
-      "C",
-      "A",
-      "L",
-      "E"
-    ],
-    [
-      null,
-      "E",
-      "Y",
-      "E",
+      "S",
       null
     ]
   ],
@@ -44,75 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "Down and ___",
-        "answer": "OUT",
+        "clue": "[I have a secret!]",
+        "answer": "PSST",
         "row": 0,
         "col": 1
       },
       {
-        "num": 4,
-        "clue": "Block in blacksmithing",
-        "answer": "ANVIL",
+        "num": 5,
+        "clue": "The Oxford English Dictionary added the \"envious\" meaning of this word in 2026",
+        "answer": "JELLY",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Down and ___",
-        "answer": "DIRTY",
+        "clue": "Do a little better than",
+        "answer": "ONEUP",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Way to weigh",
-        "answer": "SCALE",
+        "clue": "\"Ready, set ... begin!\"",
+        "answer": "ANDGO",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Distinctive feature of a cyclops",
-        "answer": "EYE",
+        "clue": "Loch ___ monster",
+        "answer": "NESS",
         "row": 4,
-        "col": 1
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "How hockey games are played and shrimp cocktail is served",
-        "answer": "ONICE",
+        "clue": "Cylinder-shaped pasta",
+        "answer": "PENNE",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Tanning bed emission",
-        "answer": "UVRAY",
+        "clue": "Classic winter toys",
+        "answer": "SLEDS",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Tournament winner's achievement",
-        "answer": "TITLE",
+        "clue": "Slimy garden pests",
+        "answer": "SLUGS",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Sponsored interruptions",
-        "answer": "ADS",
-        "row": 1,
-        "col": 0
+        "clue": "\"See you son,\" say, for \"See you soon\"",
+        "answer": "TYPO",
+        "row": 0,
+        "col": 4
       },
       {
         "num": 5,
-        "clue": "Harsh cleaning solution",
-        "answer": "LYE",
+        "clue": "___ Jett, rock icon who co-founded Blackheart Records",
+        "answer": "JOAN",
         "row": 1,
-        "col": 4
+        "col": 0
       }
     ]
   }
