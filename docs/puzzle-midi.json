@@ -1,322 +1,409 @@
 {
   "size": [
-    9,
-    9
+    10,
+    11
   ],
   "grid": [
     [
       "A",
-      "S",
+      "L",
       "P",
-      "S",
+      "A",
+      "C",
+      "A",
       null,
-      null,
-      "H",
-      "I",
-      "C"
+      "W",
+      "O",
+      "E",
+      null
     ],
     [
-      "I",
       "C",
-      "E",
-      "E",
-      null,
-      "L",
       "A",
+      "E",
+      "S",
+      "A",
+      "R",
+      null,
+      "A",
+      "V",
+      "E",
+      "R"
+    ],
+    [
+      "T",
+      "Y",
+      "P",
+      "I",
       "N",
+      "G",
+      null,
+      "W",
+      "E",
+      "R",
       "E"
     ],
     [
-      "L",
+      null,
+      null,
+      "P",
       "A",
-      "T",
-      "C",
-      "H",
-      "O",
-      "N",
-      "T",
-      "O"
-    ],
-    [
-      "S",
-      "R",
-      "S",
-      null,
-      "O",
-      "B",
-      "O",
-      "E",
-      "S"
-    ],
-    [
-      null,
-      "F",
-      "I",
-      "S",
-      "H",
-      "O",
-      "I",
-      "L",
-      null
-    ],
-    [
-      null,
-      null,
-      "T",
-      "A",
-      "O",
-      null,
-      null,
-      null,
-      null
-    ],
-    [
       "D",
-      "U",
-      "T",
-      "C",
-      "H",
-      "O",
-      "V",
-      "E",
+      null,
+      "R",
+      "A",
+      "R",
+      "I",
       "N"
     ],
     [
-      "U",
-      "S",
+      "M",
+      "A",
       "E",
       null,
+      "Y",
+      "E",
+      "A",
+      null,
+      "W",
+      "E",
+      "T"
+    ],
+    [
+      "A",
+      "I",
+      "R",
+      null,
+      "C",
+      "O",
+      "N",
+      "O",
+      "R",
+      null,
+      null
+    ],
+    [
+      "D",
+      "O",
+      "M",
+      "E",
+      "A",
+      "S",
       "O",
       "L",
       "I",
-      "V",
-      "E"
+      "D",
+      null
     ],
     [
-      "B",
       "A",
+      "L",
+      "I",
+      "G",
+      "N",
+      null,
+      "U",
+      "L",
+      "T",
       "R",
+      "A"
+    ],
+    [
+      "T",
+      "I",
+      "N",
+      "G",
+      "E",
+      null,
+      "T",
+      "I",
+      "E",
+      "I",
+      "N"
+    ],
+    [
+      null,
+      "S",
+      "T",
+      "Y",
       null,
       null,
-      "D",
+      null,
       "E",
-      "E",
-      "D"
+      "S",
+      "P",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Egyptian cobras",
-        "answer": "ASPS",
+        "clue": "Llama relative",
+        "answer": "ALPACA",
         "row": 0,
         "col": 0
       },
       {
-        "num": 5,
-        "clue": "Sweet drink whose name suggests its vitamin content",
-        "answer": "HIC",
+        "num": 7,
+        "clue": "state?",
+        "answer": "WOE",
         "row": 0,
-        "col": 6
-      },
-      {
-        "num": 8,
-        "clue": "Sweet drink often enjoyed in the summer",
-        "answer": "ICEE",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 9,
-        "clue": "Lovers' ___",
-        "answer": "LANE",
-        "row": 1,
-        "col": 5
+        "col": 7
       },
       {
         "num": 10,
-        "clue": "Eagerly embrace, as an idea",
-        "answer": "LATCHONTO",
+        "clue": "Roman leader with a cipher named after him",
+        "answer": "CAESAR",
+        "row": 1,
+        "col": 0
+      },
+      {
+        "num": 11,
+        "clue": "Declare as fact",
+        "answer": "AVER",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "num": 13,
+        "clue": "What “…” indicates in iMessage",
+        "answer": "TYPING",
         "row": 2,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Many H.S. yearbook committee members",
-        "answer": "SRS",
-        "row": 3,
-        "col": 0
-      },
-      {
-        "num": 13,
-        "clue": "Double-reed instruments",
-        "answer": "OBOES",
-        "row": 3,
-        "col": 4
-      },
-      {
         "num": 14,
-        "clue": "Liquid that's a good source of omega-3 fatty acids",
-        "answer": "FISHOIL",
-        "row": 4,
-        "col": 1
+        "clue": "“Their Eyes ___ Watching God”",
+        "answer": "WERE",
+        "row": 2,
+        "col": 7
       },
       {
-        "num": 16,
-        "clue": "\"___ Te Ching\" (classic religious text)",
-        "answer": "TAO",
-        "row": 5,
+        "num": 15,
+        "clue": "Bottom of a paw",
+        "answer": "PAD",
+        "row": 3,
         "col": 2
       },
       {
+        "num": 16,
+        "clue": "___ to go",
+        "answer": "RARIN",
+        "row": 3,
+        "col": 6
+      },
+      {
         "num": 17,
-        "clue": "Sturdy cast-iron pot",
-        "answer": "DUTCHOVEN",
-        "row": 6,
+        "clue": "Astronaut Jemison",
+        "answer": "MAE",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 19,
+        "clue": "Affirmative vote in Congress",
+        "answer": "YEA",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "num": 21,
+        "clue": "Adjective that may or may not describe water, depending on whom you ask",
+        "answer": "WET",
+        "row": 4,
+        "col": 8
+      },
+      {
+        "num": 22,
+        "clue": "What a snowboarder “catches”",
+        "answer": "AIR",
+        "row": 5,
         "col": 0
       },
       {
         "num": 23,
-        "clue": "Wield",
-        "answer": "USE",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 24,
-        "clue": "Martini garnish",
-        "answer": "OLIVE",
-        "row": 7,
+        "clue": "M.M.A. fighter McGregor",
+        "answer": "CONOR",
+        "row": 5,
         "col": 4
       },
       {
         "num": 25,
-        "clue": "Spot to get a Singapore sling or Moscow mule",
-        "answer": "BAR",
+        "clue": "“Help ya boy out”",
+        "answer": "DOMEASOLID",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 28,
+        "clue": "Straighten, as teeth",
+        "answer": "ALIGN",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 29,
+        "clue": "Extremely",
+        "answer": "ULTRA",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "num": 31,
+        "clue": "Color slightly",
+        "answer": "TINGE",
         "row": 8,
         "col": 0
       },
       {
-        "num": 26,
-        "clue": "Proof of ownership, in Monopoly",
-        "answer": "DEED",
+        "num": 32,
+        "clue": "Connection",
+        "answer": "TIEIN",
         "row": 8,
-        "col": 5
+        "col": 6
+      },
+      {
+        "num": 33,
+        "clue": "Hog’s home",
+        "answer": "STY",
+        "row": 9,
+        "col": 1
+      },
+      {
+        "num": 34,
+        "clue": "Award for Best Record-Breaking Performance or Best Comeback Athlete",
+        "answer": "ESPY",
+        "row": 9,
+        "col": 7
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Feels under the weather",
-        "answer": "AILS",
+        "clue": "Magician’s performance, e.g.",
+        "answer": "ACT",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Red-and-gold accessory in a Harry Potter Halloween costume",
-        "answer": "SCARF",
+        "clue": "Nonprofessional",
+        "answer": "LAY",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "One watching a watchdog, say",
-        "answer": "PETSITTER",
+        "clue": "Classic flavor of a 5-Down",
+        "answer": "PEPPERMINT",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "\"Hold on a ___\" (\"One moment\")",
-        "answer": "SEC",
+        "clue": "Home to Jakarta, Japan and Jeju Island",
+        "answer": "ASIA",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Capital of Vietnam",
-        "answer": "HANOI",
+        "clue": "Treat visually depicted in this puzzle",
+        "answer": "CANDYCANE",
         "row": 0,
-        "col": 6
+        "col": 4
       },
       {
         "num": 6,
-        "clue": "Tech giant with the onetime tagline \"Look Inside\"",
-        "answer": "INTEL",
+        "clue": "World Cup finalist in 2014, 2022 and 2026: Abbr.",
+        "answer": "ARG",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 7,
+        "clue": "H2O, in toddler-speak",
+        "answer": "WAWA",
         "row": 0,
         "col": 7
       },
       {
-        "num": 7,
-        "clue": "Execs that may lead all-hands meetings",
-        "answer": "CEOS",
+        "num": 8,
+        "clue": "Replaces, as old data",
+        "answer": "OVERWRITES",
         "row": 0,
         "col": 8
       },
       {
         "num": 9,
-        "clue": "Spanish for \"wolf\"",
-        "answer": "LOBO",
+        "clue": "Spooky",
+        "answer": "EERIE",
+        "row": 0,
+        "col": 9
+      },
+      {
+        "num": 12,
+        "clue": "Musical set in N.Y.C.’s Alphabet City",
+        "answer": "RENT",
         "row": 1,
-        "col": 5
+        "col": 10
       },
       {
-        "num": 11,
-        "clue": "Exclamation heard around Christmas ... and seen in this puzzle's shaded squares",
-        "answer": "HOHOHO",
-        "row": 2,
-        "col": 4
-      },
-      {
-        "num": 15,
-        "clue": "Cul-de-___",
-        "answer": "SAC",
-        "row": 4,
-        "col": 3
+        "num": 16,
+        "clue": "Exhausted one’s supply",
+        "answer": "RANOUT",
+        "row": 3,
+        "col": 6
       },
       {
         "num": 17,
-        "clue": "Nickname",
-        "answer": "DUB",
-        "row": 6,
+        "clue": "Angry with",
+        "answer": "MADAT",
+        "row": 4,
         "col": 0
       },
       {
         "num": 18,
-        "clue": "Country with the most Summer Olympics medals: Abbr.",
-        "answer": "USA",
-        "row": 6,
+        "clue": "Garlic mayo dips",
+        "answer": "AIOLIS",
+        "row": 4,
         "col": 1
       },
       {
-        "num": 19,
-        "clue": "Antiquated",
-        "answer": "OLD",
-        "row": 6,
+        "num": 20,
+        "clue": "Lip balm brand that shares its name with a Greek goddess",
+        "answer": "EOS",
+        "row": 4,
         "col": 5
       },
       {
-        "num": 20,
-        "clue": "Try (for)",
-        "answer": "VIE",
-        "row": 6,
-        "col": 6
-      },
-      {
-        "num": 21,
-        "clue": "Christmas ___",
-        "answer": "EVE",
-        "row": 6,
+        "num": 24,
+        "clue": "Classic skateboarding trick",
+        "answer": "OLLIE",
+        "row": 5,
         "col": 7
       },
       {
-        "num": 22,
-        "clue": "___ Leeds, reporter in the Marvel Universe",
-        "answer": "NED",
+        "num": 26,
+        "clue": "Like challah and brioche",
+        "answer": "EGGY",
         "row": 6,
-        "col": 8
+        "col": 3
+      },
+      {
+        "num": 27,
+        "clue": "Intravenous ___",
+        "answer": "DRIP",
+        "row": 6,
+        "col": 9
+      },
+      {
+        "num": 30,
+        "clue": "Easygoing response when offered a choice",
+        "answer": "ANY",
+        "row": 7,
+        "col": 10
       }
     ]
   }

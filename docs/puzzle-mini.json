@@ -5,114 +5,114 @@
   ],
   "grid": [
     [
-      null,
-      "P",
-      "S",
-      "S",
-      "T"
-    ],
-    [
-      "J",
+      "L",
       "E",
-      "L",
-      "L",
-      "Y"
+      "E",
+      null,
+      null
     ],
     [
       "O",
-      "N",
-      "E",
-      "U",
-      "P"
+      "V",
+      "A",
+      "L",
+      "S"
     ],
     [
-      "A",
+      "L",
+      "E",
+      "T",
+      "I",
+      "T"
+    ],
+    [
+      null,
       "N",
-      "D",
-      "G",
+      "E",
+      "M",
       "O"
     ],
     [
+      null,
+      "S",
       "N",
-      "E",
-      "S",
-      "S",
-      null
+      "O",
+      "W"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "[I have a secret!]",
-        "answer": "PSST",
+        "clue": "Olympic gymnast Suni ___",
+        "answer": "LEE",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 5,
-        "clue": "The Oxford English Dictionary added the \"envious\" meaning of this word in 2026",
-        "answer": "JELLY",
+        "num": 4,
+        "clue": "Squashed circles",
+        "answer": "OVALS",
         "row": 1,
         "col": 0
       },
       {
-        "num": 6,
-        "clue": "Do a little better than",
-        "answer": "ONEUP",
+        "num": 7,
+        "clue": "With 9-Across, phrase repeated three times in a classic holiday tune",
+        "answer": "LETIT",
         "row": 2,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "\"Ready, set ... begin!\"",
-        "answer": "ANDGO",
+        "num": 8,
+        "clue": "Pixar clownfish",
+        "answer": "NEMO",
         "row": 3,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "Loch ___ monster",
-        "answer": "NESS",
+        "num": 9,
+        "clue": "See 7-Across",
+        "answer": "SNOW",
         "row": 4,
-        "col": 0
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Cylinder-shaped pasta",
-        "answer": "PENNE",
+        "clue": "Equivalent of this emoji: 🤣",
+        "answer": "LOL",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Odds’ opposites",
+        "answer": "EVENS",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Classic winter toys",
-        "answer": "SLEDS",
+        "num": 3,
+        "clue": "Like the cookies left out on Christmas Eve (but by whom?)",
+        "answer": "EATEN",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Slimy garden pests",
-        "answer": "SLUGS",
-        "row": 0,
+        "num": 5,
+        "clue": "Fancy transport to the red carpet",
+        "answer": "LIMO",
+        "row": 1,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "\"See you son,\" say, for \"See you soon\"",
-        "answer": "TYPO",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 5,
-        "clue": "___ Jett, rock icon who co-founded Blackheart Records",
-        "answer": "JOAN",
+        "num": 6,
+        "clue": "Tuck away",
+        "answer": "STOW",
         "row": 1,
-        "col": 0
+        "col": 4
       }
     ]
   }
