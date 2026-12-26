@@ -1,118 +1,202 @@
 {
   "size": [
-    5,
-    5
+    7,
+    7
   ],
   "grid": [
     [
       "L",
-      "E",
-      "E",
+      "I",
+      "S",
+      "T",
+      null,
       null,
       null
     ],
     [
       "O",
-      "V",
+      "C",
+      "T",
       "A",
-      "L",
+      "D",
+      "S",
+      null
+    ],
+    [
+      "T",
+      "U",
+      "R",
+      "N",
+      "R",
+      "E",
+      "D"
+    ],
+    [
+      null,
+      null,
+      "I",
+      "G",
+      "A",
+      "V",
+      "E"
+    ],
+    [
+      "R",
+      "I",
+      "P",
+      "O",
+      "P",
+      "E",
+      "N"
+    ],
+    [
+      "E",
+      "V",
+      "E",
+      null,
+      "E",
+      "R",
       "S"
     ],
     [
-      "L",
+      "F",
       "E",
-      "T",
-      "I",
-      "T"
-    ],
-    [
-      null,
-      "N",
-      "E",
-      "M",
-      "O"
-    ],
-    [
+      "D",
       null,
       "S",
-      "N",
-      "O",
-      "W"
+      "E",
+      "E"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Olympic gymnast Suni ___",
-        "answer": "LEE",
+        "clue": "“Naughty” or “Nice”",
+        "answer": "LIST",
         "row": 0,
         "col": 0
       },
       {
-        "num": 4,
-        "clue": "Squashed circles",
-        "answer": "OVALS",
+        "num": 5,
+        "clue": "Groups of eight, like Santa’s reindeer",
+        "answer": "OCTADS",
         "row": 1,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "With 9-Across, phrase repeated three times in a classic holiday tune",
-        "answer": "LETIT",
+        "num": 8,
+        "clue": "What Santa’s cheeks do in the wintertime",
+        "answer": "TURNRED",
         "row": 2,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Pixar clownfish",
-        "answer": "NEMO",
+        "num": 10,
+        "clue": "“___ it my best shot!”",
+        "answer": "IGAVE",
         "row": 3,
-        "col": 1
+        "col": 2
       },
       {
-        "num": 9,
-        "clue": "See 7-Across",
-        "answer": "SNOW",
+        "num": 11,
+        "clue": "Unwrap eagerly, as a Christmas present",
+        "answer": "RIPOPEN",
         "row": 4,
-        "col": 1
+        "col": 0
+      },
+      {
+        "num": 13,
+        "clue": "Christmas ___",
+        "answer": "EVE",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 14,
+        "clue": "Sounds of verbal hesitation",
+        "answer": "ERS",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "num": 15,
+        "clue": "U.S. central bank, with “the”",
+        "answer": "FED",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 16,
+        "clue": "“Do you ___ what I ___?” (repeated question in a popular Christmas song)",
+        "answer": "SEE",
+        "row": 6,
+        "col": 4
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Equivalent of this emoji: 🤣",
-        "answer": "LOL",
+        "clue": "Place to park",
+        "answer": "LOT",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Odds’ opposites",
-        "answer": "EVENS",
+        "clue": "Hospital area, for short",
+        "answer": "ICU",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Like the cookies left out on Christmas Eve (but by whom?)",
-        "answer": "EATEN",
+        "clue": "Like candy canes",
+        "answer": "STRIPED",
         "row": 0,
         "col": 2
       },
       {
-        "num": 5,
-        "clue": "Fancy transport to the red carpet",
-        "answer": "LIMO",
-        "row": 1,
+        "num": 4,
+        "clue": "Expressive dance from Argentina",
+        "answer": "TANGO",
+        "row": 0,
         "col": 3
       },
       {
         "num": 6,
-        "clue": "Tuck away",
-        "answer": "STOW",
+        "clue": "Window coverings",
+        "answer": "DRAPES",
         "row": 1,
         "col": 4
+      },
+      {
+        "num": 7,
+        "clue": "Dangerous, as a thunderstorm",
+        "answer": "SEVERE",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "num": 9,
+        "clue": "Opposite of airy, for a cake",
+        "answer": "DENSE",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "num": 11,
+        "clue": "Football official",
+        "answer": "REF",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "num": 12,
+        "clue": "“To All the Boys ___ Loved Before” (2018 rom-com)",
+        "answer": "IVE",
+        "row": 4,
+        "col": 1
       }
     ]
   }
