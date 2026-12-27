@@ -1,409 +1,280 @@
 {
   "size": [
-    10,
-    11
+    9,
+    9
   ],
   "grid": [
     [
-      "A",
-      "L",
-      "P",
-      "A",
-      "C",
-      "A",
       null,
-      "W",
+      null,
+      "T",
+      "H",
       "O",
-      "E",
+      "R",
+      "N",
+      null,
       null
     ],
     [
-      "C",
-      "A",
-      "E",
-      "S",
-      "A",
-      "R",
       null,
-      "A",
-      "V",
+      null,
+      "H",
+      "O",
+      "W",
+      "I",
       "E",
-      "R"
+      null,
+      null
+    ],
+    [
+      "S",
+      "T",
+      "A",
+      "T",
+      "E",
+      "R",
+      "E",
+      "P",
+      "S"
     ],
     [
       "T",
-      "Y",
-      "P",
       "I",
       "N",
-      "G",
+      "S",
       null,
-      "W",
-      "E",
-      "R",
+      "I",
+      "D",
+      "L",
       "E"
     ],
     [
-      null,
-      null,
-      "P",
-      "A",
-      "D",
-      null,
-      "R",
-      "A",
-      "R",
-      "I",
-      "N"
-    ],
-    [
-      "M",
-      "A",
       "E",
+      "L",
+      "K",
       null,
-      "Y",
-      "E",
-      "A",
       null,
-      "W",
-      "E",
-      "T"
-    ],
-    [
-      "A",
-      "I",
-      "R",
       null,
-      "C",
-      "O",
-      "N",
-      "O",
-      "R",
-      null,
-      null
-    ],
-    [
-      "D",
-      "O",
-      "M",
-      "E",
-      "A",
       "S",
-      "O",
-      "L",
-      "I",
-      "D",
-      null
-    ],
-    [
-      "A",
-      "L",
-      "I",
-      "G",
-      "N",
-      null,
-      "U",
-      "L",
-      "T",
-      "R",
+      "E",
       "A"
     ],
     [
-      "T",
-      "I",
-      "N",
-      "G",
+      "W",
       "E",
+      "L",
+      "P",
       null,
-      "T",
-      "I",
-      "E",
-      "I",
-      "N"
+      "D",
+      "R",
+      "A",
+      "T"
     ],
     [
       null,
-      "S",
-      "T",
-      "Y",
-      null,
-      null,
-      null,
+      "D",
+      "E",
+      "A",
+      "R",
+      "I",
       "E",
       "S",
-      "P",
-      "Y"
+      null
+    ],
+    [
+      null,
+      null,
+      "S",
+      "T",
+      "I",
+      "E",
+      "S",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "S",
+      "H",
+      "O",
+      "U",
+      "T",
+      null,
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Llama relative",
-        "answer": "ALPACA",
+        "clue": "Rosebush pricker … and an anagram of NORTH",
+        "answer": "THORN",
         "row": 0,
-        "col": 0
+        "col": 2
+      },
+      {
+        "num": 6,
+        "clue": "Mandel of “America’s Got Talent”",
+        "answer": "HOWIE",
+        "row": 1,
+        "col": 2
       },
       {
         "num": 7,
-        "clue": "state?",
-        "answer": "WOE",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 10,
-        "clue": "Roman leader with a cipher named after him",
-        "answer": "CAESAR",
-        "row": 1,
+        "clue": "Lawmakers working in St. Paul or Santa Fe, informally",
+        "answer": "STATEREPS",
+        "row": 2,
         "col": 0
       },
       {
         "num": 11,
-        "clue": "Declare as fact",
-        "answer": "AVER",
-        "row": 1,
-        "col": 7
+        "clue": "Containers for sardines",
+        "answer": "TINS",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "num": 12,
+        "clue": "Not up to anything",
+        "answer": "IDLE",
+        "row": 3,
+        "col": 5
       },
       {
         "num": 13,
-        "clue": "What “…” indicates in iMessage",
-        "answer": "TYPING",
-        "row": 2,
+        "clue": "Antlered animal in Alberta",
+        "answer": "ELK",
+        "row": 4,
         "col": 0
       },
       {
         "num": 14,
-        "clue": "“Their Eyes ___ Watching God”",
-        "answer": "WERE",
-        "row": 2,
-        "col": 7
+        "clue": "Caspian ___ (world’s largest lake, confusingly)",
+        "answer": "SEA",
+        "row": 4,
+        "col": 6
       },
       {
         "num": 15,
-        "clue": "Bottom of a paw",
-        "answer": "PAD",
-        "row": 3,
-        "col": 2
-      },
-      {
-        "num": 16,
-        "clue": "___ to go",
-        "answer": "RARIN",
-        "row": 3,
-        "col": 6
+        "clue": "“So much for that idea”",
+        "answer": "WELP",
+        "row": 5,
+        "col": 0
       },
       {
         "num": 17,
-        "clue": "Astronaut Jemison",
-        "answer": "MAE",
-        "row": 4,
-        "col": 0
-      },
-      {
-        "num": 19,
-        "clue": "Affirmative vote in Congress",
-        "answer": "YEA",
-        "row": 4,
-        "col": 4
-      },
-      {
-        "num": 21,
-        "clue": "Adjective that may or may not describe water, depending on whom you ask",
-        "answer": "WET",
-        "row": 4,
-        "col": 8
-      },
-      {
-        "num": 22,
-        "clue": "What a snowboarder “catches”",
-        "answer": "AIR",
+        "clue": "“Dagnabbit!”",
+        "answer": "DRAT",
         "row": 5,
-        "col": 0
+        "col": 5
       },
       {
-        "num": 23,
-        "clue": "M.M.A. fighter McGregor",
-        "answer": "CONOR",
-        "row": 5,
-        "col": 4
-      },
-      {
-        "num": 25,
-        "clue": "“Help ya boy out”",
-        "answer": "DOMEASOLID",
+        "num": 18,
+        "clue": "Sweethearts",
+        "answer": "DEARIES",
         "row": 6,
-        "col": 0
-      },
-      {
-        "num": 28,
-        "clue": "Straighten, as teeth",
-        "answer": "ALIGN",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 29,
-        "clue": "Extremely",
-        "answer": "ULTRA",
-        "row": 7,
-        "col": 6
-      },
-      {
-        "num": 31,
-        "clue": "Color slightly",
-        "answer": "TINGE",
-        "row": 8,
-        "col": 0
-      },
-      {
-        "num": 32,
-        "clue": "Connection",
-        "answer": "TIEIN",
-        "row": 8,
-        "col": 6
-      },
-      {
-        "num": 33,
-        "clue": "Hog’s home",
-        "answer": "STY",
-        "row": 9,
         "col": 1
       },
       {
-        "num": 34,
-        "clue": "Award for Best Record-Breaking Performance or Best Comeback Athlete",
-        "answer": "ESPY",
-        "row": 9,
-        "col": 7
+        "num": 20,
+        "clue": "Rooms that are a total mess",
+        "answer": "STIES",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "num": 21,
+        "clue": "Yell … and an anagram of SOUTH",
+        "answer": "SHOUT",
+        "row": 8,
+        "col": 2
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Magician’s performance, e.g.",
-        "answer": "ACT",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Nonprofessional",
-        "answer": "LAY",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 3,
-        "clue": "Classic flavor of a 5-Down",
-        "answer": "PEPPERMINT",
+        "clue": "Way underappreciated",
+        "answer": "THANKLESS",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Home to Jakarta, Japan and Jeju Island",
-        "answer": "ASIA",
+        "num": 2,
+        "clue": "Red ___ (cinnamon candies)",
+        "answer": "HOTS",
         "row": 0,
         "col": 3
       },
       {
-        "num": 5,
-        "clue": "Treat visually depicted in this puzzle",
-        "answer": "CANDYCANE",
+        "num": 3,
+        "clue": "Need to pay",
+        "answer": "OWE",
         "row": 0,
         "col": 4
       },
       {
-        "num": 6,
-        "clue": "World Cup finalist in 2014, 2022 and 2026: Abbr.",
-        "answer": "ARG",
+        "num": 4,
+        "clue": "Reduplicative nickname for Rihanna",
+        "answer": "RIRI",
         "row": 0,
         "col": 5
       },
       {
-        "num": 7,
-        "clue": "H2O, in toddler-speak",
-        "answer": "WAWA",
+        "num": 5,
+        "clue": "Is fatigued",
+        "answer": "NEEDSREST",
         "row": 0,
-        "col": 7
-      },
-      {
-        "num": 8,
-        "clue": "Replaces, as old data",
-        "answer": "OVERWRITES",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 9,
-        "clue": "Spooky",
-        "answer": "EERIE",
-        "row": 0,
-        "col": 9
-      },
-      {
-        "num": 12,
-        "clue": "Musical set in N.Y.C.’s Alphabet City",
-        "answer": "RENT",
-        "row": 1,
-        "col": 10
-      },
-      {
-        "num": 16,
-        "clue": "Exhausted one’s supply",
-        "answer": "RANOUT",
-        "row": 3,
         "col": 6
       },
       {
-        "num": 17,
-        "clue": "Angry with",
-        "answer": "MADAT",
-        "row": 4,
+        "num": 7,
+        "clue": "Worry … and an anagram of WEST",
+        "answer": "STEW",
+        "row": 2,
         "col": 0
       },
       {
-        "num": 18,
-        "clue": "Garlic mayo dips",
-        "answer": "AIOLIS",
-        "row": 4,
+        "num": 8,
+        "clue": "Like some bathroom walls",
+        "answer": "TILED",
+        "row": 2,
         "col": 1
       },
       {
-        "num": 20,
-        "clue": "Lip balm brand that shares its name with a Greek goddess",
-        "answer": "EOS",
-        "row": 4,
-        "col": 5
-      },
-      {
-        "num": 24,
-        "clue": "Classic skateboarding trick",
-        "answer": "OLLIE",
-        "row": 5,
+        "num": 9,
+        "clue": "Solemn requests",
+        "answer": "PLEAS",
+        "row": 2,
         "col": 7
       },
       {
-        "num": 26,
-        "clue": "Like challah and brioche",
-        "answer": "EGGY",
-        "row": 6,
+        "num": 10,
+        "clue": "Plane ticket assignment … and an anagram of EAST",
+        "answer": "SEAT",
+        "row": 2,
+        "col": 8
+      },
+      {
+        "num": 16,
+        "clue": "___ of least resistance",
+        "answer": "PATH",
+        "row": 5,
         "col": 3
       },
       {
-        "num": 27,
-        "clue": "Intravenous ___",
-        "answer": "DRIP",
-        "row": 6,
-        "col": 9
+        "num": 17,
+        "clue": "“Mon ___!” (French “OMG!”)",
+        "answer": "DIEU",
+        "row": 5,
+        "col": 5
       },
       {
-        "num": 30,
-        "clue": "Easygoing response when offered a choice",
-        "answer": "ANY",
-        "row": 7,
-        "col": 10
+        "num": 19,
+        "clue": "City that’s home to the world’s largest urban rainforest, informally",
+        "answer": "RIO",
+        "row": 6,
+        "col": 4
       }
     ]
   }

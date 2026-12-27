@@ -1,202 +1,118 @@
 {
   "size": [
-    7,
-    7
+    5,
+    5
   ],
   "grid": [
     [
-      "L",
-      "I",
-      "S",
-      "T",
       null,
-      null,
-      null
-    ],
-    [
-      "O",
-      "C",
-      "T",
-      "A",
-      "D",
-      "S",
-      null
-    ],
-    [
-      "T",
+      "P",
       "U",
       "R",
-      "N",
-      "R",
-      "E",
-      "D"
+      "R"
     ],
     [
-      null,
-      null,
-      "I",
-      "G",
+      "H",
       "A",
-      "V",
-      "E"
-    ],
-    [
-      "R",
-      "I",
-      "P",
+      "N",
       "O",
-      "P",
-      "E",
-      "N"
+      "I"
     ],
     [
-      "E",
-      "V",
-      "E",
-      null,
-      "E",
+      "I",
+      "S",
+      "L",
+      "A",
+      "M"
+    ],
+    [
+      "S",
+      "T",
+      "I",
       "R",
       "S"
     ],
     [
-      "F",
-      "E",
-      "D",
-      null,
       "S",
       "E",
-      "E"
+      "T",
+      null,
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "“Naughty” or “Nice”",
-        "answer": "LIST",
+        "clue": "Sound from a happy cat",
+        "answer": "PURR",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
         "num": 5,
-        "clue": "Groups of eight, like Santa’s reindeer",
-        "answer": "OCTADS",
+        "clue": "Capital of Vietnam",
+        "answer": "HANOI",
         "row": 1,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "What Santa’s cheeks do in the wintertime",
-        "answer": "TURNRED",
+        "num": 6,
+        "clue": "Quran-based faith",
+        "answer": "ISLAM",
         "row": 2,
         "col": 0
       },
       {
-        "num": 10,
-        "clue": "“___ it my best shot!”",
-        "answer": "IGAVE",
+        "num": 7,
+        "clue": "Does a saucier’s stovetop task",
+        "answer": "STIRS",
         "row": 3,
-        "col": 2
+        "col": 0
       },
       {
-        "num": 11,
-        "clue": "Unwrap eagerly, as a Christmas present",
-        "answer": "RIPOPEN",
+        "num": 8,
+        "clue": "Collector’s full collection",
+        "answer": "SET",
         "row": 4,
         "col": 0
-      },
-      {
-        "num": 13,
-        "clue": "Christmas ___",
-        "answer": "EVE",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 14,
-        "clue": "Sounds of verbal hesitation",
-        "answer": "ERS",
-        "row": 5,
-        "col": 4
-      },
-      {
-        "num": 15,
-        "clue": "U.S. central bank, with “the”",
-        "answer": "FED",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 16,
-        "clue": "“Do you ___ what I ___?” (repeated question in a popular Christmas song)",
-        "answer": "SEE",
-        "row": 6,
-        "col": 4
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Place to park",
-        "answer": "LOT",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "Hospital area, for short",
-        "answer": "ICU",
+        "clue": "Substance squeezed from a tube",
+        "answer": "PASTE",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "Like candy canes",
-        "answer": "STRIPED",
+        "num": 2,
+        "clue": "Dark, as a rural road at night",
+        "answer": "UNLIT",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Expressive dance from Argentina",
-        "answer": "TANGO",
+        "num": 3,
+        "clue": "Sound from a big cat",
+        "answer": "ROAR",
         "row": 0,
         "col": 3
       },
       {
-        "num": 6,
-        "clue": "Window coverings",
-        "answer": "DRAPES",
-        "row": 1,
+        "num": 4,
+        "clue": "Car wheel purchases",
+        "answer": "RIMS",
+        "row": 0,
         "col": 4
       },
       {
-        "num": 7,
-        "clue": "Dangerous, as a thunderstorm",
-        "answer": "SEVERE",
+        "num": 5,
+        "clue": "Sound from an angry cat",
+        "answer": "HISS",
         "row": 1,
-        "col": 5
-      },
-      {
-        "num": 9,
-        "clue": "Opposite of airy, for a cake",
-        "answer": "DENSE",
-        "row": 2,
-        "col": 6
-      },
-      {
-        "num": 11,
-        "clue": "Football official",
-        "answer": "REF",
-        "row": 4,
         "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "“To All the Boys ___ Loved Before” (2018 rom-com)",
-        "answer": "IVE",
-        "row": 4,
-        "col": 1
       }
     ]
   }
