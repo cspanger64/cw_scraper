@@ -5,114 +5,114 @@
   ],
   "grid": [
     [
-      null,
-      "F",
-      "I",
+      "A",
+      "C",
+      "E",
       "S",
-      "H"
+      null
     ],
     [
-      "C",
-      "I",
+      "A",
+      "M",
+      "M",
+      "O",
+      null
+    ],
+    [
+      "H",
+      "O",
+      "A",
       "R",
-      "C",
+      "D"
+    ],
+    [
+      null,
+      "N",
+      "I",
+      "T",
       "E"
     ],
     [
-      "A",
+      null,
+      null,
       "L",
       "A",
-      "R",
-      "M"
-    ],
-    [
-      "M",
-      "E",
-      "T",
-      "U",
-      "P"
-    ],
-    [
-      "S",
-      "T",
-      "E",
-      "M",
-      null
+      "W"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "The dwarf goby is one of the world’s smallest, with adults only growing to the size of a fingernail",
-        "answer": "FISH",
+        "clue": "AA, at a casino",
+        "answer": "ACES",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
         "num": 5,
-        "clue": "Witch in the “Odyssey”",
-        "answer": "CIRCE",
+        "clue": "BB, for a pellet gun",
+        "answer": "AMMO",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Device used in the a.m. … that starts with “A” and ends with “M”",
-        "answer": "ALARM",
+        "clue": "Never throw anything away",
+        "answer": "HOARD",
         "row": 2,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "Got drinks, say",
-        "answer": "METUP",
+        "num": 8,
+        "clue": "Kid Cudi’s “Day ‘n’ ___”",
+        "answer": "NITE",
         "row": 3,
-        "col": 0
+        "col": 1
       },
       {
-        "num": 8,
-        "clue": "Discarded part of a strawberry",
-        "answer": "STEM",
+        "num": 9,
+        "clue": "Bad thing to break",
+        "answer": "LAW",
         "row": 4,
-        "col": 0
+        "col": 2
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "___ mignon",
-        "answer": "FILET",
+        "clue": "Partner of “ooh”",
+        "answer": "AAH",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "“Hey, we’ve gotta move!”",
+        "answer": "CMON",
         "row": 0,
         "col": 1
       },
       {
-        "num": 2,
-        "clue": "Furious",
-        "answer": "IRATE",
+        "num": 3,
+        "clue": "CC, maybe",
+        "answer": "EMAIL",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "Swarm of reporters",
-        "answer": "SCRUM",
+        "num": 4,
+        "clue": "Kinda ___",
+        "answer": "SORTA",
         "row": 0,
         "col": 3
       },
       {
-        "num": 4,
-        "clue": "Cannabis plant",
-        "answer": "HEMP",
-        "row": 0,
+        "num": 7,
+        "clue": "Covering on early-morning grass",
+        "answer": "DEW",
+        "row": 2,
         "col": 4
-      },
-      {
-        "num": 5,
-        "clue": "Video call needs, for short",
-        "answer": "CAMS",
-        "row": 1,
-        "col": 0
       }
     ]
   }

@@ -5,318 +5,318 @@
   ],
   "grid": [
     [
-      null,
-      "G",
+      "L",
+      "I",
+      "M",
       "A",
-      "S",
       null,
-      "B",
       "A",
-      "T",
-      "H"
+      "W",
+      "A",
+      "Y"
     ],
     [
-      "N",
-      "A",
-      "R",
-      "C",
-      null,
-      "O",
-      "W",
+      "B",
+      "L",
       "I",
+      "P",
+      null,
+      "L",
+      "I",
+      "P",
+      "A"
+    ],
+    [
+      "S",
+      "L",
+      "I",
+      "P",
+      null,
+      "L",
+      "I",
+      "P",
+      "O"
+    ],
+    [
+      null,
+      null,
+      "S",
+      "L",
+      "A",
+      "T",
+      "S",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "E",
+      "G",
+      "O",
+      null,
+      null,
+      null
+    ],
+    [
+      "A",
+      "M",
+      "S",
+      "T",
+      "E",
+      "R",
+      "D",
+      "A",
+      "M"
+    ],
+    [
+      "T",
+      "O",
+      "N",
+      "I",
+      null,
+      "N",
+      "O",
+      "P",
       "E"
     ],
     [
       "O",
-      "V",
-      "E",
-      "R",
-      "P",
-      "O",
-      "W",
-      "E",
-      "R"
-    ],
-    [
-      "V",
-      "E",
-      "N",
-      "U",
-      "E",
-      null,
-      null,
-      null,
-      null
-    ],
-    [
-      null,
-      "L",
-      "A",
-      "B",
-      "A",
       "M",
-      "B",
       "A",
-      null
-    ],
-    [
+      "N",
       null,
-      null,
-      null,
-      null,
+      "U",
       "S",
-      "A",
-      "S",
-      "H",
-      "A"
-    ],
-    [
-      "P",
-      "I",
-      "Z",
-      "Z",
-      "A",
-      "P",
-      "I",
       "E",
       "S"
     ],
     [
-      "O",
-      "N",
-      "I",
-      "O",
-      "N",
-      null,
-      "D",
+      "M",
       "A",
-      "H"
-    ],
-    [
-      "I",
-      "N",
       "G",
-      "O",
-      "T",
+      "I",
       null,
-      "E",
-      "D",
-      "Y"
+      "P",
+      "A",
+      "S",
+      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Utility bill often more expensive in the winter",
-        "answer": "GAS",
+        "clue": "Bean named after the capital of Peru",
+        "answer": "LIMA",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 4,
-        "clue": "Alternative to a shower",
-        "answer": "BATH",
+        "num": 5,
+        "clue": "Status setting for an idle user",
+        "answer": "AWAY",
         "row": 0,
         "col": 5
       },
       {
-        "num": 8,
-        "clue": "Drug cop, informally",
-        "answer": "NARC",
+        "num": 9,
+        "clue": "Radar dot",
+        "answer": "BLIP",
         "row": 1,
         "col": 0
       },
       {
-        "num": 9,
-        "clue": "Affliction that can be “cured” by a hug",
-        "answer": "OWIE",
+        "num": 10,
+        "clue": "“Future Nostalgia” singer Dua ___",
+        "answer": "LIPA",
         "row": 1,
         "col": 5
       },
       {
-        "num": 10,
-        "clue": "Defeat with superior force",
-        "answer": "OVERPOWER",
+        "num": 11,
+        "clue": "Silky undergarment",
+        "answer": "SLIP",
         "row": 2,
         "col": 0
       },
       {
         "num": 12,
-        "clue": "First thing booked for a wedding, usually",
-        "answer": "VENUE",
-        "row": 3,
-        "col": 0
+        "clue": "Fat-removing surgery, for short",
+        "answer": "LIPO",
+        "row": 2,
+        "col": 5
       },
       {
         "num": 13,
-        "clue": "Mexican folk song popularized in the U.S. by Ritchie Valens",
-        "answer": "LABAMBA",
+        "clue": "Parts of some bedframes and blinds",
+        "answer": "SLATS",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "num": 15,
+        "clue": "I, in Latin",
+        "answer": "EGO",
         "row": 4,
-        "col": 1
+        "col": 3
       },
       {
-        "num": 17,
-        "clue": "___ Fierce (Beyoncé alter ego)",
-        "answer": "SASHA",
+        "num": 16,
+        "clue": "Dutch city at the heart of the 1630s Tulip Mania craze (in which bulbs could cost as much as a house!)",
+        "answer": "AMSTERDAM",
         "row": 5,
-        "col": 4
+        "col": 0
       },
       {
-        "num": 19,
-        "clue": "Favorite entrees of the Teenage Mutant Ninja Turtles",
-        "answer": "PIZZAPIES",
+        "num": 22,
+        "clue": "Novelist (and Nobelist) Morrison",
+        "answer": "TONI",
         "row": 6,
         "col": 0
       },
       {
         "num": 23,
-        "clue": "French ___ soup",
-        "answer": "ONION",
-        "row": 7,
-        "col": 0
+        "clue": "“Not gonna happen”",
+        "answer": "NOPE",
+        "row": 6,
+        "col": 5
       },
       {
         "num": 24,
-        "clue": "“Zip-a-Dee-Doo-___”",
-        "answer": "DAH",
+        "clue": "Country that borders Saudi Arabia, Yemen and the United Arab Emirates",
+        "answer": "OMAN",
         "row": 7,
-        "col": 6
+        "col": 0
       },
       {
         "num": 25,
-        "clue": "Gold brick",
-        "answer": "INGOT",
+        "clue": "Utilizes",
+        "answer": "USES",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "num": 26,
+        "clue": "O. Henry’s “The Gift of the ___”",
+        "answer": "MAGI",
         "row": 8,
         "col": 0
       },
       {
-        "num": 26,
-        "clue": "Big name in ice cream",
-        "answer": "EDY",
+        "num": 27,
+        "clue": "Common maneuver in ice hockey, but not figure skating",
+        "answer": "PASS",
         "row": 8,
-        "col": 6
+        "col": 5
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Auctioneer’s mallet",
-        "answer": "GAVEL",
+        "clue": "Abbr. on a dumbbell",
+        "answer": "LBS",
         "row": 0,
-        "col": 1
+        "col": 0
       },
       {
         "num": 2,
-        "clue": "Locale for a hockey game",
-        "answer": "ARENA",
+        "clue": "Sickly",
+        "answer": "ILL",
         "row": 0,
-        "col": 2
-      },
-      {
-        "num": 3,
-        "clue": "Work as a dishwasher, say",
-        "answer": "SCRUB",
-        "row": 0,
-        "col": 3
-      },
-      {
-        "num": 4,
-        "clue": "Dearie",
-        "answer": "BOO",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 5,
-        "clue": "“Adorbs”",
-        "answer": "AWW",
-        "row": 0,
-        "col": 6
-      },
-      {
-        "num": 6,
-        "clue": "Formal attire that might clip on",
-        "answer": "TIE",
-        "row": 0,
-        "col": 7
-      },
-      {
-        "num": 7,
-        "clue": "“On ___ Majesty’s Secret Service” (Bond film)",
-        "answer": "HER",
-        "row": 0,
-        "col": 8
-      },
-      {
-        "num": 8,
-        "clue": "Month to vote in person: Abbr.",
-        "answer": "NOV",
-        "row": 1,
-        "col": 0
-      },
-      {
-        "num": 11,
-        "clue": "Feudal farmer",
-        "answer": "PEASANT",
-        "row": 2,
-        "col": 4
-      },
-      {
-        "num": 14,
-        "clue": "Graphic in the Uber or Lyft app",
-        "answer": "MAP",
-        "row": 4,
-        "col": 5
-      },
-      {
-        "num": 15,
-        "clue": "Second half of a vinyl record",
-        "answer": "BSIDE",
-        "row": 4,
-        "col": 6
-      },
-      {
-        "num": 16,
-        "clue": "“Go ___, make my day”",
-        "answer": "AHEAD",
-        "row": 4,
-        "col": 7
-      },
-      {
-        "num": 18,
-        "clue": "In need of lotion, perhaps",
-        "answer": "ASHY",
-        "row": 5,
-        "col": 8
-      },
-      {
-        "num": 19,
-        "clue": "Hawaiian food made by pounding taro",
-        "answer": "POI",
-        "row": 6,
-        "col": 0
-      },
-      {
-        "num": 20,
-        "clue": "Tavern",
-        "answer": "INN",
-        "row": 6,
         "col": 1
       },
       {
-        "num": 21,
-        "clue": "Counterpart of zag",
-        "answer": "ZIG",
-        "row": 6,
+        "num": 3,
+        "clue": "Nintendo avatars on 6-Down",
+        "answer": "MIIS",
+        "row": 0,
         "col": 2
       },
       {
-        "num": 22,
-        "clue": "Panda cam locale",
-        "answer": "ZOO",
-        "row": 6,
+        "num": 4,
+        "clue": "Neon green cocktail",
+        "answer": "APPLETINI",
+        "row": 0,
         "col": 3
+      },
+      {
+        "num": 5,
+        "clue": "Really distraught",
+        "answer": "ALLTORNUP",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "Nintendo consoles with 3-Down",
+        "answer": "WIIS",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "num": 7,
+        "clue": "Spotify or Shopify",
+        "answer": "APP",
+        "row": 0,
+        "col": 7
+      },
+      {
+        "num": 8,
+        "clue": "Basketball legend Ming",
+        "answer": "YAO",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "num": 14,
+        "clue": "“___ before beauty”",
+        "answer": "AGE",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "num": 16,
+        "clue": "Particle made up of neutrons, protons and electrons",
+        "answer": "ATOM",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "num": 17,
+        "clue": "N.Y.C. institution that’s home to Mondrian’s painting “Broadway Boogie Woogie”",
+        "answer": "MOMA",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "num": 18,
+        "clue": "Small tear in fabric",
+        "answer": "SNAG",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "num": 19,
+        "clue": "South Indian pancake",
+        "answer": "DOSA",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "num": 20,
+        "clue": "Chimpanzees and bonobos",
+        "answer": "APES",
+        "row": 5,
+        "col": 7
+      },
+      {
+        "num": 21,
+        "clue": "Complicated situation",
+        "answer": "MESS",
+        "row": 5,
+        "col": 8
       }
     ]
   }
