@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
-      "P",
-      "U",
-      "R",
-      "R"
-    ],
-    [
-      "H",
-      "A",
-      "N",
-      "O",
-      "I"
-    ],
-    [
+      "F",
       "I",
       "S",
+      "H"
+    ],
+    [
+      "C",
+      "I",
+      "R",
+      "C",
+      "E"
+    ],
+    [
+      "A",
       "L",
       "A",
+      "R",
       "M"
     ],
     [
-      "S",
+      "M",
+      "E",
       "T",
-      "I",
-      "R",
-      "S"
+      "U",
+      "P"
     ],
     [
       "S",
-      "E",
       "T",
-      null,
+      "E",
+      "M",
       null
     ]
   ],
@@ -44,36 +44,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "Sound from a happy cat",
-        "answer": "PURR",
+        "clue": "The dwarf goby is one of the world’s smallest, with adults only growing to the size of a fingernail",
+        "answer": "FISH",
         "row": 0,
         "col": 1
       },
       {
         "num": 5,
-        "clue": "Capital of Vietnam",
-        "answer": "HANOI",
+        "clue": "Witch in the “Odyssey”",
+        "answer": "CIRCE",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Quran-based faith",
-        "answer": "ISLAM",
+        "clue": "Device used in the a.m. … that starts with “A” and ends with “M”",
+        "answer": "ALARM",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Does a saucier’s stovetop task",
-        "answer": "STIRS",
+        "clue": "Got drinks, say",
+        "answer": "METUP",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Collector’s full collection",
-        "answer": "SET",
+        "clue": "Discarded part of a strawberry",
+        "answer": "STEM",
         "row": 4,
         "col": 0
       }
@@ -81,36 +81,36 @@
     "down": [
       {
         "num": 1,
-        "clue": "Substance squeezed from a tube",
-        "answer": "PASTE",
+        "clue": "___ mignon",
+        "answer": "FILET",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Dark, as a rural road at night",
-        "answer": "UNLIT",
+        "clue": "Furious",
+        "answer": "IRATE",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Sound from a big cat",
-        "answer": "ROAR",
+        "clue": "Swarm of reporters",
+        "answer": "SCRUM",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Car wheel purchases",
-        "answer": "RIMS",
+        "clue": "Cannabis plant",
+        "answer": "HEMP",
         "row": 0,
         "col": 4
       },
       {
         "num": 5,
-        "clue": "Sound from an angry cat",
-        "answer": "HISS",
+        "clue": "Video call needs, for short",
+        "answer": "CAMS",
         "row": 1,
         "col": 0
       }

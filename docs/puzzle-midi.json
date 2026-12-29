@@ -6,275 +6,317 @@
   "grid": [
     [
       null,
+      "G",
+      "A",
+      "S",
       null,
+      "B",
+      "A",
       "T",
-      "H",
-      "O",
-      "R",
-      "N",
-      null,
-      null
+      "H"
     ],
     [
+      "N",
+      "A",
+      "R",
+      "C",
       null,
-      null,
-      "H",
       "O",
       "W",
       "I",
-      "E",
-      null,
-      null
-    ],
-    [
-      "S",
-      "T",
-      "A",
-      "T",
-      "E",
-      "R",
-      "E",
-      "P",
-      "S"
-    ],
-    [
-      "T",
-      "I",
-      "N",
-      "S",
-      null,
-      "I",
-      "D",
-      "L",
       "E"
     ],
     [
+      "O",
+      "V",
       "E",
+      "R",
+      "P",
+      "O",
+      "W",
+      "E",
+      "R"
+    ],
+    [
+      "V",
+      "E",
+      "N",
+      "U",
+      "E",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
       "L",
-      "K",
+      "A",
+      "B",
+      "A",
+      "M",
+      "B",
+      "A",
+      null
+    ],
+    [
+      null,
       null,
       null,
       null,
       "S",
-      "E",
+      "A",
+      "S",
+      "H",
       "A"
     ],
     [
-      "W",
-      "E",
-      "L",
       "P",
-      null,
-      "D",
-      "R",
+      "I",
+      "Z",
+      "Z",
       "A",
-      "T"
-    ],
-    [
-      null,
-      "D",
-      "E",
-      "A",
-      "R",
+      "P",
       "I",
       "E",
-      "S",
-      null
+      "S"
     ],
     [
-      null,
-      null,
-      "S",
-      "T",
-      "I",
-      "E",
-      "S",
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      "S",
-      "H",
       "O",
-      "U",
+      "N",
+      "I",
+      "O",
+      "N",
+      null,
+      "D",
+      "A",
+      "H"
+    ],
+    [
+      "I",
+      "N",
+      "G",
+      "O",
       "T",
       null,
-      null
+      "E",
+      "D",
+      "Y"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Rosebush pricker … and an anagram of NORTH",
-        "answer": "THORN",
+        "clue": "Utility bill often more expensive in the winter",
+        "answer": "GAS",
         "row": 0,
-        "col": 2
+        "col": 1
       },
       {
-        "num": 6,
-        "clue": "Mandel of “America’s Got Talent”",
-        "answer": "HOWIE",
+        "num": 4,
+        "clue": "Alternative to a shower",
+        "answer": "BATH",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "num": 8,
+        "clue": "Drug cop, informally",
+        "answer": "NARC",
         "row": 1,
-        "col": 2
+        "col": 0
       },
       {
-        "num": 7,
-        "clue": "Lawmakers working in St. Paul or Santa Fe, informally",
-        "answer": "STATEREPS",
+        "num": 9,
+        "clue": "Affliction that can be “cured” by a hug",
+        "answer": "OWIE",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "num": 10,
+        "clue": "Defeat with superior force",
+        "answer": "OVERPOWER",
         "row": 2,
         "col": 0
       },
       {
-        "num": 11,
-        "clue": "Containers for sardines",
-        "answer": "TINS",
+        "num": 12,
+        "clue": "First thing booked for a wedding, usually",
+        "answer": "VENUE",
         "row": 3,
         "col": 0
-      },
-      {
-        "num": 12,
-        "clue": "Not up to anything",
-        "answer": "IDLE",
-        "row": 3,
-        "col": 5
       },
       {
         "num": 13,
-        "clue": "Antlered animal in Alberta",
-        "answer": "ELK",
+        "clue": "Mexican folk song popularized in the U.S. by Ritchie Valens",
+        "answer": "LABAMBA",
         "row": 4,
-        "col": 0
-      },
-      {
-        "num": 14,
-        "clue": "Caspian ___ (world’s largest lake, confusingly)",
-        "answer": "SEA",
-        "row": 4,
-        "col": 6
-      },
-      {
-        "num": 15,
-        "clue": "“So much for that idea”",
-        "answer": "WELP",
-        "row": 5,
-        "col": 0
-      },
-      {
-        "num": 17,
-        "clue": "“Dagnabbit!”",
-        "answer": "DRAT",
-        "row": 5,
-        "col": 5
-      },
-      {
-        "num": 18,
-        "clue": "Sweethearts",
-        "answer": "DEARIES",
-        "row": 6,
         "col": 1
       },
       {
-        "num": 20,
-        "clue": "Rooms that are a total mess",
-        "answer": "STIES",
-        "row": 7,
-        "col": 2
+        "num": 17,
+        "clue": "___ Fierce (Beyoncé alter ego)",
+        "answer": "SASHA",
+        "row": 5,
+        "col": 4
       },
       {
-        "num": 21,
-        "clue": "Yell … and an anagram of SOUTH",
-        "answer": "SHOUT",
+        "num": 19,
+        "clue": "Favorite entrees of the Teenage Mutant Ninja Turtles",
+        "answer": "PIZZAPIES",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "num": 23,
+        "clue": "French ___ soup",
+        "answer": "ONION",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "num": 24,
+        "clue": "“Zip-a-Dee-Doo-___”",
+        "answer": "DAH",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "num": 25,
+        "clue": "Gold brick",
+        "answer": "INGOT",
         "row": 8,
-        "col": 2
+        "col": 0
+      },
+      {
+        "num": 26,
+        "clue": "Big name in ice cream",
+        "answer": "EDY",
+        "row": 8,
+        "col": 6
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Way underappreciated",
-        "answer": "THANKLESS",
+        "clue": "Auctioneer’s mallet",
+        "answer": "GAVEL",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 2,
+        "clue": "Locale for a hockey game",
+        "answer": "ARENA",
         "row": 0,
         "col": 2
       },
       {
-        "num": 2,
-        "clue": "Red ___ (cinnamon candies)",
-        "answer": "HOTS",
+        "num": 3,
+        "clue": "Work as a dishwasher, say",
+        "answer": "SCRUB",
         "row": 0,
         "col": 3
       },
       {
-        "num": 3,
-        "clue": "Need to pay",
-        "answer": "OWE",
-        "row": 0,
-        "col": 4
-      },
-      {
         "num": 4,
-        "clue": "Reduplicative nickname for Rihanna",
-        "answer": "RIRI",
+        "clue": "Dearie",
+        "answer": "BOO",
         "row": 0,
         "col": 5
       },
       {
         "num": 5,
-        "clue": "Is fatigued",
-        "answer": "NEEDSREST",
+        "clue": "“Adorbs”",
+        "answer": "AWW",
         "row": 0,
         "col": 6
       },
       {
-        "num": 7,
-        "clue": "Worry … and an anagram of WEST",
-        "answer": "STEW",
-        "row": 2,
-        "col": 0
-      },
-      {
-        "num": 8,
-        "clue": "Like some bathroom walls",
-        "answer": "TILED",
-        "row": 2,
-        "col": 1
-      },
-      {
-        "num": 9,
-        "clue": "Solemn requests",
-        "answer": "PLEAS",
-        "row": 2,
+        "num": 6,
+        "clue": "Formal attire that might clip on",
+        "answer": "TIE",
+        "row": 0,
         "col": 7
       },
       {
-        "num": 10,
-        "clue": "Plane ticket assignment … and an anagram of EAST",
-        "answer": "SEAT",
-        "row": 2,
+        "num": 7,
+        "clue": "“On ___ Majesty’s Secret Service” (Bond film)",
+        "answer": "HER",
+        "row": 0,
         "col": 8
       },
       {
-        "num": 16,
-        "clue": "___ of least resistance",
-        "answer": "PATH",
-        "row": 5,
-        "col": 3
+        "num": 8,
+        "clue": "Month to vote in person: Abbr.",
+        "answer": "NOV",
+        "row": 1,
+        "col": 0
       },
       {
-        "num": 17,
-        "clue": "“Mon ___!” (French “OMG!”)",
-        "answer": "DIEU",
-        "row": 5,
+        "num": 11,
+        "clue": "Feudal farmer",
+        "answer": "PEASANT",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "num": 14,
+        "clue": "Graphic in the Uber or Lyft app",
+        "answer": "MAP",
+        "row": 4,
         "col": 5
       },
       {
+        "num": 15,
+        "clue": "Second half of a vinyl record",
+        "answer": "BSIDE",
+        "row": 4,
+        "col": 6
+      },
+      {
+        "num": 16,
+        "clue": "“Go ___, make my day”",
+        "answer": "AHEAD",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "num": 18,
+        "clue": "In need of lotion, perhaps",
+        "answer": "ASHY",
+        "row": 5,
+        "col": 8
+      },
+      {
         "num": 19,
-        "clue": "City that’s home to the world’s largest urban rainforest, informally",
-        "answer": "RIO",
+        "clue": "Hawaiian food made by pounding taro",
+        "answer": "POI",
         "row": 6,
-        "col": 4
+        "col": 0
+      },
+      {
+        "num": 20,
+        "clue": "Tavern",
+        "answer": "INN",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "num": 21,
+        "clue": "Counterpart of zag",
+        "answer": "ZIG",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "num": 22,
+        "clue": "Panda cam locale",
+        "answer": "ZOO",
+        "row": 6,
+        "col": 3
       }
     ]
   }
