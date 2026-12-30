@@ -5,209 +5,195 @@
   ],
   "grid": [
     [
-      "L",
-      "I",
-      "M",
+      "P",
+      "E",
       "A",
+      "K",
+      null,
+      null,
+      "S",
+      "A",
+      "T"
+    ],
+    [
+      "B",
+      "A",
+      "S",
+      "I",
+      "L",
+      null,
+      "U",
+      "F",
+      "O"
+    ],
+    [
+      "S",
+      "T",
+      "A",
+      "T",
+      "E",
+      "B",
+      "I",
+      "R",
+      "D"
+    ],
+    [
+      null,
+      null,
+      null,
       null,
       "A",
+      "L",
+      "T",
+      "O",
+      "S"
+    ],
+    [
+      null,
+      null,
+      "T",
+      "O",
+      "R",
+      "T",
+      "E",
+      "S",
+      null
+    ],
+    [
+      null,
+      "E",
+      "R",
+      "I",
+      "N",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "S",
+      "C",
+      "A",
+      "L",
+      "E",
+      "D",
+      "O",
       "W",
+      "N"
+    ],
+    [
+      "A",
+      "H",
+      "I",
+      null,
+      "D",
+      "E",
+      "L",
       "A",
       "Y"
     ],
     [
+      "C",
+      "O",
+      "N",
+      null,
+      null,
       "B",
-      "L",
-      "I",
-      "P",
-      null,
-      "L",
-      "I",
-      "P",
-      "A"
-    ],
-    [
-      "S",
-      "L",
-      "I",
-      "P",
-      null,
-      "L",
-      "I",
-      "P",
-      "O"
-    ],
-    [
-      null,
-      null,
-      "S",
-      "L",
       "A",
-      "T",
       "S",
-      null,
-      null
-    ],
-    [
-      null,
-      null,
-      null,
-      "E",
-      "G",
-      "O",
-      null,
-      null,
-      null
-    ],
-    [
-      "A",
-      "M",
-      "S",
-      "T",
-      "E",
-      "R",
-      "D",
-      "A",
-      "M"
-    ],
-    [
-      "T",
-      "O",
-      "N",
-      "I",
-      null,
-      "N",
-      "O",
-      "P",
       "E"
-    ],
-    [
-      "O",
-      "M",
-      "A",
-      "N",
-      null,
-      "U",
-      "S",
-      "E",
-      "S"
-    ],
-    [
-      "M",
-      "A",
-      "G",
-      "I",
-      null,
-      "P",
-      "A",
-      "S",
-      "S"
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "Bean named after the capital of Peru",
-        "answer": "LIMA",
+        "clue": "Where you might get off after riding this puzzle’s shaded squares",
+        "answer": "PEAK",
         "row": 0,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "Status setting for an idle user",
-        "answer": "AWAY",
+        "clue": "Used this puzzle’s shaded squares, say",
+        "answer": "SAT",
         "row": 0,
-        "col": 5
+        "col": 6
       },
       {
-        "num": 9,
-        "clue": "Radar dot",
-        "answer": "BLIP",
+        "num": 8,
+        "clue": "Common pho garnish",
+        "answer": "BASIL",
         "row": 1,
         "col": 0
       },
       {
         "num": 10,
-        "clue": "“Future Nostalgia” singer Dua ___",
-        "answer": "LIPA",
+        "clue": "Alien saucer",
+        "answer": "UFO",
         "row": 1,
-        "col": 5
+        "col": 6
       },
       {
         "num": 11,
-        "clue": "Silky undergarment",
-        "answer": "SLIP",
+        "clue": "Brown pelican, for Louisiana",
+        "answer": "STATEBIRD",
         "row": 2,
         "col": 0
       },
       {
-        "num": 12,
-        "clue": "Fat-removing surgery, for short",
-        "answer": "LIPO",
-        "row": 2,
-        "col": 5
+        "num": 13,
+        "clue": "Some choir voices",
+        "answer": "ALTOS",
+        "row": 3,
+        "col": 4
       },
       {
-        "num": 13,
-        "clue": "Parts of some bedframes and blinds",
-        "answer": "SLATS",
-        "row": 3,
+        "num": 14,
+        "clue": "Rich cakes",
+        "answer": "TORTES",
+        "row": 4,
         "col": 2
       },
       {
-        "num": 15,
-        "clue": "I, in Latin",
-        "answer": "EGO",
-        "row": 4,
-        "col": 3
+        "num": 16,
+        "clue": "“___ go bragh!” (St. Patrick’s Day cheer)",
+        "answer": "ERIN",
+        "row": 5,
+        "col": 1
       },
       {
-        "num": 16,
-        "clue": "Dutch city at the heart of the 1630s Tulip Mania craze (in which bulbs could cost as much as a house!)",
-        "answer": "AMSTERDAM",
-        "row": 5,
+        "num": 17,
+        "clue": "Cut back in size, as a business plan",
+        "answer": "SCALEDOWN",
+        "row": 6,
         "col": 0
       },
       {
         "num": 22,
-        "clue": "Novelist (and Nobelist) Morrison",
-        "answer": "TONI",
-        "row": 6,
+        "clue": "Tuna option",
+        "answer": "AHI",
+        "row": 7,
         "col": 0
       },
       {
         "num": 23,
-        "clue": "“Not gonna happen”",
-        "answer": "NOPE",
-        "row": 6,
-        "col": 5
+        "clue": "Air traveler’s headache",
+        "answer": "DELAY",
+        "row": 7,
+        "col": 4
       },
       {
         "num": 24,
-        "clue": "Country that borders Saudi Arabia, Yemen and the United Arab Emirates",
-        "answer": "OMAN",
-        "row": 7,
-        "col": 0
-      },
-      {
-        "num": 25,
-        "clue": "Utilizes",
-        "answer": "USES",
-        "row": 7,
-        "col": 5
-      },
-      {
-        "num": 26,
-        "clue": "O. Henry’s “The Gift of the ___”",
-        "answer": "MAGI",
+        "clue": "Opposite of pro",
+        "answer": "CON",
         "row": 8,
         "col": 0
       },
       {
-        "num": 27,
-        "clue": "Common maneuver in ice hockey, but not figure skating",
-        "answer": "PASS",
+        "num": 25,
+        "clue": "Where you might get on this puzzle’s shaded squares",
+        "answer": "BASE",
         "row": 8,
         "col": 5
       }
@@ -215,107 +201,121 @@
     "down": [
       {
         "num": 1,
-        "clue": "Abbr. on a dumbbell",
-        "answer": "LBS",
+        "clue": "TV network supported by “Viewers Like You”",
+        "answer": "PBS",
         "row": 0,
         "col": 0
       },
       {
         "num": 2,
-        "clue": "Sickly",
-        "answer": "ILL",
+        "clue": "Dine",
+        "answer": "EAT",
         "row": 0,
         "col": 1
       },
       {
         "num": 3,
-        "clue": "Nintendo avatars on 6-Down",
-        "answer": "MIIS",
+        "clue": "Sly ___ fox",
+        "answer": "ASA",
         "row": 0,
         "col": 2
       },
       {
         "num": 4,
-        "clue": "Neon green cocktail",
-        "answer": "APPLETINI",
+        "clue": "D.I.Y.er’s box",
+        "answer": "KIT",
         "row": 0,
         "col": 3
       },
       {
         "num": 5,
-        "clue": "Really distraught",
-        "answer": "ALLTORNUP",
-        "row": 0,
-        "col": 5
-      },
-      {
-        "num": 6,
-        "clue": "Nintendo consoles with 3-Down",
-        "answer": "WIIS",
+        "clue": "Pack of interconnected puzzles, say",
+        "answer": "SUITE",
         "row": 0,
         "col": 6
       },
       {
-        "num": 7,
-        "clue": "Spotify or Shopify",
-        "answer": "APP",
+        "num": 6,
+        "clue": "Rounded hairstyles",
+        "answer": "AFROS",
         "row": 0,
         "col": 7
       },
       {
-        "num": 8,
-        "clue": "Basketball legend Ming",
-        "answer": "YAO",
+        "num": 7,
+        "clue": "High-end Italian shoe maker",
+        "answer": "TODS",
         "row": 0,
         "col": 8
       },
       {
-        "num": 14,
-        "clue": "“___ before beauty”",
-        "answer": "AGE",
-        "row": 3,
+        "num": 9,
+        "clue": "Erudite",
+        "answer": "LEARNED",
+        "row": 1,
         "col": 4
       },
       {
-        "num": 16,
-        "clue": "Particle made up of neutrons, protons and electrons",
-        "answer": "ATOM",
-        "row": 5,
-        "col": 0
+        "num": 12,
+        "clue": "Sandwich whose initials stand for its three main ingredients, for short",
+        "answer": "BLT",
+        "row": 2,
+        "col": 5
       },
       {
-        "num": 17,
-        "clue": "N.Y.C. institution that’s home to Mondrian’s painting “Broadway Boogie Woogie”",
-        "answer": "MOMA",
+        "num": 14,
+        "clue": "Choo-choo",
+        "answer": "TRAIN",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "num": 15,
+        "clue": "The second “O” of E.V.O.O.",
+        "answer": "OIL",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "num": 16,
+        "clue": "Reverberate through a canyon, say",
+        "answer": "ECHO",
         "row": 5,
         "col": 1
       },
       {
+        "num": 17,
+        "clue": "___town (nickname for California’s capital)",
+        "answer": "SAC",
+        "row": 6,
+        "col": 0
+      },
+      {
         "num": 18,
-        "clue": "Small tear in fabric",
-        "answer": "SNAG",
-        "row": 5,
-        "col": 2
+        "clue": "___ Haaland, governor of New Mexico starting in 2027",
+        "answer": "DEB",
+        "row": 6,
+        "col": 5
       },
       {
         "num": 19,
-        "clue": "South Indian pancake",
-        "answer": "DOSA",
-        "row": 5,
+        "clue": "Hello, in Portuguese",
+        "answer": "OLA",
+        "row": 6,
         "col": 6
       },
       {
         "num": 20,
-        "clue": "Chimpanzees and bonobos",
-        "answer": "APES",
-        "row": 5,
+        "clue": "Used to be",
+        "answer": "WAS",
+        "row": 6,
         "col": 7
       },
       {
         "num": 21,
-        "clue": "Complicated situation",
-        "answer": "MESS",
-        "row": 5,
+        "clue": "December 31, in brief",
+        "answer": "NYE",
+        "row": 6,
         "col": 8
       }
     ]

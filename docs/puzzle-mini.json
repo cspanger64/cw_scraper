@@ -5,114 +5,114 @@
   ],
   "grid": [
     [
+      null,
+      "T",
       "A",
       "C",
-      "E",
-      "S",
-      null
+      "K"
     ],
     [
-      "A",
-      "M",
-      "M",
-      "O",
-      null
-    ],
-    [
-      "H",
-      "O",
-      "A",
-      "R",
-      "D"
-    ],
-    [
-      null,
-      "N",
+      "P",
       "I",
-      "T",
-      "E"
+      "Z",
+      "Z",
+      "A"
     ],
     [
-      null,
-      null,
+      "O",
+      "T",
+      "T",
+      "E",
+      "R"
+    ],
+    [
+      "E",
       "L",
-      "A",
-      "W"
+      "E",
+      "C",
+      "T"
+    ],
+    [
+      "T",
+      "E",
+      "C",
+      "H",
+      null
     ]
   ],
   "clues": {
     "across": [
       {
         "num": 1,
-        "clue": "AA, at a casino",
-        "answer": "ACES",
+        "clue": "Bulletin board fastener",
+        "answer": "TACK",
         "row": 0,
-        "col": 0
+        "col": 1
       },
       {
         "num": 5,
-        "clue": "BB, for a pellet gun",
-        "answer": "AMMO",
+        "clue": "Circular food in a square box",
+        "answer": "PIZZA",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Never throw anything away",
-        "answer": "HOARD",
+        "clue": "Thick-coated aquatic mammal",
+        "answer": "OTTER",
         "row": 2,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Kid Cudi’s “Day ‘n’ ___”",
-        "answer": "NITE",
+        "num": 7,
+        "clue": "Vote in",
+        "answer": "ELECT",
         "row": 3,
-        "col": 1
+        "col": 0
       },
       {
-        "num": 9,
-        "clue": "Bad thing to break",
-        "answer": "LAW",
+        "num": 8,
+        "clue": "The “T” of STEAM, for short",
+        "answer": "TECH",
         "row": 4,
-        "col": 2
+        "col": 0
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Partner of “ooh”",
-        "answer": "AAH",
-        "row": 0,
-        "col": 0
-      },
-      {
-        "num": 2,
-        "clue": "“Hey, we’ve gotta move!”",
-        "answer": "CMON",
+        "clue": "Vehicle ownership document",
+        "answer": "TITLE",
         "row": 0,
         "col": 1
       },
       {
-        "num": 3,
-        "clue": "CC, maybe",
-        "answer": "EMAIL",
+        "num": 2,
+        "clue": "Bygone Mexican civilization",
+        "answer": "AZTEC",
         "row": 0,
         "col": 2
       },
       {
-        "num": 4,
-        "clue": "Kinda ___",
-        "answer": "SORTA",
+        "num": 3,
+        "clue": "Language from which we get “robot” and “polka”",
+        "answer": "CZECH",
         "row": 0,
         "col": 3
       },
       {
-        "num": 7,
-        "clue": "Covering on early-morning grass",
-        "answer": "DEW",
-        "row": 2,
+        "num": 4,
+        "clue": "Mario ___ (Nintendo racing game)",
+        "answer": "KART",
+        "row": 0,
         "col": 4
+      },
+      {
+        "num": 5,
+        "clue": "T.S. Eliot or W.H. Auden",
+        "answer": "POET",
+        "row": 1,
+        "col": 0
       }
     ]
   }
