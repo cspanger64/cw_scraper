@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
-      "T",
+      "S",
       "A",
+      "T",
+      null
+    ],
+    [
+      "S",
       "C",
-      "K"
+      "R",
+      "U",
+      "B"
     ],
     [
       "P",
-      "I",
-      "Z",
-      "Z",
-      "A"
+      "A",
+      "T",
+      "T",
+      "I"
     ],
     [
+      "A",
+      "B",
       "O",
-      "T",
-      "T",
-      "E",
-      "R"
-    ],
-    [
-      "E",
-      "L",
-      "E",
-      "C",
+      "U",
       "T"
     ],
     [
-      "T",
-      "E",
-      "C",
-      "H",
+      null,
+      "S",
+      "O",
+      "S",
       null
     ]
   ],
@@ -44,75 +44,75 @@
     "across": [
       {
         "num": 1,
-        "clue": "Bulletin board fastener",
-        "answer": "TACK",
+        "clue": "Earned a dog treat, perhaps",
+        "answer": "SAT",
         "row": 0,
         "col": 1
       },
       {
-        "num": 5,
-        "clue": "Circular food in a square box",
-        "answer": "PIZZA",
+        "num": 4,
+        "clue": "Wash vigorously",
+        "answer": "SCRUB",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "Thick-coated aquatic mammal",
-        "answer": "OTTER",
+        "clue": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
+        "answer": "PATTI",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Vote in",
-        "answer": "ELECT",
+        "clue": "Approximately",
+        "answer": "ABOUT",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "The “T” of STEAM, for short",
-        "answer": "TECH",
+        "clue": "Sailor’s “Help!”",
+        "answer": "SOS",
         "row": 4,
-        "col": 0
+        "col": 1
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Vehicle ownership document",
-        "answer": "TITLE",
+        "clue": "Picket line crossers",
+        "answer": "SCABS",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "Bygone Mexican civilization",
-        "answer": "AZTEC",
+        "clue": "“Star Wars” booper and beeper, familiarly",
+        "answer": "ARTOO",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Language from which we get “robot” and “polka”",
-        "answer": "CZECH",
+        "clue": "Poofy skirts in a dress-up box",
+        "answer": "TUTUS",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Mario ___ (Nintendo racing game)",
-        "answer": "KART",
-        "row": 0,
-        "col": 4
+        "clue": "Spot for a relaxing weekend",
+        "answer": "SPA",
+        "row": 1,
+        "col": 0
       },
       {
         "num": 5,
-        "clue": "T.S. Eliot or W.H. Auden",
-        "answer": "POET",
+        "clue": "Tiny amount",
+        "answer": "BIT",
         "row": 1,
-        "col": 0
+        "col": 4
       }
     ]
   }
