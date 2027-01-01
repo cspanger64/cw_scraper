@@ -6,37 +6,37 @@
   "grid": [
     [
       null,
-      "S",
+      "C",
       "A",
-      "T",
+      "R",
       null
     ],
     [
       "S",
-      "C",
-      "R",
       "U",
-      "B"
-    ],
-    [
-      "P",
-      "A",
-      "T",
-      "T",
+      "S",
+      "H",
       "I"
     ],
     [
-      "A",
-      "B",
-      "O",
       "U",
-      "T"
+      "P",
+      "T",
+      "O",
+      "N"
+    ],
+    [
+      "B",
+      "I",
+      "R",
+      "D",
+      "S"
     ],
     [
       null,
-      "S",
+      "D",
       "O",
-      "S",
+      "E",
       null
     ]
   ],
@@ -44,36 +44,36 @@
     "across": [
       {
         "num": 1,
-        "clue": "Earned a dog treat, perhaps",
-        "answer": "SAT",
+        "clue": "Rolls-Royce, e.g.",
+        "answer": "CAR",
         "row": 0,
         "col": 1
       },
       {
         "num": 4,
-        "clue": "Wash vigorously",
-        "answer": "SCRUB",
+        "clue": "Rolls with rice",
+        "answer": "SUSHI",
         "row": 1,
         "col": 0
       },
       {
         "num": 6,
-        "clue": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
-        "answer": "PATTI",
+        "clue": "Pulitzer-winning author ___ Sinclair",
+        "answer": "UPTON",
         "row": 2,
         "col": 0
       },
       {
         "num": 7,
-        "clue": "Approximately",
-        "answer": "ABOUT",
+        "clue": "Frequent fliers",
+        "answer": "BIRDS",
         "row": 3,
         "col": 0
       },
       {
         "num": 8,
-        "clue": "Sailor’s “Help!”",
-        "answer": "SOS",
+        "clue": "Female deer",
+        "answer": "DOE",
         "row": 4,
         "col": 1
       }
@@ -81,36 +81,36 @@
     "down": [
       {
         "num": 1,
-        "clue": "Picket line crossers",
-        "answer": "SCABS",
+        "clue": "Valentine’s Day baby",
+        "answer": "CUPID",
         "row": 0,
         "col": 1
       },
       {
         "num": 2,
-        "clue": "“Star Wars” booper and beeper, familiarly",
-        "answer": "ARTOO",
+        "clue": "Prefix with physics",
+        "answer": "ASTRO",
         "row": 0,
         "col": 2
       },
       {
         "num": 3,
-        "clue": "Poofy skirts in a dress-up box",
-        "answer": "TUTUS",
+        "clue": "___ Island",
+        "answer": "RHODE",
         "row": 0,
         "col": 3
       },
       {
         "num": 4,
-        "clue": "Spot for a relaxing weekend",
-        "answer": "SPA",
+        "clue": "Underwater vehicle … or, when reversed, a land vehicle",
+        "answer": "SUB",
         "row": 1,
         "col": 0
       },
       {
         "num": 5,
-        "clue": "Tiny amount",
-        "answer": "BIT",
+        "clue": "Counterpart of outs",
+        "answer": "INS",
         "row": 1,
         "col": 4
       }
