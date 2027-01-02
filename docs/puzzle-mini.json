@@ -1,42 +1,70 @@
 {
   "size": [
-    5,
-    5
+    7,
+    7
   ],
   "grid": [
     [
       null,
-      "C",
+      null,
+      "T",
       "A",
-      "R",
+      "G",
+      null,
       null
     ],
     [
-      "S",
+      null,
+      "F",
+      "A",
       "U",
-      "S",
-      "H",
-      "I"
-    ],
-    [
-      "U",
-      "P",
+      "L",
       "T",
-      "O",
-      "N"
+      null
     ],
     [
       "B",
-      "I",
-      "R",
+      "A",
+      "N",
       "D",
+      "A",
+      "I",
+      "D"
+    ],
+    [
+      "A",
+      "R",
+      "T",
+      "I",
+      "C",
+      "L",
+      "E"
+    ],
+    [
+      "D",
+      "E",
+      "R",
+      "B",
+      "I",
+      "E",
       "S"
     ],
     [
       null,
-      "D",
-      "O",
+      "R",
+      "U",
+      "L",
       "E",
+      "D",
+      null
+    ],
+    [
+      null,
+      null,
+      "M",
+      "E",
+      "R",
+      null,
       null
     ]
   ],
@@ -44,75 +72,103 @@
     "across": [
       {
         "num": 1,
-        "clue": "Rolls-Royce, e.g.",
-        "answer": "CAR",
+        "clue": "“@” in a post",
+        "answer": "TAG",
         "row": 0,
-        "col": 1
+        "col": 2
       },
       {
         "num": 4,
-        "clue": "Rolls with rice",
-        "answer": "SUSHI",
+        "clue": "Geological fracture",
+        "answer": "FAULT",
         "row": 1,
-        "col": 0
+        "col": 1
       },
       {
         "num": 6,
-        "clue": "Pulitzer-winning author ___ Sinclair",
-        "answer": "UPTON",
+        "clue": "Classic brand for a cut",
+        "answer": "BANDAID",
         "row": 2,
         "col": 0
       },
       {
-        "num": 7,
-        "clue": "Frequent fliers",
-        "answer": "BIRDS",
+        "num": 8,
+        "clue": "Piece of clothing, or a piece in The New York Times",
+        "answer": "ARTICLE",
         "row": 3,
         "col": 0
       },
       {
-        "num": 8,
-        "clue": "Female deer",
-        "answer": "DOE",
+        "num": 9,
+        "clue": "M.L.B. home run contests",
+        "answer": "DERBIES",
         "row": 4,
+        "col": 0
+      },
+      {
+        "num": 10,
+        "clue": "Was king",
+        "answer": "RULED",
+        "row": 5,
         "col": 1
+      },
+      {
+        "num": 11,
+        "clue": "French for “sea”",
+        "answer": "MER",
+        "row": 6,
+        "col": 2
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Valentine’s Day baby",
-        "answer": "CUPID",
-        "row": 0,
-        "col": 1
-      },
-      {
-        "num": 2,
-        "clue": "Prefix with physics",
-        "answer": "ASTRO",
+        "clue": "Something a little kid might throw",
+        "answer": "TANTRUM",
         "row": 0,
         "col": 2
       },
       {
-        "num": 3,
-        "clue": "___ Island",
-        "answer": "RHODE",
+        "num": 2,
+        "clue": "Loud enough to hear",
+        "answer": "AUDIBLE",
         "row": 0,
         "col": 3
       },
       {
+        "num": 3,
+        "clue": "National park in Montana",
+        "answer": "GLACIER",
+        "row": 0,
+        "col": 4
+      },
+      {
         "num": 4,
-        "clue": "Underwater vehicle … or, when reversed, a land vehicle",
-        "answer": "SUB",
+        "clue": "Suffix with sea, meaning “explorer”",
+        "answer": "FARER",
         "row": 1,
-        "col": 0
+        "col": 1
       },
       {
         "num": 5,
-        "clue": "Counterpart of outs",
-        "answer": "INS",
+        "clue": "Like some roofs",
+        "answer": "TILED",
         "row": 1,
-        "col": 4
+        "col": 5
+      },
+      {
+        "num": 6,
+        "clue": "Word with mouth or breath",
+        "answer": "BAD",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "num": 7,
+        "clue": "___ Moines, Iowa",
+        "answer": "DES",
+        "row": 2,
+        "col": 6
       }
     ]
   }

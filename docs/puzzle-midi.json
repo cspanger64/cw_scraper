@@ -1,150 +1,106 @@
 {
   "size": [
-    11,
-    11
+    9,
+    9
   ],
   "grid": [
     [
-      null,
-      null,
-      "J",
-      "O",
-      "G",
-      null,
-      "C",
-      "R",
-      "O",
       "P",
-      null
-    ],
-    [
-      null,
-      "L",
-      "E",
-      "N",
-      "A",
-      null,
-      "A",
-      "U",
-      "R",
-      "A",
-      null
-    ],
-    [
-      "G",
-      "E",
+      "S",
+      "S",
       "T",
-      "U",
-      "P",
-      "A",
-      "N",
-      "D",
-      "G",
-      "O",
-      null
-    ],
-    [
-      "P",
-      "A",
-      "S",
-      "S",
+      null,
       null,
       "M",
-      "I",
-      "D",
-      null,
-      null,
-      null
-    ],
-    [
       "A",
-      "S",
-      "K",
-      null,
-      "R",
-      "I",
-      "S",
-      "E",
-      "A",
-      "N",
-      "D"
-    ],
-    [
-      "S",
-      "H",
-      "I",
-      "N",
-      "E",
-      null,
-      "E",
-      "R",
-      "R",
-      "O",
-      "R"
-    ],
-    [
-      null,
-      null,
-      null,
-      "O",
-      "G",
-      "R",
-      "E",
-      null,
-      "M",
-      "T",
-      "A"
-    ],
-    [
-      "S",
-      "P",
-      "O",
-      "N",
-      "G",
-      "E",
-      null,
-      null,
-      "H",
-      "O",
-      "P"
-    ],
-    [
-      "W",
-      "A",
-      "K",
-      "E",
-      "A",
-      "N",
-      "D",
-      "B",
-      "A",
-      "K",
       "E"
     ],
     [
       "A",
-      "G",
-      "R",
+      "P",
       "E",
-      "E",
+      "S",
       null,
+      "Y",
       "A",
-      "R",
-      "I",
-      "A",
+      "P",
       "S"
     ],
     [
-      "B",
+      "C",
+      "A",
+      "T",
+      "P",
       "E",
-      "A",
+      "O",
+      "P",
+      "L",
+      "E"
+    ],
+    [
+      "E",
       "D",
+      "U",
       null,
-      null,
-      "M",
-      "A",
+      "L",
+      "U",
+      "L",
+      "U",
+      null
+    ],
+    [
       "R",
-      "Y",
+      "E",
+      "P",
+      "L",
+      "A",
+      "C",
+      "E",
+      "S",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "A",
+      "T",
+      "A",
+      null,
+      null,
+      null
+    ],
+    [
+      "T",
+      "I",
+      "T",
+      "H",
+      "I",
+      "N",
+      "G",
+      "S",
+      null
+    ],
+    [
+      "H",
+      "O",
+      "N",
+      null,
+      "O",
+      "G",
+      "R",
+      "E",
+      null
+    ],
+    [
+      "C",
+      "U",
+      "T",
+      null,
+      "N",
+      "O",
+      "R",
+      "A",
       null
     ]
   ],
@@ -152,291 +108,207 @@
     "across": [
       {
         "num": 1,
-        "clue": "Go for a run",
-        "answer": "JOG",
+        "clue": "“Hey you!”",
+        "answer": "PSST",
         "row": 0,
-        "col": 2
+        "col": 0
       },
       {
-        "num": 4,
-        "clue": "Soybeans or sugar beets",
-        "answer": "CROP",
+        "num": 5,
+        "clue": "Name following Fannie or Sallie",
+        "answer": "MAE",
         "row": 0,
         "col": 6
       },
       {
         "num": 8,
-        "clue": "“Famesick” memoirist Dunham, 2026",
-        "answer": "LENA",
+        "clue": "Primates that lack tails",
+        "answer": "APES",
         "row": 1,
-        "col": 1
+        "col": 0
       },
       {
         "num": 9,
-        "clue": "Vibe",
-        "answer": "AURA",
+        "clue": "Sharp barks",
+        "answer": "YAPS",
         "row": 1,
-        "col": 6
+        "col": 5
       },
       {
         "num": 10,
-        "clue": "Resolution of someone who’s eager to play a classic board game each morning?",
-        "answer": "GETUPANDGO",
+        "clue": "Captain And Tennille?",
+        "answer": "CATPEOPLE",
         "row": 2,
         "col": 0
       },
       {
         "num": 12,
-        "clue": "Quarterback’s attempt",
-        "answer": "PASS",
+        "clue": "Prairie View A&M URL ending",
+        "answer": "EDU",
         "row": 3,
         "col": 0
       },
       {
         "num": 13,
-        "clue": "So-so, in modern slang",
-        "answer": "MID",
+        "clue": "___ Wang, director of 2019’s “The Farewell”",
+        "answer": "LULU",
         "row": 3,
-        "col": 5
-      },
-      {
-        "num": 14,
-        "clue": "“May I ___ you something?”",
-        "answer": "ASK",
-        "row": 4,
-        "col": 0
-      },
-      {
-        "num": 15,
-        "clue": "With 19-Across, resolution of someone who’s determined to polish their shoes before breakfast?",
-        "answer": "RISEAND",
-        "row": 4,
         "col": 4
       },
       {
-        "num": 19,
-        "clue": "See 15-Across",
-        "answer": "SHINE",
-        "row": 5,
+        "num": 14,
+        "clue": "Real Estate?",
+        "answer": "REPLACES",
+        "row": 4,
         "col": 0
       },
       {
-        "num": 21,
-        "clue": "Blunder",
-        "answer": "ERROR",
+        "num": 16,
+        "clue": "___ loss for words",
+        "answer": "ATA",
         "row": 5,
-        "col": 6
-      },
-      {
-        "num": 22,
-        "clue": "Creature in the fairy tale “Puss in Boots”",
-        "answer": "OGRE",
-        "row": 6,
         "col": 3
       },
       {
-        "num": 24,
-        "clue": "N.Y.C. subway letters",
-        "answer": "MTA",
+        "num": 17,
+        "clue": "Ten Items?",
+        "answer": "TITHINGS",
         "row": 6,
-        "col": 8
+        "col": 0
       },
       {
-        "num": 25,
-        "clue": "“The ___,” “Seinfeld” episode in which Elaine weighs using a contraceptive device",
-        "answer": "SPONGE",
+        "num": 22,
+        "clue": "Dearie",
+        "answer": "HON",
         "row": 7,
         "col": 0
       },
       {
-        "num": 28,
-        "clue": "Bounce",
-        "answer": "HOP",
+        "num": 23,
+        "clue": "Scary fairy tale figure",
+        "answer": "OGRE",
         "row": 7,
-        "col": 8
+        "col": 4
       },
       {
-        "num": 29,
-        "clue": "Resolution of someone who’d like to start the day with fresh chocolate chip cookies?",
-        "answer": "WAKEANDBAKE",
+        "num": 24,
+        "clue": "Dropped from the team",
+        "answer": "CUT",
         "row": 8,
         "col": 0
       },
       {
-        "num": 32,
-        "clue": "Concur",
-        "answer": "AGREE",
-        "row": 9,
-        "col": 0
-      },
-      {
-        "num": 33,
-        "clue": "Operatic solos",
-        "answer": "ARIAS",
-        "row": 9,
-        "col": 6
-      },
-      {
-        "num": 34,
-        "clue": "Piece of a friendship bracelet",
-        "answer": "BEAD",
-        "row": 10,
-        "col": 0
-      },
-      {
-        "num": 35,
-        "clue": "Novelist Shelley",
-        "answer": "MARY",
-        "row": 10,
-        "col": 6
+        "num": 25,
+        "clue": "Prolific romance author Roberts",
+        "answer": "NORA",
+        "row": 8,
+        "col": 4
       }
     ],
     "down": [
       {
         "num": 1,
-        "clue": "Watercraft commonly seen at big wave surfing competitions",
-        "answer": "JETSKI",
+        "clue": "Indiana N.B.A. player",
+        "answer": "PACER",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "num": 2,
+        "clue": "Card in a black suit",
+        "answer": "SPADE",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "num": 3,
+        "clue": "Find a date for",
+        "answer": "SETUP",
         "row": 0,
         "col": 2
       },
       {
-        "num": 2,
-        "clue": "Burden",
-        "answer": "ONUS",
+        "num": 4,
+        "clue": "Abbreviation in a list of ingredients",
+        "answer": "TSP",
         "row": 0,
         "col": 3
       },
       {
-        "num": 3,
-        "clue": "“Mind the ___” (London Tube warning)",
-        "answer": "GAP",
-        "row": 0,
-        "col": 4
-      },
-      {
-        "num": 4,
-        "clue": "“Will you show me?”",
-        "answer": "CANISEE",
+        "num": 5,
+        "clue": "Flavor of candy purchased at a Vermont country store, maybe",
+        "answer": "MAPLE",
         "row": 0,
         "col": 6
       },
       {
-        "num": 5,
-        "clue": "Underwater steering aid on a ship",
-        "answer": "RUDDER",
+        "num": 6,
+        "clue": "Great grade",
+        "answer": "APLUS",
         "row": 0,
         "col": 7
       },
       {
-        "num": 6,
-        "clue": "Alternative to .edu or .com",
-        "answer": "ORG",
+        "num": 7,
+        "clue": "Suffix with legal or Senegal",
+        "answer": "ESE",
         "row": 0,
         "col": 8
       },
       {
-        "num": 7,
-        "clue": "Kung ___ chicken",
-        "answer": "PAO",
-        "row": 0,
-        "col": 9
-      },
-      {
-        "num": 8,
-        "clue": "Item clipped to a collar",
-        "answer": "LEASH",
+        "num": 9,
+        "clue": "Dismissive phrase?",
+        "answer": "YOUCANGO",
         "row": 1,
-        "col": 1
-      },
-      {
-        "num": 10,
-        "clue": "Academic transcript figs.",
-        "answer": "GPAS",
-        "row": 2,
-        "col": 0
+        "col": 5
       },
       {
         "num": 11,
-        "clue": "Friend, in French",
-        "answer": "AMI",
+        "clue": "Giddiness",
+        "answer": "ELATION",
         "row": 2,
-        "col": 5
-      },
-      {
-        "num": 15,
-        "clue": "Music genre for Toots and the Maytals",
-        "answer": "REGGAE",
-        "row": 4,
         "col": 4
       },
       {
-        "num": 16,
-        "clue": "Something pinched by a wristwatch strap",
-        "answer": "ARMHAIR",
+        "num": 15,
+        "clue": "“Well, ___-di-dah!”",
+        "answer": "LAH",
         "row": 4,
-        "col": 8
-      },
-      {
-        "num": 17,
-        "clue": "Totally unacceptable",
-        "answer": "NOTOKAY",
-        "row": 4,
-        "col": 9
-      },
-      {
-        "num": 18,
-        "clue": "Window display?",
-        "answer": "DRAPES",
-        "row": 4,
-        "col": 10
-      },
-      {
-        "num": 20,
-        "clue": "“Forget it! I’m handling this”",
-        "answer": "NONEED",
-        "row": 5,
         "col": 3
       },
       {
-        "num": 23,
-        "clue": "“Star Wars” character Kylo ___",
-        "answer": "REN",
+        "num": 17,
+        "clue": "Compound that gets people high, for short",
+        "answer": "THC",
         "row": 6,
-        "col": 5
-      },
-      {
-        "num": 25,
-        "clue": "Clean, as a deck",
-        "answer": "SWAB",
-        "row": 7,
         "col": 0
       },
       {
-        "num": 26,
-        "clue": "Sheet in a book",
-        "answer": "PAGE",
-        "row": 7,
+        "num": 18,
+        "clue": "Promise of reimbursement",
+        "answer": "IOU",
+        "row": 6,
         "col": 1
       },
       {
-        "num": 27,
-        "clue": "Vegetable that’s a staple of Creole food",
-        "answer": "OKRA",
-        "row": 7,
+        "num": 19,
+        "clue": "Compound that can blow things sky-high",
+        "answer": "TNT",
+        "row": 6,
         "col": 2
       },
       {
-        "num": 30,
-        "clue": "Structure in the Yangtze River Three Gorges Water Conservancy Project",
-        "answer": "DAM",
-        "row": 8,
+        "num": 20,
+        "clue": "“So frustrating!”",
+        "answer": "GRR",
+        "row": 6,
         "col": 6
       },
       {
-        "num": 31,
-        "clue": "Stretchy undergarment",
-        "answer": "BRA",
-        "row": 8,
+        "num": 21,
+        "clue": "“A smooth ___ never made a skillful sailor” (maritime proverb)",
+        "answer": "SEA",
+        "row": 6,
         "col": 7
       }
     ]
